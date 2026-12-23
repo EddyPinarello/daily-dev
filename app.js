@@ -1,0 +1,107 @@
+const el = id => document.getElementById(id)
+const cache = new Map()
+const saved = new Set(JSON.parse(localStorage.getItem('stars') || '[]'))
+let editions=[], topic='All', revision=0
+const pretty = id => new Date(id.slice(0,10)+'T12:00Z').toLocaleDateString('en-GB',{day:'numeric', month:'short',year:'numeric',timeZone:'UTC'})
+const clock = id => id.slice(-2)+':00'
+const hn = id => 'https://news.ycombinator.com/item?id='+Number(id)
+const node = (tag,text,parent,cls) => {
+  const n=document.createElement(tag)
+  n.textContent=text
+  if(cls) n.className=cls
+  parent.append(n)
+  return n
+}
+function link(text,href,parent){
+  const n=node('a',text,parent)
+  if(/^https?:\/\//i.test(href)) n.href=href
+  n.target='_blank'
+  n.rel='noopener noreferrer'
+  return n
+}
+function card(s,i){
+  const a=node('article','',el('feed'))
+  node('span',String(i+1).padStart(2,'0'),a,'num')
+  const box=node('div','',a)
+  const info=node('div','',box,'byline')
+  node('strong',s.topic,info)
+  node('span',s.domain,info)
+  if(s.edition!==el('archive').value) node('span',pretty(s.edition),info)
+  link(s.title,s.url,node('h2','',box))
+  if(s.brief || s.quote){
+    const p=node('p',s.brief || '“'+s.quote+'”',box)
+    if(s.brief) node('small',' · AI discussion brief',p)
+    else link(' HN comment ↗',hn(s.comment),p)
+  }
+  const meta=node('div','',box,'byline')
+  node('span','▲ '+s.points+' points',meta)
+  link(s.comments+' comments ↗',hn(s.id),meta)
+  const star=node('button',saved.has(s.id)?'★':'☆',a)
+  star.setAttribute('aria-label','Save '+s.title)
+  star.setAttribute('aria-pressed',saved.has(s.id))
+  star.onclick=()=>{
+    if(saved.has(s.id)) saved.delete(s.id)
+    else saved.add(s.id)
+    localStorage.setItem('stars',JSON.stringify([...saved]))
+    if(topic==='Saved') render()
+    else {star.textContent=saved.has(s.id)?'★':'☆';star.setAttribute('aria-pressed',saved.has(s.id))}
+  }
+}
+async function load(id){
+  if(!cache.has(id)){
+    const response=await fetch('editions/'+id+'.json')
+    if(!response.ok) throw Error()
+    cache.set(id,(await response.json()).stories.map(s=>({...s,edition:id})))
+  }
+  return cache.get(id)
+}
+async function render(){
+  const rev=++revision, id=el('archive').value, q=el('search').value.toLowerCase().trim()
+  const across=q || topic==='Saved'
+  el('date').textContent=across?'All editions':pretty(id)+' · '+clock(id)+' Rome'
+  el('edition').replaceChildren(across?(topic==='Saved'?'Saved stories':'Search results'):(clock(id)==='06:00'?'Morning edition':'Afternoon edition'))
+  node('span','.',el('edition'))
+  el('md').href='editions/'+id+'.md'
+  el('md').hidden=!!across
+  el('status').textContent='Loading…'
+  el('feed').replaceChildren()
+  try{
+    const rows=[]
+    const ids=across?editions:[id]
+    for(let i=0;i<ids.length;i+=8){
+      rows.push(...(await Promise.all(ids.slice(i,i+8).map(load))).flat())
+      if(rev!==revision)return
+    }
+    const seen=new Set()
+    const result=rows.filter(s=>{
+      if(seen.has(s.id))return false
+      seen.add(s.id)
+      return (topic==='All'||topic===s.topic||(topic==='Saved'&&saved.has(s.id))) &&
+        [s.title,s.domain,s.brief,s.quote,s.topic].join(' ').toLowerCase().includes(q)
+    })
+    el('status').textContent=result.length?result.length+' stories · Hacker News':topic==='Saved'?'Star a story to save it on this device.':'No matches. Try another category or search.'
+    result.forEach(card)
+  }catch{el('status').textContent='Unable to load this edition. Refresh to retry.'}
+}
+const dark=localStorage.getItem('theme')
+document.documentElement.classList.toggle('dark',dark?dark==='dark':matchMedia('(prefers-color-scheme: dark)').matches)
+el('theme').onclick=()=>localStorage.setItem('theme',document.documentElement.classList.toggle('dark')?'dark':'light')
+async function start(){
+  editions=(await (await fetch('index.json',{cache:'no-store'})).json()).filter(id=>/^\d{4}-\d{2}-\d{2}-(06|16)$/.test(id))
+  el('archive').replaceChildren()
+  for(const id of editions) node('option',pretty(id)+' · '+clock(id),el('archive')).value=id
+  for(const t of ['All','AI','Programming','Infrastructure','Security','Open source','Startups','Other','Saved']){
+    const b=node('button',t,el('topics'))
+    b.setAttribute('aria-pressed',t===topic)
+    b.onclick=()=>{
+      topic=t
+      for(const x of el('topics').children)x.setAttribute('aria-pressed',x===b)
+      render()
+    }
+  }
+  el('archive').onchange=()=>{el('search').value='';el('topics').firstChild.click()}
+  let timer
+  el('search').oninput=()=>{clearTimeout(timer);timer=setTimeout(render,200)}
+  render()
+}
+start().catch(()=>el('status').textContent='The archive is unavailable. Please try again later.')
