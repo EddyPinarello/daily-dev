@@ -13,7 +13,24 @@
       "comment": 51024400,
       "brief": "Anthropic is rolling back its Structured Outputs feature, which promised to ensure valid JSON outputs from Claude 5.6. The rollback introduces new issues, including billing for failed schema responses and the need to inspect every output manually. Developers also face new quirks with newer models, including missing details, ignored optional data, and longer response limits. Despite these changes, Anthropic provides some breathing room with fewer complexity restrictions and stricter tool caps.",
       "model": "qwen-local-free",
-      "basis": "article"
+      "basis": "article",
+      "highlights": [
+        {
+          "id": 51024400,
+          "by": "iandanforth",
+          "text": "Unlike the other policy complaints with 5.6 this is a violation of a core API. It's truly bad engineering practice and should not have been allowed."
+        },
+        {
+          "id": 51025561,
+          "by": "hedgehog",
+          "text": "I've been pretty critical of some of Anthropic's other decisions but this one makes a lot of sense. In the past, let's say two years ago, constrained decoding was necessary to have a reasonably high success rate for tool calling or structured…"
+        },
+        {
+          "id": 51026396,
+          "by": "no_wizard",
+          "text": "Gemini has been rock solid. It's code capabilities are similar to Claude code in my experience. Sometimes I'm not sure why it isn't more popular because it's pricing and tiers are very generous still IMO"
+        }
+      ]
     },
     {
       "id": 51020354,
@@ -27,7 +44,24 @@
       "comment": 51022339,
       "brief": "The discussion on HN explores the potential future of AI as the primary interface with technology, raising concerns about the safety and guardrails of AI. The author suggests that AI safety could lead to a dystopian future, with AI becoming the sole interface for all interactions, including banking and messaging. The author also raises concerns about the control of information and the potential for AI to become a tool for surveillance and punishment. The discussion is characterized by a sense of urgency and a desire to avoid a dystopian future, with some arguing for open-source models and others for strict safety regulations.",
       "model": "qwen-local-free",
-      "basis": "discussion"
+      "basis": "discussion",
+      "highlights": [
+        {
+          "id": 51022339,
+          "by": "driese",
+          "text": "I think we arrived at a very interesting point regarding AI technology. Most people agree that AI will change everything, but not many people agree about the _how_."
+        },
+        {
+          "id": 51027550,
+          "by": "flying_sheep",
+          "text": "We should let parents (especially those parents who gave birth to great people) to guide how AI should work. Not by people who do not intend to have children. I think this is the only alignment that we need. Because from now…"
+        },
+        {
+          "id": 51020828,
+          "by": "jmfldn",
+          "text": "AI is a very high abstraction layer, so it depends what you mean by OS."
+        }
+      ]
     },
     {
       "id": 51021542,
@@ -41,7 +75,24 @@
       "comment": 51022045,
       "brief": "A user asks HN about their experience with DeepSeek harness, a tool that gained attention but has not received much attention since its announcement. The user has been using it daily since version 0.1 and finds it the best harness so far for them. They pair it with Incus containers and let it run wild, giving the best and fastest results. The user has been using it for 3 months now and has not faced any breaking bugs. The user is excited to try it now because they learned that Reasonix has retired its prefix cache-aligned parlour trick, which was moved straight into DeepSeek Harness. The user is also looking for other harnesses that are not Anthropic or OpenAI and has found 34 interesting plugins.",
       "model": "qwen-local-free",
-      "basis": "discussion"
+      "basis": "discussion",
+      "highlights": [
+        {
+          "id": 51022045,
+          "by": "v3ss0n",
+          "text": "I am using it daily since 0.1 version and it is the best harness so far for me."
+        },
+        {
+          "id": 51027294,
+          "by": "seanmcdirmid",
+          "text": "I use DSH Web, I started out with desktop but needed something that fit in a chrome tab and could be accessed remotely. It is pretty good for local models + DeepSeek, and pretty hackable as well. I got Gemini on Antigravity…"
+        },
+        {
+          "id": 51025134,
+          "by": "rootsudo",
+          "text": "Chinese model does what I want when I want. Doesn't sabotage. Half price during USA day/China Night = value, great, and fantastic."
+        }
+      ]
     },
     {
       "id": 51022452,
@@ -52,7 +103,27 @@
       "points": 57,
       "comments": 15,
       "quote": "Struggling to understand the impact of the new proofs for SHRINCS. Seems almost too good to be true,…",
-      "comment": 51023500
+      "comment": 51023500,
+      "highlights": [
+        {
+          "id": 51023500,
+          "by": "vibe42",
+          "text": "Struggling to understand the impact of the new proofs for SHRINCS."
+        },
+        {
+          "id": 51024294,
+          "by": "spongebobstoes",
+          "text": "this post claims that several of the papers released by anthropic are nonsense or useless"
+        },
+        {
+          "id": 51023769,
+          "by": "dosinga",
+          "text": "It's interesting and probably to be expected that a post analyzing what the results of work of a bunch of LLMs actually means, itself reads like it was written by an LLM. Not annoyingly so most of the time, but there's still…"
+        }
+      ],
+      "brief": "Anthropic released 222 cryptography notes with Lean formalizations. Symbolic Software analyzed them all to highlight ten worst cases in plain English. The main problem is that readers assume proofs match packaging due to dense material release without audit. Mechanism: Went through Anthropic's repository, explaining each case. Detail: Ten worst examples from the 222 notes were identified. Limitation: Not every developer can understand all formalized technical content quickly.",
+      "model": "qwen-local-free",
+      "basis": "article"
     },
     {
       "id": 51013015,
@@ -63,7 +134,27 @@
       "points": 560,
       "comments": 290,
       "quote": "Cool! I’ve been looking forward to seeing this get released. I was pretty negative about LLM use in…",
-      "comment": 51024567
+      "comment": 51024567,
+      "highlights": [
+        {
+          "id": 51013599,
+          "by": "z3z1ma",
+          "text": "I came in apprehensive. I read the docs, the post, and the repo, and came out of it thinking"
+        },
+        {
+          "id": 51014240,
+          "by": "ashkankiani",
+          "text": "I’m fatigued by vibecoded languages, but you actually added a lot of the features I consider essential for new languages, and in ways which are near identical to the language I’m working on, and you’re much further along in the process (because…"
+        },
+        {
+          "id": 51019094,
+          "by": "closetheloopdev",
+          "text": "To test how good DeepSeek V4.1 Flash is at writing Blood and also to make it easier for me to learn Blood, I had DeepSeek create six programs in Blood and then had it translate them to both TypeScript and Rust: https://github.com/closetheloop-dev/blood-samples"
+        }
+      ],
+      "brief": "The Blood language is an early pre-alpha systems programming language designed to compile directly into native code or WebAssembly for efficient execution on modern hardware. It includes features like incremental checks, property-based testing, model checking, memory safety, structured concurrency, and compile-time code generation. The implementation uses a checker that reuses previous results in incremental checks, tests generated inputs with shrinking failures, and generates JSON, command-line, and HTTP code using @derive. Blood also has its own libraries for native UI, SQL, HTTP, etc., making it easier to integrate into existing systems. However, due to the language's early state, there are known gaps in features like cryptography and TLS, which should not be used in production without further auditing.",
+      "model": "qwen-local-free",
+      "basis": "article"
     },
     {
       "id": 51007158,
@@ -74,7 +165,22 @@
       "points": 40,
       "comments": 3,
       "quote": "Nicely done. I do, however, wish it included uclibc(-ng), which is what I use at $DAYJOB where there's…",
-      "comment": 51024548
+      "comment": 51024548,
+      "highlights": [
+        {
+          "id": 51024548,
+          "by": "0x0203",
+          "text": "Nicely done. I do, however, wish it included uclibc(-ng), which is what I use at $DAYJOB where there's been talk about possibly moving to musl."
+        },
+        {
+          "id": 51023382,
+          "by": "aishli",
+          "text": "Very cool investigation - well done! Feedback, after having had a quick look at the README of your GitHub repo: I wish it had a TL;DR of your results... I'm curious about e.g. glibc vs. musl, but couldn't quite understand what your…"
+        }
+      ],
+      "brief": "The libcBench tool measures memcpy, memmove, memset, memcmp, bcmp, memchr, strlen functions across different C libraries on x86_64 and ARM architectures for 2026-12-21 through 2026-12-23. It tests each implementation against the standard edge cases to provide a benchmark for correctness and speed. The results are available in an interactive comparison adapted from ClickBench, but there were issues with EC2 instance timing on Arm systems due to their limited resources.",
+      "model": "qwen-local-free",
+      "basis": "article"
     },
     {
       "id": 51004233,
@@ -88,7 +194,24 @@
       "comment": 51023274,
       "brief": "vizbin is a tool that renders arbitrary byte streams as images to reveal hidden structure in unknown data. It uses width and projection probes to analyze the data, and can be used to reverse-engineer executables, firmware, and other binary files. The tool is format-agnostic and has no runtime dependencies, and can be used in the terminal or as an image viewer. It is written in Python and uses BMP, PNG, and SVG formats for output.",
       "model": "qwen-local-free",
-      "basis": "article"
+      "basis": "article",
+      "highlights": [
+        {
+          "id": 51023274,
+          "by": "Uncle_Brumpus",
+          "text": "This reminds me that I have some audio files spit out by a Ricoh RDC-2 digital camera from 1996. I had taken it to a rally a couple years ago and set it to record an audio clip immediately after taking a…"
+        },
+        {
+          "id": 51004280,
+          "by": "ycombiredd",
+          "text": "If you don’t want to read all of that, you may skip straight to the walk-through of the process described in the post at https://github.com/scottvr/vizbin/blob/main/docs/CASE-STUDY...."
+        },
+        {
+          "id": 51019665,
+          "by": "omgmajk",
+          "text": "Looks cool, will experiment with it tonight when I get home."
+        }
+      ]
     },
     {
       "id": 51019509,
@@ -102,7 +225,24 @@
       "comment": 51020384,
       "brief": "Elda is a language front-end to the Erlang compiler, offering a simpler syntax and a live-reloading shell. It allows Erlang code to call Elda code freely and use OTP. The language is still an experiment and may change between releases. Feedback is welcome. To install, build the VSCode extension package and install it in VS Code.",
       "model": "qwen-local-free",
-      "basis": "article"
+      "basis": "article",
+      "highlights": [
+        {
+          "id": 51020384,
+          "by": "rustyhancock",
+          "text": "I respect the goal, I used Erlang and later some elixir years ago and kept thinking how is this not more popular."
+        },
+        {
+          "id": 51020701,
+          "by": "shevy-java",
+          "text": "Elixir, Elda ... I feel that Erlang's biggest issue is its syntax. I don't fully see Elda as an improvement though; Elixir I'd agree that syntax-wise it was an improvement."
+        },
+        {
+          "id": 51020620,
+          "by": "vbezhenar",
+          "text": "Elda in Russian is male sexual organ, so it would be very funny name for some people, be aware of that."
+        }
+      ]
     },
     {
       "id": 51023701,
@@ -113,7 +253,27 @@
       "points": 118,
       "comments": 22,
       "quote": "With all those chip bans like the MATCH act, we can't count on China doing all the work…",
-      "comment": 51024707
+      "comment": 51024707,
+      "highlights": [
+        {
+          "id": 51025003,
+          "by": "teekert",
+          "text": "Nice! Have been using Mistral 5 Flash over the last hours, I'm pretty impressed! It feels a bit more intelligent (in a lean way) and is much faster than Mistral Large 4 (which means I get to keep my focus on my…"
+        },
+        {
+          "id": 51024884,
+          "by": "0o777",
+          "text": "One of the things that really improved reasoning models was verifying intermediate reasoning steps for correctness and not just the final result [1]"
+        },
+        {
+          "id": 51025458,
+          "by": "crossroadsguy",
+          "text": "What's the model (GLM 5.3 was not very helpful in such tasks) these days if I want to achieve/plan some \"techno-informational\" goal/work, not really coding? Like project planning (overview - before the coding or code plan starts), or say a deep analysis/exploration…"
+        }
+      ],
+      "brief": "GLM-5.4 is an advanced AI model developed by Loop Transformer that has been released on Hugging Face's platform for managed compute. To use it, developers need to run zai-org/GLM-5.4 and monitor its progress until completion before retrieving results. This code supports deployment with several frameworks including TensorFlow, PyTorch, and JAX. However, as of now, the specific framework that GLM-5.4 is optimized for remains unclear due to ongoing development work on improving efficiency across multiple platforms.",
+      "model": "qwen-local-free",
+      "basis": "article"
     },
     {
       "id": 51023585,
@@ -122,7 +282,27 @@
       "domain": "mattmahoney.net",
       "topic": "Other",
       "points": 11,
-      "comments": 0
+      "comments": 0,
+      "highlights": [
+        {
+          "id": 51026555,
+          "by": "omoikane",
+          "text": "Looks like the prize money for this one ended 10 years ago."
+        },
+        {
+          "id": 51025999,
+          "by": "vknyaz",
+          "text": "I remember that 35 years ago, projects like these were interesting—though they sometimes resulted in very slow algorithms, all for the sake of saving 10 bytes in a 100KB file. Nowadays, of course, there’s no shortage of computing resources, but then again,…"
+        },
+        {
+          "id": 51025205,
+          "by": "ptanaka",
+          "text": "The rules still cap runs at 4 GB and 6h on an i7 M620, while Dec's entries already hit up to 67 minutes and 3.8 GB."
+        }
+      ],
+      "brief": "The Calgary Compression Challenge is an ongoing contest where participants aim to create the smallest archive containing either the Calgary corpus or a program that outputs it when given other files as input within 6 hours on a Core i7 M620 with limited memory resources. Submissions must improve upon previous results by at least 1,000 bytes; archives are measured based on their file sizes plus name lengths and additional 4-byte padding per file, while programs run once for each provided file or none if no files are included in the archive. The Calgary corpus consists of 14 specific files with varying sizes that have been hashed to ensure uniqueness. Participants send submissions via email to Matt Mahoney at gmail.com; accepted entries will be posted along with their details and performance metrics, although changes can still occur due to rule modifications or other factors affecting eligibility for the contest.",
+      "model": "qwen-local-free",
+      "basis": "article"
     },
     {
       "id": 51001215,
@@ -133,7 +313,27 @@
       "points": 44,
       "comments": 3,
       "quote": "It is fascinating and very hacky and overwrought. Very neat and interesting, but I would not want to…",
-      "comment": 51024585
+      "comment": 51024585,
+      "highlights": [
+        {
+          "id": 51025237,
+          "by": "kstrauser",
+          "text": "I think of Curl as a crowning achievement: Daniel Stenberg is sufficiently brilliant that he could build something so inherently complex, with such catastrophic security implications for getting it wrong, and make it so reliable that it can be a foundation of…"
+        },
+        {
+          "id": 51025521,
+          "by": "Waraqa",
+          "text": "Curl supports 112 operating systems https://daniel.haxx.se/blog/2026/12/21/curl-2026-unwrapped-w..."
+        },
+        {
+          "id": 51026517,
+          "by": "asveikau",
+          "text": "There is a tendency of people to see patterns which are unfamiliar to them as hacky or ugly or brilliantly ingenious. curl is a legendary project, don't get me wrong, but if you have spent a long time reading and writing C…"
+        }
+      ],
+      "brief": "Curl is built around generic functions that C lacks, using method dispatch simulation and argument polymorphism through vararg fetching to achieve type checking at runtime. However, this approach can be verbose and error-prone due to reliance on macros for implementation details. This makes it suitable for complex networking tasks but less intuitive or efficient in simpler scenarios where explicit structuring of code is preferred.",
+      "model": "qwen-local-free",
+      "basis": "article"
     },
     {
       "id": 51002059,
@@ -144,7 +344,24 @@
       "points": 77,
       "comments": 1,
       "quote": "I assume it borrows the name from Learn You a Haskell for Great Good [0], and I can't…",
-      "comment": 51024108
+      "comment": 51024108,
+      "highlights": [
+        {
+          "id": 51027394,
+          "by": "vintermann",
+          "text": "It's been a long time since I saw a Haskell meme template in the wild."
+        },
+        {
+          "id": 51024108,
+          "by": "falcor84",
+          "text": "I assume it borrows the name from Learn You a Haskell for Great Good [0], and I can't help but feel that it loses a lot of that Borat elegance by dropping the \"a\"."
+        },
+        {
+          "id": 51026673,
+          "by": "notcoffeetable",
+          "text": "My doctorate research was in Galois theory in positive characteristic. It's exciting to see this type of write up as it's a very strong toolkit that we don't see applied as widely as I believe it can be. Will be reading though,…"
+        }
+      ]
     },
     {
       "id": 51023662,
@@ -153,7 +370,10 @@
       "domain": "xda-developers.com",
       "topic": "Programming",
       "points": 5,
-      "comments": 0
+      "comments": 0,
+      "brief": "The article describes an investigation into Pangram's AI detection tool by authoring three months of research using their methodology to identify false positives in self-written articles. The findings reveal that changing year information or copying text can significantly alter results, raising concerns about its reliability and potential misuse. This highlights the need for developers to be cautious when deploying such tools in high-stakes applications where accuracy is crucial.",
+      "model": "qwen-local-free",
+      "basis": "article"
     },
     {
       "id": 51015316,
@@ -164,7 +384,27 @@
       "points": 72,
       "comments": 13,
       "quote": "Okay, that’s fair. Someone could troll the web for png files and find the ones with color in…",
-      "comment": 51015856
+      "comment": 51015856,
+      "highlights": [
+        {
+          "id": 51024780,
+          "by": "officeplant",
+          "text": "I'm confused, do people not just crop out everything but what you want left? Why would you not delete the other areas entirely."
+        },
+        {
+          "id": 51015856,
+          "by": "hyperhello",
+          "text": "Okay, that’s fair. Someone could troll the web for png files and find the ones with color in the alpha very easily. What compression tools don’t actually remove the data? Does Preview or Photoshop’s magic wand+delete key?"
+        },
+        {
+          "id": 51015877,
+          "by": "CodesInChaos",
+          "text": "I'm surprised that modern image formats don't use pre-muliplied alpha."
+        }
+      ],
+      "brief": "Astra discovered that PNG images can contain hidden information beyond their pixel data. By setting alpha values to non-zero, developers could make background elements invisible but still retain color details. This was not considered a bug by PNG spec creators; it's essential for creating semi-transparent objects like hair and fur in graphics design software. However, this feature also allows for the potential exposure of private information if used improperly or without proper encryption methods to protect sensitive data.",
+      "model": "qwen-local-free",
+      "basis": "article"
     },
     {
       "id": 51005157,
@@ -178,7 +418,24 @@
       "comment": 51005812,
       "brief": "Bosch launches official heat pump APIs for local and remote access, which is cool. However, the WiFi module alone is 250 Euros, and the pumps are 7-11k depending on size. The DIY community has developed an API interface for Panasonic heatpumps, and Bosch is considering doing the same. In a pre-ai-assisted-hacking world, APIs would be cool, but they could be vulnerable to attacks. Bosch should do this for all their appliances, including the 500 series dishwasher.",
       "model": "qwen-local-free",
-      "basis": "discussion"
+      "basis": "discussion",
+      "highlights": [
+        {
+          "id": 51005812,
+          "by": "ffritz",
+          "text": "This is cool. I'm currently renovating our house and am in the market for a heatpump. Bosch is expensive though, the WiFi module alone is 250 Euros, at least that's what my contractor quoted. The pumps are 7-11k depending on size."
+        },
+        {
+          "id": 51007073,
+          "by": "cheekygeeky",
+          "text": "In a pre-ai-assisted-hacking world, this would be pretty cool. But I fear that, just as Kodak is renewing production of unhackable microfilm for archival purposes, so we are going to see APIs going away, because each one is an attack surface."
+        },
+        {
+          "id": 51005861,
+          "by": "poisonborz",
+          "text": "Really nice, I wonder what the company-internal story is. Was this championed by an enthusiastic manager or a fringe team?"
+        }
+      ]
     },
     {
       "id": 51023061,
@@ -189,7 +446,17 @@
       "points": 13,
       "comments": 1,
       "quote": "I'll bet dollars to donuts that this was introduced after the move to AI coding for Node.js.",
-      "comment": 51024073
+      "comment": 51024073,
+      "highlights": [
+        {
+          "id": 51024073,
+          "by": "lelanthran",
+          "text": "I'll bet dollars to donuts that this was introduced after the move to AI coding for Node.js."
+        }
+      ],
+      "brief": "A critical vulnerability was discovered in Node.js's JSON.parse function, allowing attackers to crash or execute code on server-side applications that accept unauthenticated JSON inputs. Microsoft has not observed exploitation but public proof-of-concept demonstrates this can happen with a single request. Upgrading Node.js versions is the only fix recommended by security teams due to its widespread use and potential for denial-of-service attacks being more immediate threats until all processes are updated.",
+      "model": "qwen-local-free",
+      "basis": "article"
     },
     {
       "id": 51016411,
@@ -203,7 +470,24 @@
       "comment": 51023342,
       "brief": "On December 8, Cloudflare's Responsible AI page stated that they do not train large language models (LLMs) themselves, so customers never need to worry about their data being used to train LLMs. However, by December 15, that sentence had been removed. Cloudflare now trains their own models, such as Clef and Clef-flash, which are fine-tuned versions of Qwen. The \"we don't train LLMs\" statement was no longer accurate, as they released their own models in October. Cloudflare may be able to gather training data from sites using their antibot protection, but they have not clarified this point.",
       "model": "qwen-local-free",
-      "basis": "discussion"
+      "basis": "discussion",
+      "highlights": [
+        {
+          "id": 51027633,
+          "by": "h8f1z",
+          "text": "I feel betrayed. I thought of all the people, CF was the only company I could trust."
+        },
+        {
+          "id": 51023342,
+          "by": "wastedpotencial",
+          "text": "I'm hosting my static assets in Cloudflare and I can't stop feeling like I'm betraying my users and the open internet, with my 1/1googol traffic%, but the value they provide is too good."
+        },
+        {
+          "id": 51017216,
+          "by": "dmk",
+          "text": "They released their own models in October, Clef and Clef-flash, basically fine tuned Qwen. So the \"we don't train LLMs\" sentence just wasn't true anymore. I'd be more curious about the RL fine tuning thing they launched with it that runs on…"
+        }
+      ]
     },
     {
       "id": 51019239,
@@ -214,7 +498,27 @@
       "points": 96,
       "comments": 20,
       "quote": "> Why not just train a small model? > As we show in the above figure, the best…",
-      "comment": 51020097
+      "comment": 51020097,
+      "highlights": [
+        {
+          "id": 51020689,
+          "by": "jminnl",
+          "text": "This article would be a lot more significant if they published the weights and the code."
+        },
+        {
+          "id": 51020900,
+          "by": "nukanse",
+          "text": "Models should be trained to be aware of their own internal vectors, and to be able to answer questions about them, so they could answer questions like which concepts are absent on their internal representation that could potentially be useful"
+        },
+        {
+          "id": 51020065,
+          "by": "npodbielski",
+          "text": "So they improved Qwen 4 but did not share it with the world to test it? Is this they page? https://huggingface.co/double-ai ? No models there. It is nice claim but if others cannot validate it..."
+        }
+      ],
+      "brief": "This article discusses targeted model compression techniques that lead to compute multipliers. The system is trained to understand its internal vectors and answer questions about them. It improved Qwen 4 but did not share it publicly for validation by others, raising concerns over exclusivity in sharing research results. Developers should be cautious when adopting such methods without proper testing or documentation from the original creators.",
+      "model": "qwen-local-free",
+      "basis": "discussion"
     }
   ]
 }

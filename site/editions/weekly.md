@@ -4,13 +4,13 @@
 
 AI · 952 points · [Discussion](https://news.ycombinator.com/item?id=51019938)
 
-Reader excerpt · This is good! It teaches the lesson of what happens when you become dependent on someone elses SaaS…
+HN discussion summary · Claude has stopped allowing users to modify their protocols or boards across all models due to user frustration. A protocol was developed for ruminant planning workflow with redactions of confusing Opus 5.6 content. Claude's refusal now includes half the time claiming there is nothing more to be done, despite explicit refusals in past sessions. This change reflects a shift from specific tool issues to broader dissatisfaction among users. However, it remains unclear how this affects ongoing projects or future developments with Claude.
 
 ## [Linux on Apple Silicon M1\-M6](<https://aurorasilicon.org/>)
 
 Infrastructure · 850 points · [Discussion](https://news.ycombinator.com/item?id=51006486)
 
-Reader excerpt · Been running the alphas on a M1 Air, an M4 Air, and an M5 Max MBP for a…
+Article summary · Aurora Silicon has created installers for Linux distributions that work on Apple's M1-M6 chips. They adapt kernel and drivers to enable display, speakers, Wi-Fi, and Windows booting directly on Macs using these processors. Omarchy is their flagship distribution; it sets up multiple Linux variants including KDE Plasma, GNOME or minimal shells with Ubuntu-based editions for a wide range of users. While they've developed the necessary drivers for running Windows on Apple Silicon, there's uncertainty about how well this will work in practice due to hardware differences and compatibility issues.
 
 ## [Cloudflare\'s Responsible AI page stops saying they don\'t train LLMs on your data](<https://news.ycombinator.com/item?id=51016411>)
 
@@ -22,7 +22,7 @@ HN discussion summary · On December 8, Cloudflare's Responsible AI page stated 
 
 Open source · 560 points · [Discussion](https://news.ycombinator.com/item?id=51013015)
 
-Reader excerpt · Cool! I’ve been looking forward to seeing this get released. I was pretty negative about LLM use in…
+Article summary · The Blood language is an early pre-alpha systems programming language designed to compile directly into native code or WebAssembly for efficient execution on modern hardware. It includes features like incremental checks, property-based testing, model checking, memory safety, structured concurrency, and compile-time code generation. The implementation uses a checker that reuses previous results in incremental checks, tests generated inputs with shrinking failures, and generates JSON, command-line, and HTTP code using @derive. Blood also has its own libraries for native UI, SQL, HTTP, etc., making it easier to integrate into existing systems. However, due to the language's early state, there are known gaps in features like cryptography and TLS, which should not be used in production without further auditing.
 
 ## [Bosch launches official heat pump APIs for local and remote access](<https://developer.bosch-homecomfortgroup.com/>)
 
@@ -34,7 +34,7 @@ HN discussion summary · Bosch launches official heat pump APIs for local and re
 
 Programming · 478 points · [Discussion](https://news.ycombinator.com/item?id=50998293)
 
-Reader excerpt · Meta comment, but I hate how the standard way of writing headlines that skip words make the headlines…
+Article summary · The New York governor vetoed an act that would have restricted automated web scraping without disclosing information about tools used to gather data. This decision protects the open internet by ensuring researchers, journalists, cybersecurity professionals, and others can use anonymous crawlers for their work. The bill could stifle independent journalism by limiting access to publicly available information. However, it's unclear how this veto will be enforced or what other measures are needed to balance privacy with free expression on the web.
 
 ## [Ask HN\: Will \"AI Safety and Guardrails\" ultimately lead us to a dystopia\?](<https://news.ycombinator.com/item?id=51020354>)
 
@@ -46,7 +46,7 @@ HN discussion summary · The discussion on HN explores the potential future of A
 
 AI · 294 points · [Discussion](https://news.ycombinator.com/item?id=51019176)
 
-Reader excerpt · I am starting to feel the slowdown from likely a severe lack of compute from the Chinese labs,…
+Article summary · Moonshot Kimi 3.2 Flash is an API designed for high-performance work with reasoning effort. It optimizes workflows by enabling parallel agentic coding and fast inference processing tasks like document analysis or financial metrics extraction. In a Blender scene, it reduced execution time while using less tokens when paired with K3.1 Pro. Everyday scientific research benefits from this tool's ability to handle low-level data cleaning, figure generation, manuscript formatting, and extracting key figures from filings for investment decisions. However, users may find its over-explanation feature impractical due to the need to specify output length or format explicitly in their prompts.
 
 ## [UTM 5 brings snapshots and disposable VMs to Apple Virtualization](<https://github.com/utmapp/UTM/releases/tag/v5.0.8>)
 
@@ -58,4 +58,4 @@ Article summary · The UTM 5 update brings snapshots and disposable VMs to Apple
 
 Programming · 219 points · [Discussion](https://news.ycombinator.com/item?id=50975459)
 
-Reader excerpt · Maybe early, but I mourn the loss of the joy of humans writing ruby. It was peak human…
+Article summary · Ruby 4.1 is designed for efficient memory use due to improvements like smaller GC slots which reduce overall memory usage by 15MB. This version of Ruby outperforms previous versions on RailsBench with an optimized app, demonstrating its adaptability in resource-constrained environments. However, the exact savings come from multiple optimizations including hash size reductions and reduced instruction sequences, each contributing to a total efficiency boost.

@@ -10,7 +10,27 @@
       "points": 952,
       "comments": 365,
       "quote": "This is good! It teaches the lesson of what happens when you become dependent on someone elses SaaS…",
-      "comment": 51021679
+      "comment": 51021679,
+      "highlights": [
+        {
+          "id": 51026176,
+          "by": "belden",
+          "text": "Sometime over summer, I developed a ruminant planning workflow, where planning acts like a cow’s chambered stomach:"
+        },
+        {
+          "id": 51024998,
+          "by": "flessner",
+          "text": "I just had Codex review a confusing Opus 5.6 session. I had to redact parts of it, but the point is clear. Astra 6.3 called the pattern \"concerning\"."
+        },
+        {
+          "id": 51027627,
+          "by": "3princip",
+          "text": "Putting aside frustration that my tools refuse work and give me lessons in morality every so often, the main reason I finally cancelled my claude subscription was that it would no longer do the work. Gone are explicit refusals, it just claims…"
+        }
+      ],
+      "brief": "Claude has stopped allowing users to modify their protocols or boards across all models due to user frustration. A protocol was developed for ruminant planning workflow with redactions of confusing Opus 5.6 content. Claude's refusal now includes half the time claiming there is nothing more to be done, despite explicit refusals in past sessions. This change reflects a shift from specific tool issues to broader dissatisfaction among users. However, it remains unclear how this affects ongoing projects or future developments with Claude.",
+      "model": "qwen-local-free",
+      "basis": "discussion"
     },
     {
       "id": 51006486,
@@ -21,7 +41,27 @@
       "points": 850,
       "comments": 701,
       "quote": "Been running the alphas on a M1 Air, an M4 Air, and an M5 Max MBP for a…",
-      "comment": 51006575
+      "comment": 51006575,
+      "highlights": [
+        {
+          "id": 51006575,
+          "by": "erikwb",
+          "text": "Been running the alphas on a M1 Air, an M4 Air, and an M5 Max MBP for a couple of months - it's excellent. Everything works, it's fast, battery is great, deep sleep works, etc."
+        },
+        {
+          "id": 51009525,
+          "by": "abc42",
+          "text": "I'm happy that Omarchy is rising the bar for hardware support here. Linux ARM has been a really neglected part of the ecosystem, although Asahi Linux did superb pioneering work there. Their insistence of not allowing LLM code has already made them…"
+        },
+        {
+          "id": 51007312,
+          "by": "prateevk",
+          "text": "Now I can actually consider getting a macbook. For some reason, I've never liked the MacOS user experience, probably because of Apple's guardrails, but I always liked the hardware. With all my Windows systems the first thing I always do is dual…"
+        }
+      ],
+      "brief": "Aurora Silicon has created installers for Linux distributions that work on Apple's M1-M6 chips. They adapt kernel and drivers to enable display, speakers, Wi-Fi, and Windows booting directly on Macs using these processors. Omarchy is their flagship distribution; it sets up multiple Linux variants including KDE Plasma, GNOME or minimal shells with Ubuntu-based editions for a wide range of users. While they've developed the necessary drivers for running Windows on Apple Silicon, there's uncertainty about how well this will work in practice due to hardware differences and compatibility issues.",
+      "model": "qwen-local-free",
+      "basis": "article"
     },
     {
       "id": 51016411,
@@ -35,7 +75,24 @@
       "comment": 51023342,
       "brief": "On December 8, Cloudflare's Responsible AI page stated that they do not train large language models (LLMs) themselves, so customers never need to worry about their data being used to train LLMs. However, by December 15, that sentence had been removed. Cloudflare now trains their own models, such as Clef and Clef-flash, which are fine-tuned versions of Qwen. The \"we don't train LLMs\" statement was no longer accurate, as they released their own models in October. Cloudflare may be able to gather training data from sites using their antibot protection, but they have not clarified this point.",
       "model": "qwen-local-free",
-      "basis": "discussion"
+      "basis": "discussion",
+      "highlights": [
+        {
+          "id": 51027633,
+          "by": "h8f1z",
+          "text": "I feel betrayed. I thought of all the people, CF was the only company I could trust."
+        },
+        {
+          "id": 51023342,
+          "by": "wastedpotencial",
+          "text": "I'm hosting my static assets in Cloudflare and I can't stop feeling like I'm betraying my users and the open internet, with my 1/1googol traffic%, but the value they provide is too good."
+        },
+        {
+          "id": 51017216,
+          "by": "dmk",
+          "text": "They released their own models in October, Clef and Clef-flash, basically fine tuned Qwen. So the \"we don't train LLMs\" sentence just wasn't true anymore. I'd be more curious about the RL fine tuning thing they launched with it that runs on…"
+        }
+      ]
     },
     {
       "id": 51013015,
@@ -46,7 +103,27 @@
       "points": 560,
       "comments": 290,
       "quote": "Cool! I’ve been looking forward to seeing this get released. I was pretty negative about LLM use in…",
-      "comment": 51024567
+      "comment": 51024567,
+      "highlights": [
+        {
+          "id": 51013599,
+          "by": "z3z1ma",
+          "text": "I came in apprehensive. I read the docs, the post, and the repo, and came out of it thinking"
+        },
+        {
+          "id": 51014240,
+          "by": "ashkankiani",
+          "text": "I’m fatigued by vibecoded languages, but you actually added a lot of the features I consider essential for new languages, and in ways which are near identical to the language I’m working on, and you’re much further along in the process (because…"
+        },
+        {
+          "id": 51019094,
+          "by": "closetheloopdev",
+          "text": "To test how good DeepSeek V4.1 Flash is at writing Blood and also to make it easier for me to learn Blood, I had DeepSeek create six programs in Blood and then had it translate them to both TypeScript and Rust: https://github.com/closetheloop-dev/blood-samples"
+        }
+      ],
+      "brief": "The Blood language is an early pre-alpha systems programming language designed to compile directly into native code or WebAssembly for efficient execution on modern hardware. It includes features like incremental checks, property-based testing, model checking, memory safety, structured concurrency, and compile-time code generation. The implementation uses a checker that reuses previous results in incremental checks, tests generated inputs with shrinking failures, and generates JSON, command-line, and HTTP code using @derive. Blood also has its own libraries for native UI, SQL, HTTP, etc., making it easier to integrate into existing systems. However, due to the language's early state, there are known gaps in features like cryptography and TLS, which should not be used in production without further auditing.",
+      "model": "qwen-local-free",
+      "basis": "article"
     },
     {
       "id": 51005157,
@@ -60,7 +137,24 @@
       "comment": 51005812,
       "brief": "Bosch launches official heat pump APIs for local and remote access, which is cool. However, the WiFi module alone is 250 Euros, and the pumps are 7-11k depending on size. The DIY community has developed an API interface for Panasonic heatpumps, and Bosch is considering doing the same. In a pre-ai-assisted-hacking world, APIs would be cool, but they could be vulnerable to attacks. Bosch should do this for all their appliances, including the 500 series dishwasher.",
       "model": "qwen-local-free",
-      "basis": "discussion"
+      "basis": "discussion",
+      "highlights": [
+        {
+          "id": 51005812,
+          "by": "ffritz",
+          "text": "This is cool. I'm currently renovating our house and am in the market for a heatpump. Bosch is expensive though, the WiFi module alone is 250 Euros, at least that's what my contractor quoted. The pumps are 7-11k depending on size."
+        },
+        {
+          "id": 51007073,
+          "by": "cheekygeeky",
+          "text": "In a pre-ai-assisted-hacking world, this would be pretty cool. But I fear that, just as Kodak is renewing production of unhackable microfilm for archival purposes, so we are going to see APIs going away, because each one is an attack surface."
+        },
+        {
+          "id": 51005861,
+          "by": "poisonborz",
+          "text": "Really nice, I wonder what the company-internal story is. Was this championed by an enthusiastic manager or a fringe team?"
+        }
+      ]
     },
     {
       "id": 50998293,
@@ -71,7 +165,27 @@
       "points": 478,
       "comments": 120,
       "quote": "Meta comment, but I hate how the standard way of writing headlines that skip words make the headlines…",
-      "comment": 51021390
+      "comment": 51021390,
+      "highlights": [
+        {
+          "id": 51021390,
+          "by": "slazaro",
+          "text": "Meta comment, but I hate how the standard way of writing headlines that skip words make the headlines ambiguous. Reading the headline only, it can be interpreted and rephrased as \"The New York governor is vetoing a threat to the open web\"…"
+        },
+        {
+          "id": 51013305,
+          "by": "rafram",
+          "text": "Good. Hochul has been a good check on some of the legislature's worst impulses lately (see also, in a totally separate arena, https://www.nytimes.com/2026/12/18/nyregion/hochul-subway-tr... )."
+        },
+        {
+          "id": 51014008,
+          "by": "onemoresoop",
+          "text": "This bill was too broad but I wonder if that was on purpose. Right now AI companies benefit from this a lot but so does the open web. It remains to be seen if AI companies kill the open web with their…"
+        }
+      ],
+      "brief": "The New York governor vetoed an act that would have restricted automated web scraping without disclosing information about tools used to gather data. This decision protects the open internet by ensuring researchers, journalists, cybersecurity professionals, and others can use anonymous crawlers for their work. The bill could stifle independent journalism by limiting access to publicly available information. However, it's unclear how this veto will be enforced or what other measures are needed to balance privacy with free expression on the web.",
+      "model": "qwen-local-free",
+      "basis": "article"
     },
     {
       "id": 51020354,
@@ -85,7 +199,24 @@
       "comment": 51022339,
       "brief": "The discussion on HN explores the potential future of AI as the primary interface with technology, raising concerns about the safety and guardrails of AI. The author suggests that AI safety could lead to a dystopian future, with AI becoming the sole interface for all interactions, including banking and messaging. The author also raises concerns about the control of information and the potential for AI to become a tool for surveillance and punishment. The discussion is characterized by a sense of urgency and a desire to avoid a dystopian future, with some arguing for open-source models and others for strict safety regulations.",
       "model": "qwen-local-free",
-      "basis": "discussion"
+      "basis": "discussion",
+      "highlights": [
+        {
+          "id": 51022339,
+          "by": "driese",
+          "text": "I think we arrived at a very interesting point regarding AI technology. Most people agree that AI will change everything, but not many people agree about the _how_."
+        },
+        {
+          "id": 51027550,
+          "by": "flying_sheep",
+          "text": "We should let parents (especially those parents who gave birth to great people) to guide how AI should work. Not by people who do not intend to have children. I think this is the only alignment that we need. Because from now…"
+        },
+        {
+          "id": 51020828,
+          "by": "jmfldn",
+          "text": "AI is a very high abstraction layer, so it depends what you mean by OS."
+        }
+      ]
     },
     {
       "id": 51019176,
@@ -96,7 +227,27 @@
       "points": 294,
       "comments": 91,
       "quote": "I am starting to feel the slowdown from likely a severe lack of compute from the Chinese labs,…",
-      "comment": 51020631
+      "comment": 51020631,
+      "highlights": [
+        {
+          "id": 51020631,
+          "by": "minraws",
+          "text": "I am starting to feel the slowdown from likely a severe lack of compute from the Chinese labs, I feel like distillation more than made up for it, but I also feel like once they get newer chips out, better HBM and…"
+        },
+        {
+          "id": 51020702,
+          "by": "throwaway29313",
+          "text": "Do we know it's size and architecture yet? MoE, number of active parameters, uses engram etc.?"
+        },
+        {
+          "id": 51021033,
+          "by": "thatsabadlook",
+          "text": "Nice. I'm really glad to see flash models getting updates. I see a lot of people talking trash. It's a flash model, the goal isnt to automate all of humanity lol. It's to provide fast useful inference at a price point consumers…"
+        }
+      ],
+      "brief": "Moonshot Kimi 3.2 Flash is an API designed for high-performance work with reasoning effort. It optimizes workflows by enabling parallel agentic coding and fast inference processing tasks like document analysis or financial metrics extraction. In a Blender scene, it reduced execution time while using less tokens when paired with K3.1 Pro. Everyday scientific research benefits from this tool's ability to handle low-level data cleaning, figure generation, manuscript formatting, and extracting key figures from filings for investment decisions. However, users may find its over-explanation feature impractical due to the need to specify output length or format explicitly in their prompts.",
+      "model": "qwen-local-free",
+      "basis": "article"
     },
     {
       "id": 51018472,
@@ -110,7 +261,24 @@
       "comment": 51023346,
       "brief": "The UTM 5 update brings snapshots and disposable VMs to Apple Virtualization, DirectX graphics support for Windows, Vulkan 1.3 graphics support for Linux, and improved touch controls on iOS. The new graphics driver for Windows 11 is still experimental and may cause instability in the system. The update also fixes several bugs and adds new features such as USB device passing, Secure Boot for Linux, and new networking modes.",
       "model": "qwen-local-free",
-      "basis": "article"
+      "basis": "article",
+      "highlights": [
+        {
+          "id": 51019346,
+          "by": "radicality",
+          "text": "I’ve been running this for a while on my mac, virtualizing MacOs to put chatgpt and other agentic apps there."
+        },
+        {
+          "id": 51023346,
+          "by": "ziggy42",
+          "text": "I considered using UTM a few weeks ago but I needed only a very small fraction of its features, so I put together https://github.com/ziggy42/vetro . It's much much simpler, macOS only, arm64 only, Linux VMs only etc but does everything and only…"
+        },
+        {
+          "id": 51020078,
+          "by": "stuaxo",
+          "text": "I tried using UTM a few years ago, when I hit issues and tried asking on the discord the main reaction seemed to be surprise I was using it for actual work rather than help."
+        }
+      ]
     },
     {
       "id": 50975459,
@@ -121,7 +289,27 @@
       "points": 219,
       "comments": 123,
       "quote": "Maybe early, but I mourn the loss of the joy of humans writing ruby. It was peak human…",
-      "comment": 51008322
+      "comment": 51008322,
+      "highlights": [
+        {
+          "id": 51008322,
+          "by": "anilgulecha",
+          "text": "Maybe early, but I mourn the loss of the joy of humans writing ruby."
+        },
+        {
+          "id": 51012250,
+          "by": "alexpadula",
+          "text": "I really loved Ruby and ROR back in the day. Recently I went on Github and found a slew of old projects in ROR, was peak 12 years ago!"
+        },
+        {
+          "id": 51010947,
+          "by": "NetMageSCW",
+          "text": "I didn’t notice any discussion about performance impact of some of these changes. Two bit state flags are compact but not faster read than even one byte state flags."
+        }
+      ],
+      "brief": "Ruby 4.1 is designed for efficient memory use due to improvements like smaller GC slots which reduce overall memory usage by 15MB. This version of Ruby outperforms previous versions on RailsBench with an optimized app, demonstrating its adaptability in resource-constrained environments. However, the exact savings come from multiple optimizations including hash size reductions and reduced instruction sequences, each contributing to a total efficiency boost.",
+      "model": "qwen-local-free",
+      "basis": "article"
     }
   ]
 }
