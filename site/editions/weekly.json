@@ -1,0 +1,115 @@
+{
+  "edition": "Week through 2026-12-23",
+  "stories": [
+    {
+      "id": 51019938,
+      "title": "Tell HN: Claude Is Stopping My Everything",
+      "url": "https://news.ycombinator.com/item?id=51019938",
+      "domain": "news.ycombinator.com",
+      "topic": "AI",
+      "points": 952,
+      "comments": 365,
+      "quote": "This is good! It teaches the lesson of what happens when you become dependent on someone elses SaaS…",
+      "comment": 51021679
+    },
+    {
+      "id": 51006486,
+      "title": "Linux on Apple Silicon M1-M6",
+      "url": "https://aurorasilicon.org/",
+      "domain": "aurorasilicon.org",
+      "topic": "Infrastructure",
+      "points": 850,
+      "comments": 701,
+      "quote": "Been running the alphas on a M1 Air, an M4 Air, and an M5 Max MBP for a…",
+      "comment": 51006575
+    },
+    {
+      "id": 51016411,
+      "title": "Cloudflare's Responsible AI page stops saying they don't train LLMs on your data",
+      "url": "https://news.ycombinator.com/item?id=51016411",
+      "domain": "news.ycombinator.com",
+      "topic": "AI",
+      "points": 701,
+      "comments": 84,
+      "quote": "I'm hosting my static assets in Cloudflare and I can't stop feeling like I'm betraying my users and…",
+      "comment": 51023342
+    },
+    {
+      "id": 51013015,
+      "title": "The Blood programming language",
+      "url": "https://github.com/anomalyco/blood",
+      "domain": "github.com",
+      "topic": "Open source",
+      "points": 560,
+      "comments": 290,
+      "quote": "Cool! I’ve been looking forward to seeing this get released. I was pretty negative about LLM use in…",
+      "comment": 51024567
+    },
+    {
+      "id": 51005157,
+      "title": "Bosch launches official heat pump APIs for local and remote access",
+      "url": "https://developer.bosch-homecomfortgroup.com/",
+      "domain": "developer.bosch-homecomfortgroup.com",
+      "topic": "Programming",
+      "points": 491,
+      "comments": 264,
+      "quote": "This is cool. I'm currently renovating our house and am in the market for a heatpump. Bosch is…",
+      "comment": 51005812
+    },
+    {
+      "id": 50998293,
+      "title": "New York governor vetoes threat to the open web",
+      "url": "https://www.eff.org/deeplinks/2026/12/victory-ny-gov-hochul-vetoes-threat-open-web",
+      "domain": "eff.org",
+      "topic": "Programming",
+      "points": 478,
+      "comments": 120,
+      "quote": "Meta comment, but I hate how the standard way of writing headlines that skip words make the headlines…",
+      "comment": 51021390
+    },
+    {
+      "id": 51020354,
+      "title": "Ask HN: Will \"AI Safety and Guardrails\" ultimately lead us to a dystopia?",
+      "url": "https://news.ycombinator.com/item?id=51020354",
+      "domain": "news.ycombinator.com",
+      "topic": "AI",
+      "points": 340,
+      "comments": 237,
+      "quote": "I think we arrived at a very interesting point regarding AI technology. Most people agree that AI will…",
+      "comment": 51022339
+    },
+    {
+      "id": 51019176,
+      "title": "Moonshot Kimi 3.2 Flash",
+      "url": "https://platform.kimi.ai/docs/guide/kimi-k3-2-flash-quickstart",
+      "domain": "platform.kimi.ai",
+      "topic": "AI",
+      "points": 294,
+      "comments": 91,
+      "quote": "I am starting to feel the slowdown from likely a severe lack of compute from the Chinese labs,…",
+      "comment": 51020631
+    },
+    {
+      "id": 51018472,
+      "title": "UTM 5 brings snapshots and disposable VMs to Apple Virtualization",
+      "url": "https://github.com/utmapp/UTM/releases/tag/v5.0.8",
+      "domain": "github.com",
+      "topic": "Open source",
+      "points": 283,
+      "comments": 29,
+      "quote": "I considered using UTM a few weeks ago but I needed only a very small fraction of its…",
+      "comment": 51023346
+    },
+    {
+      "id": 50975459,
+      "title": "Ruby 4.1 is the most memory efficient version of Ruby",
+      "url": "https://railsatscale.com/2026-12-19-ruby-4-1-is-the-most-memory-efficient-version-of-ruby/",
+      "domain": "railsatscale.com",
+      "topic": "Programming",
+      "points": 219,
+      "comments": 123,
+      "quote": "Maybe early, but I mourn the loss of the joy of humans writing ruby. It was peak human…",
+      "comment": 51008322
+    }
+  ]
+}

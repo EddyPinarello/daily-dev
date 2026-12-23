@@ -6,7 +6,11 @@ GitHub Actions requests an edition at **06:00 and 16:00 Europe/Rome**, including
 
 Each edition selects up to 18 stories from the [Hacker News API](https://github.com/HackerNews/API), prioritizing developer topics and limiting repeat topics. It skips matching URLs and titles from the previous four editions. Scores and comments are snapshots.
 
-Only public post titles, post text and selected comments are sent to the free DeepSeek Flash endpoint. No keys or paid model fallbacks are configured. AI briefs describe discussions, not the contents of linked articles. If the model is unavailable, the page links short reader excerpts or shows just the headline and discussion. User comments represent their authors' opinions.
+Reorder [models.json](models.json) to choose which model runs first for future editions. The generator tries each listed free OpenCode model in order for unfinished stories. Use an empty list to turn off AI. Only public HN titles, post text and selected comments go to the configured endpoint. No keys or paid models are used. AI briefs describe discussions, not the contents of linked articles. If the model is unavailable, the page links short reader excerpts or shows just the headline and discussion. User comments represent their authors' opinions.
+
+Open the edition menu for the weekly recap. It ranks the ten highest scoring distinct URLs from the last seven calendar days using points at collection. Reading time covers the visible digest at 220 words per minute. Markdown is for reading and JSON powers the site. No database is required.
+
+On iPhone, open the site in Safari, tap Share, choose Add to Home Screen, turn on Open as Web App and tap Add. The app loads the live GitHub Pages site and requires an internet connection.
 
 Search covers archived editions. Stars and theme preferences stay in your browser. This independent site has no affiliation with Hacker News or Y Combinator.
 

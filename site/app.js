@@ -30,7 +30,7 @@ function card(s,i){
   link(s.title,s.url,node('h2','',box))
   if(s.brief || s.quote){
     const p=node('p',s.brief || '“'+s.quote+'”',box)
-    if(s.brief) node('small',' · AI discussion brief',p)
+    if(s.brief) node('small',' · '+(s.model||'AI').split('-')[0]+' brief',p)
     else link(' HN comment ↗',hn(s.comment),p)
   }
   const meta=node('div','',box,'byline')
@@ -57,10 +57,11 @@ async function load(id){
 }
 async function render(){
   const rev=++revision, id=el('archive').value, q=el('search').value.toLowerCase().trim()
-  const across=q || topic==='Saved'
-  el('date').textContent=across?'All editions':pretty(id)+' · '+clock(id)+' Rome'
-  el('edition').replaceChildren(across?(topic==='Saved'?'Saved stories':'Search results'):(clock(id)==='06:00'?'Morning edition':'Afternoon edition'))
+  const across=q || topic==='Saved', weekly=id==='weekly'
+  el('date').textContent=across?'All editions':weekly?'Seven days through '+pretty(editions[0]):pretty(id)+' · '+clock(id)+' Rome'
+  el('edition').replaceChildren(across?(topic==='Saved'?'Saved stories':'Search results'):weekly?'Weekly recap':(clock(id)==='06:00'?'Morning edition':'Afternoon edition'))
   node('span','.',el('edition'))
+  el('subtitle').textContent=weekly && !across?'Top stories by Hacker News points':'Hacker News · 06:00 and 16:00 Rome time'
   el('md').href='editions/'+id+'.md'
   el('md').hidden=!!across
   el('status').textContent='Loading…'
@@ -79,7 +80,8 @@ async function render(){
       return (topic==='All'||topic===s.topic||(topic==='Saved'&&saved.has(s.id))) &&
         [s.title,s.domain,s.brief,s.quote,s.topic].join(' ').toLowerCase().includes(q)
     })
-    el('status').textContent=result.length?result.length+' stories · Hacker News':topic==='Saved'?'Star a story to save it on this device.':'No matches. Try another category or search.'
+    const words=result.reduce((n,s)=>n+(s.title+' '+(s.brief||s.quote||'')).trim().split(/\s+/).length,0)
+    el('status').textContent=result.length?result.length+(result.length===1?' story':' stories')+' · '+Math.ceil(words/220)+' min digest':topic==='Saved'?'Star a story to save it on this device.':'No matches. Try another category or search.'
     result.forEach(card)
   }catch{el('status').textContent='Unable to load this edition. Refresh to retry.'}
 }
@@ -89,7 +91,10 @@ el('theme').onclick=()=>localStorage.setItem('theme',document.documentElement.cl
 async function start(){
   editions=(await (await fetch('index.json',{cache:'no-store'})).json()).filter(id=>/^\d{4}-\d{2}-\d{2}-(06|16)$/.test(id))
   el('archive').replaceChildren()
-  for(const id of editions) node('option',pretty(id)+' · '+clock(id),el('archive')).value=id
+  for(const id of editions){
+    node('option',pretty(id)+' · '+clock(id),el('archive')).value=id
+    if(id===editions[0]) node('option','Weekly recap',el('archive')).value='weekly'
+  }
   for(const t of ['All','AI','Programming','Infrastructure','Security','Open source','Startups','Other','Saved']){
     const b=node('button',t,el('topics'))
     b.setAttribute('aria-pressed',t===topic)

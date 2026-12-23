@@ -25,3 +25,29 @@ class Tests(unittest.TestCase):
             digest.summarize(picked,[{"id":1,"post":"Test","comments":[]}])
             self.assertNotIn("brief",picked[0])
         self.assertTrue(all(m.endswith("-free") for m in digest.MODELS))
+
+    def test_backup_model_after_provider_error(self):
+        import io
+        import json
+        brief = "A reader compares the two implementations and outlines their tradeoffs."
+        reply = io.BytesIO(json.dumps({"choices":[{"message":{"content":json.dumps({"1":brief})}}]}).encode())
+        rows = [story(1)]
+        with patch.object(digest, "MODELS", ["first-free", "second-free"]), \
+             patch("digest.http.urlopen", side_effect=[OSError, reply]):
+            digest.summarize(rows, [{"id":1, "post":"test", "comments":[]}])
+        self.assertEqual(rows[0]["model"], "second-free")
+        self.assertEqual(rows[0]["brief"], brief)
+
+    def test_weekly_ranking_cutoff_and_deduplication(self):
+        import json
+        import tempfile
+        from pathlib import Path
+        with tempfile.TemporaryDirectory() as tmp:
+            files = []
+            for day, points in [(12, 10), (6, 90), (5, 1000)]:
+                file = Path(tmp) / f"2026-03-{day:02}-06.json"
+                rows = [dict(story(i), points=points+i, comments=2) for i in range(12)]
+                file.write_text(json.dumps({"stories":rows}))
+                files.append(file)
+            result = digest.recap(files)["stories"]
+            self.assertEqual([r["points"] for r in result], list(range(101,91,-1)))
