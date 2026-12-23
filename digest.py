@@ -14,7 +14,9 @@ from zoneinfo import ZoneInfo
 SITE = Path(__file__).parent / "site"
 ROME = ZoneInfo("Europe/Rome")
 API = "https://hacker-news.firebaseio.com/v0/"
-MODELS = ["deepseek-v4.1-flash-free"]
+MODELS = json.loads((SITE.parent / "models.json").read_text())
+if not isinstance(MODELS, list) or not all(isinstance(m, str) and re.fullmatch(r"[a-z0-9.-]+-free", m) for m in MODELS):
+    raise ValueError("models.json must be a list of free model IDs")
 TOPICS = {
     "Security": r"security|cve|breach|vulnerabilit\w*|malware|encryption|privacy|passwords?|hacked|ransomware",
     "AI": r"ai|ml|llms?|gpt\w*|claude|gemini|inference|agents?|neural|transformers?|openai|deepseek|machine learning|models?|anthropic",
@@ -153,6 +155,25 @@ def markdown(data):
     return "\n".join(lines)
 
 
+def recap(files):
+    """Top ten unique stories from the seven calendar days through the newest edition."""
+    cutoff = dt.date.fromisoformat(files[0].stem[:10]) - dt.timedelta(days=6)
+    stories = []
+    for path in files:
+        if path.stem[:10] < cutoff.isoformat():
+            break
+        stories.extend(json.loads(path.read_text())["stories"])
+    best = {}
+    for story in sorted(stories, key=lambda s: (s["points"], s["comments"]), reverse=True):
+        best.setdefault(normalize(story["url"]), story)
+    return {"edition": "Week through " + files[0].stem[:10], "stories": list(best.values())[:10]}
+
+
+def save(path, data):
+    path.with_suffix(".md").write_text(markdown(data))
+    path.write_text(json.dumps(data, ensure_ascii=False, indent=2) + "\n")
+
+
 def main():
     now = dt.datetime.now(ROME)
     if now.hour < 6:
@@ -166,7 +187,7 @@ def main():
     if file.exists():
         print("Already published", edition)
         return
-    old = sorted(folder.glob("*.json"), reverse=True)
+    old = sorted(folder.glob("20*.json"), reverse=True)
     past = [s for f in old[:4] for s in json.loads(f.read_text())["stories"]]
     ids = fetch("topstories")
     if not ids:
@@ -184,8 +205,8 @@ def main():
     summarize(picked, evidence)
     data = {"edition":edition, "stories":picked}
     print(edition, len(picked), "stories,", sum("brief" in s for s in picked), "AI briefs")
-    file.with_suffix(".md").write_text(markdown(data))
-    file.write_text(json.dumps(data, ensure_ascii=False, indent=2) + "\n")
+    save(file, data)
+    save(folder / "weekly.json", recap([file, *old]))
     (SITE / "index.json").write_text(json.dumps([edition] + [f.stem for f in old]) + "\n")
 
 

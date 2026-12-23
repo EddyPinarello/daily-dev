@@ -1,0 +1,199 @@
+{
+  "edition": "2026-12-23-16",
+  "stories": [
+    {
+      "id": 51022703,
+      "title": "Claude 5.6 kills guaranteed JSON outputs and bills you when it fails",
+      "url": "https://www.notebookcheck.net/Anthropic-announces-Claude-5-6-kills-guaranteed-JSON-outputs-and-bills-you-when-it-fails.1485918.0.html",
+      "domain": "notebookcheck.net",
+      "topic": "AI",
+      "points": 173,
+      "comments": 58,
+      "quote": "Unlike the other policy complaints with 5.6 this is a violation of a core API. It's truly bad…",
+      "comment": 51024400
+    },
+    {
+      "id": 51020354,
+      "title": "Ask HN: Will \"AI Safety and Guardrails\" ultimately lead us to a dystopia?",
+      "url": "https://news.ycombinator.com/item?id=51020354",
+      "domain": "news.ycombinator.com",
+      "topic": "AI",
+      "points": 340,
+      "comments": 237,
+      "quote": "I think we arrived at a very interesting point regarding AI technology. Most people agree that AI will…",
+      "comment": 51022339
+    },
+    {
+      "id": 51021542,
+      "title": "Ask HN: What is your experience with DeepSeek harness?",
+      "url": "https://news.ycombinator.com/item?id=51021542",
+      "domain": "news.ycombinator.com",
+      "topic": "AI",
+      "points": 97,
+      "comments": 78,
+      "quote": "I am using it daily since 0.1 version and it is the best harness so far for me.…",
+      "comment": 51022045
+    },
+    {
+      "id": 51022452,
+      "title": "Making sense of Anthropic's crypto dump",
+      "url": "https://symbolic.software/blog/2026-12-23-anthropic-crypto-dump/",
+      "domain": "symbolic.software",
+      "topic": "AI",
+      "points": 57,
+      "comments": 15,
+      "quote": "Struggling to understand the impact of the new proofs for SHRINCS. Seems almost too good to be true,…",
+      "comment": 51023500
+    },
+    {
+      "id": 51013015,
+      "title": "The Blood programming language",
+      "url": "https://github.com/anomalyco/blood",
+      "domain": "github.com",
+      "topic": "Open source",
+      "points": 560,
+      "comments": 290,
+      "quote": "Cool! I’ve been looking forward to seeing this get released. I was pretty negative about LLM use in…",
+      "comment": 51024567
+    },
+    {
+      "id": 51007158,
+      "title": "Show HN: A benchmark for Libc string/memory functions",
+      "url": "https://github.com/ClickHouse/libcBench",
+      "domain": "github.com",
+      "topic": "Open source",
+      "points": 40,
+      "comments": 3,
+      "quote": "Nicely done. I do, however, wish it included uclibc(-ng), which is what I use at $DAYJOB where there's…",
+      "comment": 51024548
+    },
+    {
+      "id": 51004233,
+      "title": "Show HN: Recovering your data from an undocumented file format using only vizbin",
+      "url": "https://github.com/scottvr/vizbin",
+      "domain": "github.com",
+      "topic": "Open source",
+      "points": 24,
+      "comments": 3,
+      "quote": "This reminds me that I have some audio files spit out by a Ricoh RDC-2 digital camera from…",
+      "comment": 51023274
+    },
+    {
+      "id": 51019509,
+      "title": "Show HN: Elda – Erlang with a simpler syntax and a live-reloading shell",
+      "url": "https://github.com/otthe/elda",
+      "domain": "github.com",
+      "topic": "Open source",
+      "points": 35,
+      "comments": 17,
+      "quote": "I respect the goal, I used Erlang and later some elixir years ago and kept thinking how is…",
+      "comment": 51020384
+    },
+    {
+      "id": 51023701,
+      "title": "GLM-5.4 Weights Released",
+      "url": "https://huggingface.co/zai-org/GLM-5.4",
+      "domain": "huggingface.co",
+      "topic": "Other",
+      "points": 118,
+      "comments": 22,
+      "quote": "With all those chip bans like the MATCH act, we can't count on China doing all the work…",
+      "comment": 51024707
+    },
+    {
+      "id": 51023585,
+      "title": "Calgary Compression Challenge",
+      "url": "https://mattmahoney.net/dc/calgary.html",
+      "domain": "mattmahoney.net",
+      "topic": "Other",
+      "points": 11,
+      "comments": 0
+    },
+    {
+      "id": 51001215,
+      "title": "C Appreciation: Curl",
+      "url": "https://aartaka.me/curl.html",
+      "domain": "aartaka.me",
+      "topic": "Other",
+      "points": 44,
+      "comments": 3,
+      "quote": "It is fascinating and very hacky and overwrought. Very neat and interesting, but I would not want to…",
+      "comment": 51024585
+    },
+    {
+      "id": 51002059,
+      "title": "Learn You Galois Fields for Great Good",
+      "url": "https://xorvoid.com/galois_fields_for_great_good_00.html",
+      "domain": "xorvoid.com",
+      "topic": "Other",
+      "points": 77,
+      "comments": 1,
+      "quote": "I assume it borrows the name from Learn You a Haskell for Great Good [0], and I can't…",
+      "comment": 51024108
+    },
+    {
+      "id": 51023662,
+      "title": "I spent three months investigating Pangram's false positives",
+      "url": "https://www.xda-developers.com/spent-three-months-investigating-pangram-building-own-ai-detector/",
+      "domain": "xda-developers.com",
+      "topic": "Programming",
+      "points": 5,
+      "comments": 0
+    },
+    {
+      "id": 51015316,
+      "title": "Web images leak private information",
+      "url": "https://johnaugust.com/2026/web-images-quietly-leak-private-information",
+      "domain": "johnaugust.com",
+      "topic": "Programming",
+      "points": 72,
+      "comments": 13,
+      "quote": "Okay, that’s fair. Someone could troll the web for png files and find the ones with color in…",
+      "comment": 51015856
+    },
+    {
+      "id": 51005157,
+      "title": "Bosch launches official heat pump APIs for local and remote access",
+      "url": "https://developer.bosch-homecomfortgroup.com/",
+      "domain": "developer.bosch-homecomfortgroup.com",
+      "topic": "Programming",
+      "points": 491,
+      "comments": 264,
+      "quote": "This is cool. I'm currently renovating our house and am in the market for a heatpump. Bosch is…",
+      "comment": 51005812
+    },
+    {
+      "id": 51023061,
+      "title": "Critical JSON.parse Vulnerability in Node.js",
+      "url": "https://www.microsoft.com/en-us/security/blog/2026/12/22/defending-against-critical-json-parse-vulnerability-node-js/",
+      "domain": "microsoft.com",
+      "topic": "Security",
+      "points": 13,
+      "comments": 1,
+      "quote": "I'll bet dollars to donuts that this was introduced after the move to AI coding for Node.js.",
+      "comment": 51024073
+    },
+    {
+      "id": 51016411,
+      "title": "Cloudflare's Responsible AI page stops saying they don't train LLMs on your data",
+      "url": "https://news.ycombinator.com/item?id=51016411",
+      "domain": "news.ycombinator.com",
+      "topic": "AI",
+      "points": 701,
+      "comments": 84,
+      "quote": "I'm hosting my static assets in Cloudflare and I can't stop feeling like I'm betraying my users and…",
+      "comment": 51023342
+    },
+    {
+      "id": 51019239,
+      "title": "Targeted model compression leads to compute multipliers",
+      "url": "https://www.doubleai.com/research/compression-and-mechanistic-intervention",
+      "domain": "doubleai.com",
+      "topic": "AI",
+      "points": 96,
+      "comments": 20,
+      "quote": "> Why not just train a small model? > As we show in the above figure, the best…",
+      "comment": 51020097
+    }
+  ]
+}
