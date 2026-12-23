@@ -10,7 +10,9 @@
       "points": 952,
       "comments": 365,
       "quote": "This is good! It teaches the lesson of what happens when you become dependent on someone elses SaaS…",
-      "comment": 51021679
+      "comment": 51021679,
+      "brief": "A hardware developer says Claude repeatedly refused to help test a protocol the developer designed for their own board. The experience has pushed a previously satisfied customer toward models with downloadable weights. One response argues that the real risk is building a workflow around a service whose rules can change overnight. Other commenters describe similar refusals on unrelated tasks, suggesting that switching providers can solve an immediate problem without settling the dependency question.",
+      "basis": "discussion"
     },
     {
       "id": 51006486,
@@ -21,7 +23,9 @@
       "points": 850,
       "comments": 701,
       "quote": "Been running the alphas on a M1 Air, an M4 Air, and an M5 Max MBP for a…",
-      "comment": 51006575
+      "comment": 51006575,
+      "brief": "Aurora Silicon is building Linux installers and adapting drivers for Apple Silicon Macs. Its work covers everyday hardware such as the display, speakers and Wi-Fi, with Omarchy presented as the flagship distribution. The project also describes a separate effort to develop drivers for running Windows directly on the hardware. The distinction is important for anyone assessing the project today, since the Windows work is described as ongoing.",
+      "basis": "article"
     },
     {
       "id": 51016411,
@@ -32,7 +36,9 @@
       "points": 701,
       "comments": 84,
       "quote": "I'm hosting my static assets in Cloudflare and I can't stop feeling like I'm betraying my users and…",
-      "comment": 51023342
+      "comment": 51023342,
+      "brief": "The submitter compared two December snapshots of Cloudflare’s Responsible AI page and noticed that a statement about customer data and model training had disappeared. The earlier wording tied the assurance to Cloudflare’s position that it did not train large language models itself. Commenters wanted to know whether the underlying policy had changed or the wording had simply been revised. The screenshots establish an editorial change but do not establish how customer data is being used.",
+      "basis": "discussion"
     },
     {
       "id": 51013015,
@@ -43,7 +49,9 @@
       "points": 560,
       "comments": 290,
       "quote": "Cool! I’ve been looking forward to seeing this get released. I was pretty negative about LLM use in…",
-      "comment": 51024567
+      "comment": 51024567,
+      "brief": "Blood is an experimental systems language that targets both native executables and WebAssembly. Its compiler reuses earlier checks, and its test runner skips tests whose results should be unaffected by an edit. The maintainers report checking a one-line compiler change in about 0.2 seconds in their own codebase. They also flag gaps in the ownership checker and warn that compatibility can change before the language reaches version 1.0.",
+      "basis": "article"
     },
     {
       "id": 51005157,
@@ -54,7 +62,9 @@
       "points": 491,
       "comments": 264,
       "quote": "This is cool. I'm currently renovating our house and am in the market for a heatpump. Bosch is…",
-      "comment": 51005812
+      "comment": 51005812,
+      "brief": "Bosch’s announcement of local and remote heat pump APIs prompted a discussion about what it actually costs to connect heating equipment to a home automation system. One prospective buyer said a contractor had quoted €250 for the Wi-Fi module alone. Others compared the official approach with community-built interfaces for competing equipment. For someone choosing a heat pump, hardware requirements and continued access to local controls can matter as much as the API documentation.",
+      "basis": "discussion"
     },
     {
       "id": 50998293,
@@ -65,7 +75,9 @@
       "points": 478,
       "comments": 120,
       "quote": "Meta comment, but I hate how the standard way of writing headlines that skip words make the headlines…",
-      "comment": 51021390
+      "comment": 51021390,
+      "brief": "The Electronic Frontier Foundation reports that New York Governor Kathy Hochul vetoed a proposal to require automated web crawlers to disclose who was operating them and why. EFF and other civil rights groups had opposed the measure. Their concern was that a broad disclosure rule would also affect people collecting public information for legitimate research or advocacy. The article explains the veto from the perspective of the organizations that campaigned for it.",
+      "basis": "article"
     },
     {
       "id": 51020354,
@@ -76,7 +88,9 @@
       "points": 340,
       "comments": 237,
       "quote": "I think we arrived at a very interesting point regarding AI technology. Most people agree that AI will…",
-      "comment": 51022339
+      "comment": 51022339,
+      "brief": "The author imagines a future in which a single AI interface handles tasks that now require separate apps, from sending messages to managing payments. In that scenario, the model’s rules could determine which actions a person can take across many parts of daily life. The thread asks how much power that would give the people who set those rules. The argument depends on a still uncertain premise that most software will eventually sit behind one interface.",
+      "basis": "discussion"
     },
     {
       "id": 51019176,
@@ -87,7 +101,9 @@
       "points": 294,
       "comments": 91,
       "quote": "I am starting to feel the slowdown from likely a severe lack of compute from the Chinese labs,…",
-      "comment": 51020631
+      "comment": 51020631,
+      "brief": "Moonshot’s quickstart presents Kimi K3.2 Flash as a model for high-volume tasks such as document processing and multiple coding agents running in parallel. The API supports images, streamed responses, tool calls and a context window of up to a million tokens. Developers can also adjust the reasoning effort. That gives teams a way to test how much extra processing a task needs before committing to the same settings for every request.",
+      "basis": "article"
     },
     {
       "id": 51018472,
@@ -98,7 +114,9 @@
       "points": 283,
       "comments": 29,
       "quote": "I considered using UTM a few weeks ago but I needed only a very small fraction of its…",
-      "comment": 51023346
+      "comment": 51023346,
+      "brief": "UTM 5 adds two ways to experiment without permanently changing a virtual machine. Snapshots let users return to a saved state, while disposable sessions discard changes when the machine stops. The precise combination depends on the virtualization backend and host OS. The release notes list snapshot support for QEMU on macOS and iOS 26, with Apple Virtualization snapshots and disposable sessions available on macOS 27.",
+      "basis": "article"
     },
     {
       "id": 50975459,
@@ -109,7 +127,9 @@
       "points": 219,
       "comments": 123,
       "quote": "Maybe early, but I mourn the loss of the joy of humans writing ruby. It was peak human…",
-      "comment": 51008322
+      "comment": 51008322,
+      "brief": "Ruby’s developers measured a footprint of 96 MB for Ruby 4.1 preview 2 on railsbench, a saving of 18.4 MB compared with Ruby 4.0 in their test. The article breaks that difference down into changes inside the runtime, including more finely sized slots for garbage-collected objects and changes to hashes. For teams running many Ruby workers, the useful comparison is how those savings carry over to their own application’s allocation patterns.",
+      "basis": "article"
     }
   ]
 }

@@ -30,7 +30,7 @@ function card(s,i){
   link(s.title,s.url,node('h2','',box))
   if(s.brief || s.quote){
     const p=node('p',s.brief || '“'+s.quote+'”',box)
-    if(s.brief) node('small',' · '+(s.model||'AI').split('-')[0]+' brief',p)
+    if(s.brief) node('span',s.basis==='article'?'Article summary':'HN discussion summary',info)
     else link(' HN comment ↗',hn(s.comment),p)
   }
   const meta=node('div','',box,'byline')

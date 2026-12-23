@@ -29,7 +29,10 @@ class Tests(unittest.TestCase):
     def test_backup_model_after_provider_error(self):
         import io
         import json
-        brief = "A reader compares the two implementations and outlines their tradeoffs."
+        brief = ("A developer compared two ways to process incoming events in a small web service. "
+                 "The first version writes each event immediately while the second collects them into batches. "
+                 "Batching cut the number of database calls but made individual events wait longer. "
+                 "The author recommends measuring both throughput and latency before choosing a batch size.")
         reply = io.BytesIO(json.dumps({"choices":[{"message":{"content":brief}}]}).encode())
         rows = [story(1)]
         with patch.object(digest, "MODELS", ["first-free", "qwen-local-free"]), \
@@ -64,3 +67,21 @@ class Tests(unittest.TestCase):
              patch("digest.http.urlopen", return_value=reply):
             digest.summarize(rows, [{"id":1, "title":"Test", "post":"", "comments":[copied]}])
         self.assertNotIn("brief", rows[0])
+
+    def test_summary_needs_detail(self):
+        evidence = {"post": "", "comments": []}
+        self.assertFalse(digest.valid_summary("Readers discuss a new project.", evidence))
+        self.assertFalse(digest.valid_summary("A long sentence " * 22 + ".", evidence))
+
+    def test_article_preferred_and_transient(self):
+        row = dict(story(1), _text="post", _kids=[])
+        with patch("article.extract", return_value="Article text"):
+            source = digest.discussion(row)
+        self.assertEqual(source["article"], "Article text")
+        self.assertNotIn("article", row)
+        self.assertFalse(source["post"])
+
+    def test_private_address_skipped(self):
+        with patch("article.subprocess.run") as run:
+            self.assertEqual(digest.article.extract("https://127.0.0.1/test"), "")
+            run.assert_not_called()

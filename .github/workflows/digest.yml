@@ -6,7 +6,7 @@ on:
   workflow_dispatch:
   push:
     branches: [main]
-    paths: ['digest.py', 'qwen.sh', 'models.json', 'site/**', '.github/workflows/digest.yml']
+    paths: ['article.py', 'digest.py', 'qwen.sh', 'models.json', 'site/**', '.github/workflows/digest.yml']
 
 concurrency:
   group: daily-dev
