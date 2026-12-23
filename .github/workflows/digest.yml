@@ -1,0 +1,50 @@
+name: Daily Dev
+on:
+  schedule:
+    - cron: '0 6,16 * * *'
+      timezone: Europe/Rome
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ['digest.py', 'site/**', '.github/workflows/digest.yml']
+
+concurrency:
+  group: daily-dev
+  cancel-in-progress: false
+
+permissions:
+  contents: read
+
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    permissions:
+      contents: write
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.deploy.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - run: python3 -m unittest -v
+      - run: python3 digest.py
+      - name: Save edition
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add site/index.json site/editions
+          if ! git diff --cached --quiet; then
+            git commit -m "Archive Hacker News edition"
+            git -c credential.helper= -c 'credential.helper=!gh auth git-credential' push origin HEAD:main
+          fi
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: site
+      - id: deploy
+        uses: actions/deploy-pages@v4
