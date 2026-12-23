@@ -380,7 +380,7 @@
       "domain": "construction-physics.com",
       "topic": "Other",
       "points": 6,
-      "comments": 0,
+      "comments": 61,
       "highlights": [
         {
           "id": 51024226,
@@ -397,7 +397,10 @@
           "by": "ThePhysicist",
           "text": "In Germany it's mostly higher wages and higher standards when building. Heat insulation, sound proofing, electrical installation, waterproofing of bathrooms, sanitary installation rules, ventilation, material certifications, ..."
         }
-      ]
+      ],
+      "brief": "The article argues that construction technology is stagnant due to lack of innovation over decades. This stagnation leads to poor productivity in building projects. The solution proposed by experts involves introducing new technologies into the construction process. However, this approach may not fully address the problem because it overlooks other factors affecting productivity such as labor management and project coordination.",
+      "model": "qwen-local-free",
+      "basis": "article"
     },
     {
       "id": 51022222,

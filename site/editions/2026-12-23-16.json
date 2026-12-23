@@ -163,7 +163,7 @@
       "domain": "github.com",
       "topic": "Open source",
       "points": 40,
-      "comments": 3,
+      "comments": 4,
       "quote": "Nicely done. I do, however, wish it included uclibc(-ng), which is what I use at $DAYJOB where there's…",
       "comment": 51024548,
       "highlights": [
@@ -342,7 +342,7 @@
       "domain": "xorvoid.com",
       "topic": "Other",
       "points": 77,
-      "comments": 1,
+      "comments": 8,
       "quote": "I assume it borrows the name from Learn You a Haskell for Great Good [0], and I can't…",
       "comment": 51024108,
       "highlights": [
@@ -361,7 +361,10 @@
           "by": "notcoffeetable",
           "text": "My doctorate research was in Galois theory in positive characteristic. It's exciting to see this type of write up as it's a very strong toolkit that we don't see applied as widely as I believe it can be. Will be reading though,…"
         }
-      ]
+      ],
+      "brief": "Abstract algebra is a branch of mathematics that studies abstract structures like groups, rings, fields, etc., which are used in computer science to manipulate data efficiently. The Galois field concept allows for efficient encoding/decoding and encryption/decryption algorithms by using finite sets of numbers (elements) with specific properties under addition and multiplication operations. This is crucial for modern cryptography where fast computation is essential due to the need to process large amounts of encrypted data quickly. However, understanding these concepts requires a solid background in pure mathematics or discrete math from university courses, which may not be available to all developers.",
+      "model": "qwen-local-free",
+      "basis": "article"
     },
     {
       "id": 51023662,
