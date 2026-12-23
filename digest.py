@@ -14,7 +14,7 @@ from zoneinfo import ZoneInfo
 SITE = Path(__file__).parent / "site"
 ROME = ZoneInfo("Europe/Rome")
 API = "https://hacker-news.firebaseio.com/v0/"
-MODELS = ["deepseek-v4.1-flash-free", "nemotron-3.5-lightning-free"]
+MODELS = ["deepseek-v4.1-flash-free"]
 TOPICS = {
     "Security": r"security|cve|breach|vulnerabilit\w*|malware|encryption|privacy|passwords?|hacked|ransomware",
     "AI": r"ai|ml|llms?|gpt\w*|claude|gemini|inference|agents?|neural|transformers?|openai|deepseek|machine learning|models?|anthropic",
