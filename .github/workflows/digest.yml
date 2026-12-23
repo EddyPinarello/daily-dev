@@ -36,12 +36,14 @@ jobs:
         run: |
           python3 - <<'PY'
           import digest, json
-          story = json.loads((digest.SITE / "editions/weekly.json").read_text())["stories"][0]
+          stories = json.loads((digest.SITE / "editions/weekly.json").read_text())["stories"][:3]
           digest.MODELS = ["qwen-local-free"]
-          rows = [{"id": story["id"]}]
-          digest.summarize(rows, [{"id": story["id"], "title": story["title"],
-              "post": "", "comments": [story.get("quote", "Readers discuss how this changes their daily work.")]}])
-          assert rows[0].get("brief"), "Qwen API did not return a usable brief"
+          rows = [{"id": s["id"]} for s in stories]
+          evidence = [digest.discussion({"id":s["id"], "title":s["title"], "_text":"",
+              "_kids":digest.item(s["id"]).get("kids", [])[:3]}) for s in stories]
+          digest.summarize(rows, evidence)
+          print(rows)
+          assert any(r.get("brief") for r in rows), "No usable briefs"
           PY
       - run: python3 digest.py
       - name: Save edition

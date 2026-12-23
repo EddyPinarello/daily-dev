@@ -158,7 +158,10 @@ def fill_briefs(stories, evidence, stack):
             payload = {"model": model, "max_tokens": 2600, "messages": [
                 {"role":"system","content":instruction}, {"role":"user","content":json.dumps(batch)}]}
             if local:
-                payload.update(temperature=0, max_tokens=400, response_format={"type":"json_object"})
+                keys = {str(e["id"]): {"type": "string"} for e in batch}
+                schema = {"type":"object", "properties":keys, "required":list(keys), "additionalProperties":False}
+                payload["messages"][0]["content"] = instruction.replace("Omit IDs", "Return an empty string for IDs")
+                payload.update(temperature=0, max_tokens=450, response_format={"type":"json_object", "schema":schema})
             request = http.Request(endpoint,
                                    data=json.dumps(payload).encode(), headers={"Content-Type":"application/json", "User-Agent":"DailyDev/1.0"})
             try:
