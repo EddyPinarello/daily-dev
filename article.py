@@ -22,6 +22,8 @@ class Prose(HTMLParser):
             self.blocked += 1
         if tag == "article":
             self.in_article = True
+        if self.in_text and tag in ("h1", "h2", "p"):
+            self.handle_endtag("p")
         if tag in ("p", "li"):
             self.in_text = True
             self.line = []

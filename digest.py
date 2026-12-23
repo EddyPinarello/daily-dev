@@ -181,6 +181,8 @@ def fill_briefs(stories, evidence, stack):
                 payload.update(temperature=0, max_tokens=260, messages=[
                     {"role":"system","content":instruction},
                     {"role":"user","content":f'{kind}: {e["title"]}\n{source}\n\nWrite the four-sentence summary now. Return only the paragraph.'}])
+            if local and offset % 5 == 0:
+                print("Local summaries", offset, "of", len(queue), flush=True)
             request = http.Request(endpoint,
                                    data=json.dumps(payload).encode(), headers={"Content-Type":"application/json", "User-Agent":"DailyDev/1.0"})
             try:
@@ -246,10 +248,24 @@ def main():
     folder = SITE / "editions"
     folder.mkdir(exist_ok=True)
     file = folder / (edition + ".json")
-    if file.exists():
-        print("Already published", edition)
-        return
     old = sorted(folder.glob("20*.json"), reverse=True)
+    if file.exists():
+        # Retry unfilled slots in recent editions without changing their original selection.
+        recent = [(f, json.loads(f.read_text())) for f in old[:2]]
+        pending = [s for _, data in recent for s in data["stories"] if not s.get("model")]
+        if not pending or os.getenv("GITHUB_ACTIONS") != "true":
+            return
+        def rebuild(s):
+            post = item(s["id"])
+            return discussion(dict(s, _text=clean(post.get("text"))[:2800], _kids=post.get("kids", [])[:6]))
+        with futures.ThreadPoolExecutor(max_workers=8) as pool:
+            inputs = list(pool.map(rebuild, pending))
+        print("Rebuilding", len(pending), "summaries on GitHub Actions", flush=True)
+        summarize(pending, inputs)
+        for path, data in recent:
+            save(path, data)
+        save(folder / "weekly.json", recap(old))
+        return
     past = [s for f in old[:4] for s in json.loads(f.read_text())["stories"]]
     ids = fetch("topstories")
     if not ids:

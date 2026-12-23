@@ -2,7 +2,7 @@
 
 [Read the digest](https://eddypinarello.github.io/daily-dev/) · [Archive](site/editions/) · [Workflow](.github/workflows/digest.yml)
 
-GitHub Actions requests an edition at **06:00 and 16:00 Europe/Rome**, including daylight saving changes. Actual publication can lag the schedule. A manual run fills a missing current edition. Published editions are immutable.
+GitHub Actions requests an edition at **06:00 and 16:00 Europe/Rome**, including daylight saving changes. Actual publication can lag the schedule. A manual run fills a missing current edition. Rerunning the workflow can fill missing summaries in the two most recent editions while preserving the original story selection.
 
 Each edition selects up to 18 stories from the [Hacker News API](https://github.com/HackerNews/API), prioritizing developer topics and limiting repeat topics. It skips matching URLs and titles from the previous four editions. Scores and comments are snapshots.
 
