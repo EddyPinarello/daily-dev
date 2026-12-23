@@ -30,12 +30,12 @@ class Tests(unittest.TestCase):
         import io
         import json
         brief = "A reader compares the two implementations and outlines their tradeoffs."
-        reply = io.BytesIO(json.dumps({"choices":[{"message":{"content":json.dumps({"1":brief})}}]}).encode())
+        reply = io.BytesIO(json.dumps({"choices":[{"message":{"content":brief}}]}).encode())
         rows = [story(1)]
         with patch.object(digest, "MODELS", ["first-free", "qwen-local-free"]), \
              patch("digest.local_api", return_value="http://127.0.0.1:18871/v1/chat/completions"), \
              patch("digest.http.urlopen", side_effect=[OSError, reply]):
-            digest.summarize(rows, [{"id":1, "post":"test", "comments":[]}])
+            digest.summarize(rows, [{"id":1, "title":"Test", "post":"test", "comments":[]}])
         self.assertEqual(rows[0]["model"], "qwen-local-free")
         self.assertEqual(rows[0]["brief"], brief)
 
