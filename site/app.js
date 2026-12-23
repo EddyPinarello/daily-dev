@@ -19,23 +19,32 @@ function link(text,href,parent){
   n.rel='noopener noreferrer'
   return n
 }
-function card(s,i){
+function card(s){
   const a=node('article','',el('feed'))
-  node('span',String(i+1).padStart(2,'0'),a,'num')
   const box=node('div','',a)
   const info=node('div','',box,'byline')
   node('strong',s.topic,info)
   node('span',s.domain,info)
   if(s.edition!==el('archive').value) node('span',pretty(s.edition),info)
   link(s.title,s.url,node('h2','',box))
-  if(s.brief || s.quote){
-    const p=node('p',s.brief || '“'+s.quote+'”',box)
-    if(s.brief) node('span',s.basis==='article'?'Article summary':'HN discussion summary',info)
-    else link(' HN comment ↗',hn(s.comment),p)
+  if(s.brief){
+    if(s.basis==='discussion') node('span','HN discussion',info)
+    node('p',s.brief,box)
+  }else if(s.quote && !s.highlights?.length){
+    link('“'+s.quote+'”',hn(s.comment),node('p','',box))
   }
   const meta=node('div','',box,'byline')
-  node('span','▲ '+s.points+' points',meta)
+  node('span',s.points+' pts',meta)
   link(s.comments+' comments ↗',hn(s.id),meta)
+  if(s.highlights?.length){
+    const details=node('details','',meta)
+    node('summary','Top '+s.highlights.length,details)
+    for(const c of s.highlights){
+      const quote=node('blockquote','',details)
+      link(c.by+' ↗',hn(c.id),quote)
+      node('p',c.text,quote)
+    }
+  }
   const star=node('button',saved.has(s.id)?'★':'☆',a)
   star.setAttribute('aria-label','Save '+s.title)
   star.setAttribute('aria-pressed',saved.has(s.id))
@@ -58,10 +67,7 @@ async function load(id){
 async function render(){
   const rev=++revision, id=el('archive').value, q=el('search').value.toLowerCase().trim()
   const across=q || topic==='Saved', weekly=id==='weekly'
-  el('date').textContent=across?'All editions':weekly?'Seven days through '+pretty(editions[0]):pretty(id)+' · '+clock(id)+' Rome'
-  el('edition').replaceChildren(across?(topic==='Saved'?'Saved stories':'Search results'):weekly?'Weekly recap':(clock(id)==='06:00'?'Morning edition':'Afternoon edition'))
-  node('span','.',el('edition'))
-  el('subtitle').textContent=weekly && !across?'Top stories by Hacker News points':'Hacker News · 06:00 and 16:00 Rome time'
+  el('edition').textContent=across?(topic==='Saved'?'Saved':'Search results'):weekly?'Weekly recap':(clock(id)==='06:00'?'Morning edition':'Afternoon edition')
   el('md').href='editions/'+id+'.md'
   el('md').hidden=!!across
   el('status').textContent='Loading…'
@@ -80,7 +86,7 @@ async function render(){
       return (topic==='All'||topic===s.topic||(topic==='Saved'&&saved.has(s.id))) &&
         [s.title,s.domain,s.brief,s.quote,s.topic].join(' ').toLowerCase().includes(q)
     })
-    const words=result.reduce((n,s)=>n+(s.title+' '+(s.brief||s.quote||'')).trim().split(/\s+/).length,0)
+    const words=result.reduce((n,s)=>n+(s.title+' '+(s.brief||(!s.highlights?.length && s.quote)||'')).trim().split(/\s+/).length,0)
     el('status').textContent=result.length?result.length+(result.length===1?' story':' stories')+' · '+Math.ceil(words/220)+' min digest':topic==='Saved'?'Star a story to save it on this device.':'No matches. Try another category or search.'
     result.forEach(card)
   }catch{el('status').textContent='Unable to load this edition. Refresh to retry.'}
@@ -95,16 +101,17 @@ async function start(){
     node('option',pretty(id)+' · '+clock(id),el('archive')).value=id
     if(id===editions[0]) node('option','Weekly recap',el('archive')).value='weekly'
   }
-  for(const t of ['All','AI','Programming','Infrastructure','Security','Open source','Startups','Other','Saved']){
-    const b=node('button',t,el('topics'))
-    b.setAttribute('aria-pressed',t===topic)
-    b.onclick=()=>{
-      topic=t
-      for(const x of el('topics').children)x.setAttribute('aria-pressed',x===b)
-      render()
-    }
+  for(const t of ['All','AI','Programming','Infrastructure','Security','Open source','Startups','Other'])
+    node('option',t==='All'?'All topics':t,el('topics')).value=t
+  function select(t){
+    topic=t
+    el('topics').value=t==='Saved'?'All':t
+    el('saved').setAttribute('aria-pressed',t==='Saved')
+    render()
   }
-  el('archive').onchange=()=>{el('search').value='';el('topics').firstChild.click()}
+  el('topics').onchange=()=>select(el('topics').value)
+  el('saved').onclick=()=>select(topic==='Saved'?'All':'Saved')
+  el('archive').onchange=()=>{el('search').value='';select('All')}
   let timer
   el('search').oninput=()=>{clearTimeout(timer);timer=setTimeout(render,200)}
   render()

@@ -17,20 +17,12 @@
   </div>
 </header>
 <main>
-<section class="hero">
-  <div><p class="eyebrow" id="date">Hacker News digest</p>
-  <h1 id="edition">Daily brief<span>.</span></h1>
-  <p id="subtitle">Hacker News · 06:00 and 16:00 Rome time</p></div>
-  <svg class="art" viewBox="0 0 240 120" aria-hidden="true">
-    <circle cx="127" cy="58" r="52" fill="#ff5825"/>
-    <path d="M0 64h240v56H0z" fill="var(--paper)"/>
-    <g fill="none" stroke="currentColor" stroke-width="2">
-      <path d="M0 64h240M0 76h240M0 92h240M0 114h240M120 64v50M93 64l-41 50M66 64L0 99M39 64L0 76M147 64l41 50M174 64l66 35M201 64l39 12"/>
-    </g>
-  </svg>
-</section>
-<div class="filters"><nav id="topics" aria-label="Categories"></nav><input id="search" type="search" placeholder="Search editions…" aria-label="Search all editions"></div>
-<div id="status" role="status">Loading the latest stories…</div>
+<div class="filters">
+  <select id="topics" aria-label="Filter by topic"></select>
+  <input id="search" type="search" placeholder="Search editions…" aria-label="Search all editions">
+  <button id="saved" aria-pressed="false">Saved</button>
+</div>
+<div class="line"><h1 id="edition">Daily brief</h1><span id="status" role="status">Loading…</span></div>
 <div id="feed"></div>
 </main>
 <footer><a href="https://news.ycombinator.com/">Hacker News ↗</a><span>Independent digest · Europe/Rome</span><a id="md">Markdown ↓</a></footer>

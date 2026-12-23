@@ -12,7 +12,7 @@ Open the edition menu for the weekly recap. It ranks the ten highest scoring dis
 
 On iPhone, open the site in Safari, tap Share, choose Add to Home Screen, turn on Open as Web App and tap Add. The app loads the live GitHub Pages site and requires an internet connection.
 
-Search covers archived editions. Stars and theme preferences stay in your browser. This independent site has no affiliation with Hacker News or Y Combinator.
+Expand Top 3 for linked excerpts from the highest ranked HN threads. Selection favors different authors, wording and perspectives among the first ten top-level comments. A shorter list means fewer eligible comments were available. Rankings are snapshots. Search covers archived editions. Stars and theme preferences stay in your browser. This independent site has no affiliation with Hacker News or Y Combinator.
 
 ## Local development
 

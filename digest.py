@@ -225,6 +225,8 @@ def fill_briefs(stories, evidence, stack):
                             words = sentence.lower().split()
                             if sentence.endswith((".", "!", "?")) and sentence not in kept and not any(
                                     " ".join(words[i:i+10]) in source_text for i in range(len(words)-9)):
+                                if len(" ".join(kept + [sentence]).split()) > 120:
+                                    break
                                 kept.append(sentence)
                         brief = " ".join(kept)
                     if not valid_summary(brief, evidence_item):
@@ -300,11 +302,12 @@ def main():
     if file.exists():
         # Retry unfilled slots in recent editions without changing their original selection.
         recent = [(f, json.loads(f.read_text())) for f in old[:2]]
-        pending = [s for _, data in recent for s in data["stories"] if not s.get("model") or "highlights" not in s]
+        pending = [s for _, data in recent for s in data["stories"] if not s.get("model") or len(s.get("highlights", [])) < 3]
         if not pending or os.getenv("GITHUB_ACTIONS") != "true":
             return
         def rebuild(s):
             post = item(s["id"])
+            s["comments"] = post.get("descendants", s["comments"])
             s.update(_text=clean(post.get("text"))[:2800], _kids=post.get("kids", [])[:10])
             return discussion(s)
         with futures.ThreadPoolExecutor(max_workers=8) as pool:
