@@ -52,3 +52,15 @@ class Tests(unittest.TestCase):
                 files.append(file)
             result = digest.recap(files)["stories"]
             self.assertEqual([r["points"] for r in result], list(range(101,91,-1)))
+
+    def test_local_copy_falls_back_to_excerpt(self):
+        import io
+        import json
+        copied = "This is an example of a long passage copied from a comment."
+        reply = io.BytesIO(json.dumps({"choices":[{"message":{"content":copied}}]}).encode())
+        rows = [story(1)]
+        with patch.object(digest, "MODELS", ["qwen-local-free"]), \
+             patch("digest.local_api", return_value="http://127.0.0.1:18871/v1/chat/completions"), \
+             patch("digest.http.urlopen", return_value=reply):
+            digest.summarize(rows, [{"id":1, "title":"Test", "post":"", "comments":[copied]}])
+        self.assertNotIn("brief", rows[0])

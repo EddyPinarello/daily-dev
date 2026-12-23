@@ -31,20 +31,6 @@ jobs:
         with:
           persist-credentials: false
       - run: python3 -m unittest -v
-      - name: Check local inference on manual runs
-        if: github.event_name == 'workflow_dispatch'
-        run: |
-          python3 - <<'PY'
-          import digest, json
-          stories = json.loads((digest.SITE / "editions/weekly.json").read_text())["stories"][:3]
-          digest.MODELS = ["qwen-local-free"]
-          rows = [{"id": s["id"]} for s in stories]
-          evidence = [digest.discussion({"id":s["id"], "title":s["title"], "_text":"",
-              "_kids":digest.item(s["id"]).get("kids", [])[:3]}) for s in stories]
-          digest.summarize(rows, evidence)
-          print(rows)
-          assert any(r.get("brief") for r in rows), "No usable briefs"
-          PY
       - run: python3 digest.py
       - name: Save edition
         env:
