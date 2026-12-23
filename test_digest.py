@@ -64,7 +64,7 @@ class Tests(unittest.TestCase):
         rows = [story(1)]
         with patch.object(digest, "MODELS", ["qwen-local-free"]), \
              patch("digest.local_api", return_value="http://127.0.0.1:18871/v1/chat/completions"), \
-             patch("digest.http.urlopen", return_value=reply):
+             patch("digest.http.urlopen", side_effect=[reply,OSError]):
             digest.summarize(rows, [{"id":1, "title":"Test", "post":"", "comments":[copied]}])
         self.assertNotIn("brief", rows[0])
 
@@ -85,3 +85,13 @@ class Tests(unittest.TestCase):
         with patch("article.subprocess.run") as run:
             self.assertEqual(digest.article.extract("https://127.0.0.1/test"), "")
             run.assert_not_called()
+
+    def test_comments_balance_rank_and_variety(self):
+        comments = [
+            ("ann", "I love this project because it works on an older laptop without drivers."),
+            ("ann", "However it took several attempts to get the display to work correctly."),
+            ("bob", "Great product with a clear, detailed manual and several new features."),
+            ("cal", "The problem here is the amount of storage needed for small deployments."),
+            ("deb", "My team deployed this last week and was able to drop a dependency.")]
+        with patch("digest.item", side_effect=lambda i:dict(zip(("by","text"),comments[i]))):
+            self.assertEqual([x["by"] for x in digest.highlights(range(5))], ["ann","cal","deb"])
