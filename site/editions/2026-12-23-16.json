@@ -10,7 +10,10 @@
       "points": 173,
       "comments": 58,
       "quote": "Unlike the other policy complaints with 5.6 this is a violation of a core API. It's truly bad…",
-      "comment": 51024400
+      "comment": 51024400,
+      "brief": "Anthropic is rolling back its Structured Outputs feature, which promised to ensure valid JSON outputs from Claude 5.6. The rollback introduces new issues, including billing for failed schema responses and the need to inspect every output manually. Developers also face new quirks with newer models, including missing details, ignored optional data, and longer response limits. Despite these changes, Anthropic provides some breathing room with fewer complexity restrictions and stricter tool caps.",
+      "model": "qwen-local-free",
+      "basis": "article"
     },
     {
       "id": 51020354,
@@ -21,7 +24,10 @@
       "points": 340,
       "comments": 237,
       "quote": "I think we arrived at a very interesting point regarding AI technology. Most people agree that AI will…",
-      "comment": 51022339
+      "comment": 51022339,
+      "brief": "The discussion on HN explores the potential future of AI as the primary interface with technology, raising concerns about the safety and guardrails of AI. The author suggests that AI safety could lead to a dystopian future, with AI becoming the sole interface for all interactions, including banking and messaging. The author also raises concerns about the control of information and the potential for AI to become a tool for surveillance and punishment. The discussion is characterized by a sense of urgency and a desire to avoid a dystopian future, with some arguing for open-source models and others for strict safety regulations.",
+      "model": "qwen-local-free",
+      "basis": "discussion"
     },
     {
       "id": 51021542,
@@ -32,7 +38,10 @@
       "points": 97,
       "comments": 78,
       "quote": "I am using it daily since 0.1 version and it is the best harness so far for me.…",
-      "comment": 51022045
+      "comment": 51022045,
+      "brief": "A user asks HN about their experience with DeepSeek harness, a tool that gained attention but has not received much attention since its announcement. The user has been using it daily since version 0.1 and finds it the best harness so far for them. They pair it with Incus containers and let it run wild, giving the best and fastest results. The user has been using it for 3 months now and has not faced any breaking bugs. The user is excited to try it now because they learned that Reasonix has retired its prefix cache-aligned parlour trick, which was moved straight into DeepSeek Harness. The user is also looking for other harnesses that are not Anthropic or OpenAI and has found 34 interesting plugins.",
+      "model": "qwen-local-free",
+      "basis": "discussion"
     },
     {
       "id": 51022452,
@@ -76,7 +85,10 @@
       "points": 24,
       "comments": 3,
       "quote": "This reminds me that I have some audio files spit out by a Ricoh RDC-2 digital camera from…",
-      "comment": 51023274
+      "comment": 51023274,
+      "brief": "vizbin is a tool that renders arbitrary byte streams as images to reveal hidden structure in unknown data. It uses width and projection probes to analyze the data, and can be used to reverse-engineer executables, firmware, and other binary files. The tool is format-agnostic and has no runtime dependencies, and can be used in the terminal or as an image viewer. It is written in Python and uses BMP, PNG, and SVG formats for output.",
+      "model": "qwen-local-free",
+      "basis": "article"
     },
     {
       "id": 51019509,
@@ -87,7 +99,10 @@
       "points": 35,
       "comments": 17,
       "quote": "I respect the goal, I used Erlang and later some elixir years ago and kept thinking how is…",
-      "comment": 51020384
+      "comment": 51020384,
+      "brief": "Elda is a language front-end to the Erlang compiler, offering a simpler syntax and a live-reloading shell. It allows Erlang code to call Elda code freely and use OTP. The language is still an experiment and may change between releases. Feedback is welcome. To install, build the VSCode extension package and install it in VS Code.",
+      "model": "qwen-local-free",
+      "basis": "article"
     },
     {
       "id": 51023701,
@@ -160,7 +175,10 @@
       "points": 491,
       "comments": 264,
       "quote": "This is cool. I'm currently renovating our house and am in the market for a heatpump. Bosch is…",
-      "comment": 51005812
+      "comment": 51005812,
+      "brief": "Bosch launches official heat pump APIs for local and remote access, which is cool. However, the WiFi module alone is 250 Euros, and the pumps are 7-11k depending on size. The DIY community has developed an API interface for Panasonic heatpumps, and Bosch is considering doing the same. In a pre-ai-assisted-hacking world, APIs would be cool, but they could be vulnerable to attacks. Bosch should do this for all their appliances, including the 500 series dishwasher.",
+      "model": "qwen-local-free",
+      "basis": "discussion"
     },
     {
       "id": 51023061,
@@ -182,7 +200,10 @@
       "points": 701,
       "comments": 84,
       "quote": "I'm hosting my static assets in Cloudflare and I can't stop feeling like I'm betraying my users and…",
-      "comment": 51023342
+      "comment": 51023342,
+      "brief": "On December 8, Cloudflare's Responsible AI page stated that they do not train large language models (LLMs) themselves, so customers never need to worry about their data being used to train LLMs. However, by December 15, that sentence had been removed. Cloudflare now trains their own models, such as Clef and Clef-flash, which are fine-tuned versions of Qwen. The \"we don't train LLMs\" statement was no longer accurate, as they released their own models in October. Cloudflare may be able to gather training data from sites using their antibot protection, but they have not clarified this point.",
+      "model": "qwen-local-free",
+      "basis": "discussion"
     },
     {
       "id": 51019239,

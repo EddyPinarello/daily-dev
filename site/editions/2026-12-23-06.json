@@ -65,7 +65,10 @@
       "points": 283,
       "comments": 29,
       "quote": "I considered using UTM a few weeks ago but I needed only a very small fraction of its…",
-      "comment": 51023346
+      "comment": 51023346,
+      "brief": "The UTM 5 update brings snapshots and disposable VMs to Apple Virtualization, DirectX graphics support for Windows, Vulkan 1.3 graphics support for Linux, and improved touch controls on iOS. The new graphics driver for Windows 11 is still experimental and may cause instability in the system. The update also fixes several bugs and adds new features such as USB device passing, Secure Boot for Linux, and new networking modes.",
+      "model": "qwen-local-free",
+      "basis": "article"
     },
     {
       "id": 51022194,
@@ -171,7 +174,10 @@
       "domain": "beckerspayer.com",
       "topic": "Other",
       "points": 4,
-      "comments": 0
+      "comments": 0,
+      "brief": "Mark Cuban proposes a $150-a-month primary care plan, arguing it's universal healthcare with more steps. Countries have successfully implemented similar systems, suggesting copying them and tweaking. The proposal includes health savings accounts and flexible spending accounts, which the poster finds unnecessary. The lifetime out-of-pocket maximum of $30,000 is unclear, and the monthly contribution is not specified. The poster prefers AI-driven medical services that could lower costs and reduce the need for annual visits to primary care doctors.",
+      "model": "qwen-local-free",
+      "basis": "discussion"
     },
     {
       "id": 51006467,
