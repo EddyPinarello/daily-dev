@@ -6,7 +6,7 @@ on:
   workflow_dispatch:
   push:
     branches: [main]
-    paths: ['digest.py', 'site/**', '.github/workflows/digest.yml']
+    paths: ['digest.py', 'qwen.sh', 'models.json', 'site/**', '.github/workflows/digest.yml']
 
 concurrency:
   group: daily-dev
@@ -31,6 +31,18 @@ jobs:
         with:
           persist-credentials: false
       - run: python3 -m unittest -v
+      - name: Check local inference on manual runs
+        if: github.event_name == 'workflow_dispatch'
+        run: |
+          python3 - <<'PY'
+          import digest, json
+          story = json.loads((digest.SITE / "editions/weekly.json").read_text())["stories"][0]
+          digest.MODELS = ["qwen-local-free"]
+          rows = [{"id": story["id"]}]
+          digest.summarize(rows, [{"id": story["id"], "title": story["title"],
+              "post": "", "comments": [story.get("quote", "Readers discuss how this changes their daily work.")]}])
+          assert rows[0].get("brief"), "Qwen API did not return a usable brief"
+          PY
       - run: python3 digest.py
       - name: Save edition
         env:

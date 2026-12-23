@@ -20,7 +20,7 @@ class Tests(unittest.TestCase):
         self.assertIn(30,[s["id"] for s in chosen])
 
     def test_no_paid_fallback(self):
-        with patch("digest.http.urlopen", side_effect=OSError):
+        with patch("digest.local_api", return_value=None), patch("digest.http.urlopen", side_effect=OSError):
             picked = [story(1)]
             digest.summarize(picked,[{"id":1,"post":"Test","comments":[]}])
             self.assertNotIn("brief",picked[0])
@@ -32,10 +32,11 @@ class Tests(unittest.TestCase):
         brief = "A reader compares the two implementations and outlines their tradeoffs."
         reply = io.BytesIO(json.dumps({"choices":[{"message":{"content":json.dumps({"1":brief})}}]}).encode())
         rows = [story(1)]
-        with patch.object(digest, "MODELS", ["first-free", "second-free"]), \
+        with patch.object(digest, "MODELS", ["first-free", "qwen-local-free"]), \
+             patch("digest.local_api", return_value="http://127.0.0.1:18871/v1/chat/completions"), \
              patch("digest.http.urlopen", side_effect=[OSError, reply]):
             digest.summarize(rows, [{"id":1, "post":"test", "comments":[]}])
-        self.assertEqual(rows[0]["model"], "second-free")
+        self.assertEqual(rows[0]["model"], "qwen-local-free")
         self.assertEqual(rows[0]["brief"], brief)
 
     def test_weekly_ranking_cutoff_and_deduplication(self):
