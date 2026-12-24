@@ -1,5 +1,5 @@
 {
-  "edition": "Week through 2026-12-23",
+  "edition": "Week through 2026-12-24",
   "stories": [
     {
       "id": 51019938,
@@ -60,6 +60,35 @@
         }
       ],
       "brief": "Aurora Silicon has created installers for Linux distributions that work on Apple's M1-M6 chips. They adapt kernel and drivers to enable display, speakers, Wi-Fi, and Windows booting directly on Macs using these processors. Omarchy is their flagship distribution; it sets up multiple Linux variants including KDE Plasma, GNOME or minimal shells with Ubuntu-based editions for a wide range of users. While they've developed the necessary drivers for running Windows on Apple Silicon, there's uncertainty about how well this will work in practice due to hardware differences and compatibility issues.",
+      "model": "qwen-local-free",
+      "basis": "article"
+    },
+    {
+      "id": 50999769,
+      "title": "We are entering the software singularity",
+      "url": "https://borischerny.com/ai/2026/12/21/software-singularity.html",
+      "domain": "borischerny.com",
+      "topic": "Programming",
+      "points": 760,
+      "comments": 1095,
+      "highlights": [
+        {
+          "id": 51031279,
+          "by": "wayeq",
+          "text": "LLMs have been around for years now, and I honestly can't figure out why most the software I use is actually getting more buggy, less intuitive, and slower. For example, my Watch used to let me text easily just by holding the…"
+        },
+        {
+          "id": 51031051,
+          "by": "Oras",
+          "text": "I think most people do not realise how fast this is going. AI coding has moved from writing prompts to do one thing => tasks => context engineering => agent => skills => one prompt to create a full system. All within…"
+        },
+        {
+          "id": 51035695,
+          "by": "majestik",
+          "text": "“We are entering the software singularity: the point at which software becomes faster to build than to plan.”"
+        }
+      ],
+      "brief": "The software singularity is an era where artificial intelligence surpasses human capabilities. Currently, we use high-level languages that are easier to write than machine code due to compilers reducing friction between programmer intent and hardware execution. This has led to exponential growth in available programming tools, making software accessible to more people but also increasing the demand for programmers and expanding its impact on various industries. However, despite these advancements, there remain significant problems unsolved by current AI models that could benefit from further development.",
       "model": "qwen-local-free",
       "basis": "article"
     },
@@ -188,126 +217,89 @@
       "basis": "article"
     },
     {
-      "id": 51020354,
-      "title": "Ask HN: Will \"AI Safety and Guardrails\" ultimately lead us to a dystopia?",
-      "url": "https://news.ycombinator.com/item?id=51020354",
-      "domain": "news.ycombinator.com",
+      "id": 51026332,
+      "title": "Show HN: Tracking HN sentiment on AI labs and their models",
+      "url": "https://www.adriankrebs.ch/hn-lab-sentiment/",
+      "domain": "adriankrebs.ch",
       "topic": "AI",
-      "points": 340,
-      "comments": 237,
-      "quote": "I think we arrived at a very interesting point regarding AI technology. Most people agree that AI will…",
-      "comment": 51022339,
-      "brief": "The discussion on HN explores the potential future of AI as the primary interface with technology, raising concerns about the safety and guardrails of AI. The author suggests that AI safety could lead to a dystopian future, with AI becoming the sole interface for all interactions, including banking and messaging. The author also raises concerns about the control of information and the potential for AI to become a tool for surveillance and punishment. The discussion is characterized by a sense of urgency and a desire to avoid a dystopian future, with some arguing for open-source models and others for strict safety regulations.",
-      "model": "qwen-local-free",
-      "basis": "discussion",
+      "points": 453,
+      "comments": 207,
       "highlights": [
         {
-          "id": 51022339,
-          "by": "driese",
-          "text": "I think we arrived at a very interesting point regarding AI technology. Most people agree that AI will change everything, but not many people agree about the _how_."
+          "id": 51027356,
+          "by": "chilipepperhott",
+          "text": "I'm quite surprised that OpenAI seems to have been viewed consistently worse than Anthropic. I personally have never really liked the persona Anthropic has assumed. I have preferred OpenAI principally because it seems to behave like a business and not some morally…"
         },
         {
-          "id": 51027550,
-          "by": "flying_sheep",
-          "text": "We should let parents (especially those parents who gave birth to great people) to guide how AI should work. Not by people who do not intend to have children. I think this is the only alignment that we need. Because from now…"
+          "id": 51027027,
+          "by": "vinibarbosa",
+          "text": "Interesting dashboard, thanks for building it. Curious that mentions for all models but DeepSeek have dropped since 2023."
         },
         {
-          "id": 51020828,
-          "by": "jmfldn",
-          "text": "AI is a very high abstraction layer, so it depends what you mean by OS."
-        }
-      ]
-    },
-    {
-      "id": 51019176,
-      "title": "Moonshot Kimi 3.2 Flash",
-      "url": "https://platform.kimi.ai/docs/guide/kimi-k3-2-flash-quickstart",
-      "domain": "platform.kimi.ai",
-      "topic": "AI",
-      "points": 294,
-      "comments": 91,
-      "quote": "I am starting to feel the slowdown from likely a severe lack of compute from the Chinese labs,…",
-      "comment": 51020631,
-      "highlights": [
-        {
-          "id": 51020631,
-          "by": "minraws",
-          "text": "I am starting to feel the slowdown from likely a severe lack of compute from the Chinese labs, I feel like distillation more than made up for it, but I also feel like once they get newer chips out, better HBM and…"
-        },
-        {
-          "id": 51020702,
-          "by": "throwaway29313",
-          "text": "Do we know it's size and architecture yet? MoE, number of active parameters, uses engram etc.?"
-        },
-        {
-          "id": 51021033,
-          "by": "thatsabadlook",
-          "text": "Nice. I'm really glad to see flash models getting updates. I see a lot of people talking trash. It's a flash model, the goal isnt to automate all of humanity lol. It's to provide fast useful inference at a price point consumers…"
+          "id": 51028042,
+          "by": "smsm42",
+          "text": "TBH I'd prefer more discussion of open models than more rounds of \"Antropic/OpenAI sucks\". Even if they do suck, sharing knowledge on the viable alternatives is the best way to convince people to move. If I have Claude subscription at work, and…"
         }
       ],
-      "brief": "Moonshot Kimi 3.2 Flash is an API designed for high-performance work with reasoning effort. It optimizes workflows by enabling parallel agentic coding and fast inference processing tasks like document analysis or financial metrics extraction. In a Blender scene, it reduced execution time while using less tokens when paired with K3.1 Pro. Everyday scientific research benefits from this tool's ability to handle low-level data cleaning, figure generation, manuscript formatting, and extracting key figures from filings for investment decisions. However, users may find its over-explanation feature impractical due to the need to specify output length or format explicitly in their prompts.",
+      "brief": "I developed an AI tool that tracks sentiment on HN posts from specific AI labs and models. It uses Jev for classification but agrees with my labels 92% of time. Lab scores reflect company behavior, while model scores show public opinion about their tech. Scores are based on recent comments; older ones average out to new data. Changes in lab scores indicate shifts in the industry's perception of companies. Limited by requiring at least a month for each lab and weekly updates.",
       "model": "qwen-local-free",
       "basis": "article"
     },
     {
-      "id": 51018472,
-      "title": "UTM 5 brings snapshots and disposable VMs to Apple Virtualization",
-      "url": "https://github.com/utmapp/UTM/releases/tag/v5.0.8",
-      "domain": "github.com",
-      "topic": "Open source",
-      "points": 283,
-      "comments": 29,
-      "quote": "I considered using UTM a few weeks ago but I needed only a very small fraction of its…",
-      "comment": 51023346,
-      "brief": "The UTM 5 update brings snapshots and disposable VMs to Apple Virtualization, DirectX graphics support for Windows, Vulkan 1.3 graphics support for Linux, and improved touch controls on iOS. The new graphics driver for Windows 11 is still experimental and may cause instability in the system. The update also fixes several bugs and adds new features such as USB device passing, Secure Boot for Linux, and new networking modes.",
-      "model": "qwen-local-free",
-      "basis": "article",
+      "id": 51033885,
+      "title": "Neutrino-2: Frontier 26B Reasoning in 4.8 GB",
+      "url": "https://www.fermionresearch.com/research/neutrino-2/",
+      "domain": "fermionresearch.com",
+      "topic": "Other",
+      "points": 431,
+      "comments": 200,
       "highlights": [
         {
-          "id": 51019346,
-          "by": "radicality",
-          "text": "I’ve been running this for a while on my mac, virtualizing MacOs to put chatgpt and other agentic apps there."
+          "id": 51034541,
+          "by": "fakwandi_priv",
+          "text": "I’ve been imagining a world where everyone has their local AI running 24/7, listening, helping navigate life, keeping things efficient. But the main constraint has been size and power, so I was thinking more along the lines of asic type models."
         },
         {
-          "id": 51023346,
-          "by": "ziggy42",
-          "text": "I considered using UTM a few weeks ago but I needed only a very small fraction of its features, so I put together https://github.com/ziggy42/vetro . It's much much simpler, macOS only, arm64 only, Linux VMs only etc but does everything and only…"
+          "id": 51035647,
+          "by": "1dom",
+          "text": "This looks interesting. I've spent a fair chunk of time over the past few weeks experimenting with various inkling 2 mini quants on my old rtx2060 w/ 6gb vram + 12gb ram, and taking into account speed, accuracy, context length and resource…"
         },
         {
-          "id": 51020078,
-          "by": "stuaxo",
-          "text": "I tried using UTM a few years ago, when I hit issues and tried asking on the discord the main reaction seemed to be surprise I was using it for actual work rather than help."
-        }
-      ]
-    },
-    {
-      "id": 50975459,
-      "title": "Ruby 4.1 is the most memory efficient version of Ruby",
-      "url": "https://railsatscale.com/2026-12-19-ruby-4-1-is-the-most-memory-efficient-version-of-ruby/",
-      "domain": "railsatscale.com",
-      "topic": "Programming",
-      "points": 219,
-      "comments": 123,
-      "quote": "Maybe early, but I mourn the loss of the joy of humans writing ruby. It was peak human…",
-      "comment": 51008322,
-      "highlights": [
-        {
-          "id": 51008322,
-          "by": "anilgulecha",
-          "text": "Maybe early, but I mourn the loss of the joy of humans writing ruby."
-        },
-        {
-          "id": 51012250,
-          "by": "alexpadula",
-          "text": "I really loved Ruby and ROR back in the day. Recently I went on Github and found a slew of old projects in ROR, was peak 12 years ago!"
-        },
-        {
-          "id": 51010947,
-          "by": "NetMageSCW",
-          "text": "I didn’t notice any discussion about performance impact of some of these changes. Two bit state flags are compact but not faster read than even one byte state flags."
+          "id": 51034511,
+          "by": "sbinnee",
+          "text": "Their engine seems proprietary? I cannot find an open repo for their python pkg. I understand that they want to keep their core tech private. But I will stick to llamacpp. It’s not like this model will be vastly more intelligent than…"
         }
       ],
-      "brief": "Ruby 4.1 is designed for efficient memory use due to improvements like smaller GC slots which reduce overall memory usage by 15MB. This version of Ruby outperforms previous versions on RailsBench with an optimized app, demonstrating its adaptability in resource-constrained environments. However, the exact savings come from multiple optimizations including hash size reductions and reduced instruction sequences, each contributing to a total efficiency boost.",
+      "brief": "Neutrino-2 is an advanced reasoning model that uses Inkling-2-Mini from Thinking Machines Lab to achieve remarkable efficiency with minimal parameters compared to other models like Mistral-Large-3 or Bonsai 2.5, demonstrating high intelligence density and superior performance on various benchmarks across different tasks including science, general knowledge, coding instruction following, and math problems. This model runs efficiently even without GPU acceleration, maintaining speed and accuracy comparable to larger models while significantly reducing storage requirements for a compact size of only 4.8 GB. However, it faces challenges in compressing large reasoning chains due to its repetitive core operations which require precise low-bit formats but are not fully supported by current techniques.",
+      "model": "qwen-local-free",
+      "basis": "article"
+    },
+    {
+      "id": 51030851,
+      "title": "Neon vs. Opus: we measured what benchmarks can't tell you",
+      "url": "https://devin.ai/blog/neon-vs-opus",
+      "domain": "devin.ai",
+      "topic": "AI",
+      "points": 388,
+      "comments": 137,
+      "highlights": [
+        {
+          "id": 51036534,
+          "by": "KronisLV",
+          "text": "I really like using Neon, it felt like a weight being lifted off my shoulders in comparison to the other models. Just more pleasant to work with and less annoying, almost writes like a human instead of Claude-speak."
+        },
+        {
+          "id": 51031822,
+          "by": "glimshe",
+          "text": "This makes sense. I've used Claude for a while and, with the exception of Claude Code, I was happy with the product."
+        },
+        {
+          "id": 51034652,
+          "by": "Karrot_Kream",
+          "text": "Good article but unfortunately Opus 5.6 is more intelligent than Neon both in benchmarks and what I \"feel\"."
+        }
+      ],
+      "brief": "Neon is now handling more tasks previously routed through Opus 5.5. We measured session quality with various signals: metadata facts vs LLM scores on user correction, scope overreach, blocked externally. Neon users were less frustrated and corrected Devin fewer times but completed work better than Opus did - task completion rose by 4.8%, PRs merged at the same rate as before, yet failures decreased to match previously. This suggests that while benchmarks measure coding ability, users' experience is influenced more by how models interact with them: Neon stays in scope, works through blockers and informs users.",
       "model": "qwen-local-free",
       "basis": "article"
     }

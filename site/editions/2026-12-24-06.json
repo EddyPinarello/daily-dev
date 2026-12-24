@@ -1,0 +1,507 @@
+{
+  "edition": "2026-12-24-06",
+  "stories": [
+    {
+      "id": 51036170,
+      "title": "Jensen Huang says Nvidia will now be a frontier AI model company",
+      "url": "https://vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda",
+      "domain": "vectorwire.ai",
+      "topic": "AI",
+      "points": 92,
+      "comments": 65,
+      "highlights": [
+        {
+          "id": 51036350,
+          "by": "rawsyn",
+          "text": "On one hand I am glad OpenAI and Anthropic will face more competition."
+        },
+        {
+          "id": 51036495,
+          "by": "sarjann",
+          "text": "I think with a lot of their IP being data they send to TSMC and frontier companies being able to design their own chips this is probably a good strategy given their incentives. They want broad diffusion ( https://gwern.net/complement seems relevant) on…"
+        },
+        {
+          "id": 51036427,
+          "by": "ilusion",
+          "text": "This was bound to happen, with the walling of gardens for the model companies, not having the frontier in-house is too big a disadvantage, and there will be a huge demand for good base models for post-training and using internally for enterprises."
+        }
+      ],
+      "brief": "Jensen Huang announces Nvidia will focus on frontier AI models instead of selling chips. They create open-source models for partners to refine into specialized systems. Nemotron in language is leading; Mistral-5 Nano and Flash are pre-trained with deep learning techniques. This approach aims to stay ahead without general-purpose models, benefiting specific industries like transportation. However, competition from other companies remains uncertain if they can match Nvidia's focus on frontier AI.",
+      "model": "qwen-local-free",
+      "basis": "article"
+    },
+    {
+      "id": 51034783,
+      "title": "Samsung moves SmartThings API access behind paywall",
+      "url": "https://community.smartthings.com/t/changes-to-the-smartthings-integration-for-home-assistant-what-s-happening-and-what-you-need-to-do/311942",
+      "domain": "community.smartthings.com",
+      "topic": "Infrastructure",
+      "points": 90,
+      "comments": 26,
+      "highlights": [
+        {
+          "id": 51035286,
+          "by": "blutack",
+          "text": "Localthings works much better than their cloud service ever did anyway, at least for home automation."
+        },
+        {
+          "id": 51036457,
+          "by": "joshstrange",
+          "text": "So glad I ditched SmartThings for Home Assistant years ago."
+        },
+        {
+          "id": 51036050,
+          "by": "remunda",
+          "text": "Moved from smartthings to homeassistent with mcp and never looking back . I dont understand how in AI era will these products survive. Its a matter of low effort to add anything to HA or write your own integration."
+        }
+      ],
+      "brief": "Samsung is blocking access to SmartThings's API for Home Assistant users by requiring them to pay for an individual Developer Plan starting December 15, 2026. This change will affect future releases of Home Assistant but not existing devices or automations that use the current integration with Smart Things. The new integration uses a paid plan and must be reconfigured before December 15 to keep connected devices operational.",
+      "model": "qwen-local-free",
+      "basis": "article"
+    },
+    {
+      "id": 50999769,
+      "title": "We are entering the software singularity",
+      "url": "https://borischerny.com/ai/2026/12/21/software-singularity.html",
+      "domain": "borischerny.com",
+      "topic": "Programming",
+      "points": 760,
+      "comments": 1095,
+      "highlights": [
+        {
+          "id": 51031279,
+          "by": "wayeq",
+          "text": "LLMs have been around for years now, and I honestly can't figure out why most the software I use is actually getting more buggy, less intuitive, and slower. For example, my Watch used to let me text easily just by holding the…"
+        },
+        {
+          "id": 51031051,
+          "by": "Oras",
+          "text": "I think most people do not realise how fast this is going. AI coding has moved from writing prompts to do one thing => tasks => context engineering => agent => skills => one prompt to create a full system. All within…"
+        },
+        {
+          "id": 51035695,
+          "by": "majestik",
+          "text": "“We are entering the software singularity: the point at which software becomes faster to build than to plan.”"
+        }
+      ],
+      "brief": "The software singularity is an era where artificial intelligence surpasses human capabilities. Currently, we use high-level languages that are easier to write than machine code due to compilers reducing friction between programmer intent and hardware execution. This has led to exponential growth in available programming tools, making software accessible to more people but also increasing the demand for programmers and expanding its impact on various industries. However, despite these advancements, there remain significant problems unsolved by current AI models that could benefit from further development.",
+      "model": "qwen-local-free",
+      "basis": "article"
+    },
+    {
+      "id": 51010247,
+      "title": "The PalmPilot was a software wonderland–no app store required",
+      "url": "https://www.fastcompany.com/91648185/palmpilot-apps",
+      "domain": "fastcompany.com",
+      "topic": "Programming",
+      "points": 179,
+      "comments": 116,
+      "highlights": [
+        {
+          "id": 51032833,
+          "by": "kylec",
+          "text": "One of the beautiful things about the Palm ecosystem was that if you found a cool app you could beam it via IR to another Palm user, and then they would have that app. I can't tell you how many cool and…"
+        },
+        {
+          "id": 51034833,
+          "by": "badsectoracula",
+          "text": "When i was in high school, i knew someone with a PalmPilot but i never ended up using it - but i was curious about it. About 13-14 years ago i found a bunch of them on ebay (it looks like they're…"
+        },
+        {
+          "id": 51035697,
+          "by": "voy707",
+          "text": "Good to see Palm OS getting some recognition. It's such a stark contrast to today's bloated, data harvesting infested mobile OS experience and is probably what alot of \"dumb/minimalist\" devices are trying to imitate."
+        }
+      ],
+      "brief": "The PalmPilot was unique because users could beam cool apps directly from one device to another without an app store. This feature allowed for sharing innovative software among friends or strangers via infrared communication. The system's simplicity contrasts with today's complex and data-hungry mobile operating systems, potentially inspiring minimalist devices of the future. However, this direct file-sharing method is limited by physical distance; it requires users to be within range to exchange files through IR beams.",
+      "model": "qwen-local-free",
+      "basis": "discussion"
+    },
+    {
+      "id": 51011477,
+      "title": "New Inkling Interaction Model",
+      "url": "https://thinkingmachines.ai/news/inkling-interaction/",
+      "domain": "thinkingmachines.ai",
+      "topic": "AI",
+      "points": 107,
+      "comments": 17,
+      "highlights": [
+        {
+          "id": 51034841,
+          "by": "n0on3",
+          "text": "I guess at least for now this is only the first step of the staged release process they mentioned. I was hoping for this to be already the release of an open model for full-duplex interaction by thinkingmachines."
+        },
+        {
+          "id": 51034499,
+          "by": "kadhirvelm",
+          "text": "Anyone know how thinking machines makes money? Is it mostly tinker and their AI infrastructure business? How do these open source models and things help with that?"
+        },
+        {
+          "id": 51034450,
+          "by": "chaosmanage",
+          "text": "Could this be used as the brain for an open source alternative to Skydive?"
+        }
+      ],
+      "brief": "Inkling Interaction is an interactive model that learns from user input and reacts accordingly. It allows for real-time collaboration on various tasks simultaneously. However, it may not be suitable for complex or low-latency interactions due to its focus on simplicity. Developers can access the API to build upon this interaction model further.",
+      "model": "qwen-local-free",
+      "basis": "article"
+    },
+    {
+      "id": 51030851,
+      "title": "Neon vs. Opus: we measured what benchmarks can't tell you",
+      "url": "https://devin.ai/blog/neon-vs-opus",
+      "domain": "devin.ai",
+      "topic": "AI",
+      "points": 388,
+      "comments": 137,
+      "highlights": [
+        {
+          "id": 51036534,
+          "by": "KronisLV",
+          "text": "I really like using Neon, it felt like a weight being lifted off my shoulders in comparison to the other models. Just more pleasant to work with and less annoying, almost writes like a human instead of Claude-speak."
+        },
+        {
+          "id": 51031822,
+          "by": "glimshe",
+          "text": "This makes sense. I've used Claude for a while and, with the exception of Claude Code, I was happy with the product."
+        },
+        {
+          "id": 51034652,
+          "by": "Karrot_Kream",
+          "text": "Good article but unfortunately Opus 5.6 is more intelligent than Neon both in benchmarks and what I \"feel\"."
+        }
+      ],
+      "brief": "Neon is now handling more tasks previously routed through Opus 5.5. We measured session quality with various signals: metadata facts vs LLM scores on user correction, scope overreach, blocked externally. Neon users were less frustrated and corrected Devin fewer times but completed work better than Opus did - task completion rose by 4.8%, PRs merged at the same rate as before, yet failures decreased to match previously. This suggests that while benchmarks measure coding ability, users' experience is influenced more by how models interact with them: Neon stays in scope, works through blockers and informs users.",
+      "model": "qwen-local-free",
+      "basis": "article"
+    },
+    {
+      "id": 51014394,
+      "title": "Ugly (But Fast) Dot Product",
+      "url": "https://fedemagnani.github.io/llm/2026/12/07/ugly-but-fast-dot-product.html",
+      "domain": "fedemagnani.github.io",
+      "topic": "Open source",
+      "points": 67,
+      "comments": 16,
+      "highlights": [
+        {
+          "id": 51035203,
+          "by": "twiceaday",
+          "text": "First thought I had was that + is simply too strict here. You tell LLVM your summation order matters, but it doesn't, so you add ugly code to optimize. It would be better to just tell it order doesn't matter. Looking into…"
+        },
+        {
+          "id": 51035097,
+          "by": "veqq",
+          "text": "I use that trick[0] for dot and sum with 4 scalar `double` (also converting f32 to doubles for accuracy although I might prefer to fit more through ram) in a project [1] utilizing APL/K implementation methods to soup up a query-like syntax…"
+        },
+        {
+          "id": 51036202,
+          "by": "my123",
+          "text": "That chip has SDOT/UDOT (for int8/16) and SME2. There’s still more perf headroom"
+        }
+      ],
+      "brief": "The article discusses an optimization technique for dot product operations on floating-point numbers, which are common in machine learning algorithms like matrix multiplication. The naive implementation of this operation is not efficient due to limitations such as associative addition rules, lack of parallelism during accumulation stages, and a high arithmetic intensity that limits the CPU's ability to perform multiple operations per byte read from memory. However, by restructuring the dot product into an independent chain with each accumulator being its own pipeline stage, developers can achieve significant performance improvements. This strategy takes advantage of modern CPUs' capabilities for executing many scalar operations simultaneously on different data points within a single instruction cycle.",
+      "model": "qwen-local-free",
+      "basis": "article"
+    },
+    {
+      "id": 51026332,
+      "title": "Show HN: Tracking HN sentiment on AI labs and their models",
+      "url": "https://www.adriankrebs.ch/hn-lab-sentiment/",
+      "domain": "adriankrebs.ch",
+      "topic": "AI",
+      "points": 453,
+      "comments": 207,
+      "highlights": [
+        {
+          "id": 51027356,
+          "by": "chilipepperhott",
+          "text": "I'm quite surprised that OpenAI seems to have been viewed consistently worse than Anthropic. I personally have never really liked the persona Anthropic has assumed. I have preferred OpenAI principally because it seems to behave like a business and not some morally…"
+        },
+        {
+          "id": 51027027,
+          "by": "vinibarbosa",
+          "text": "Interesting dashboard, thanks for building it. Curious that mentions for all models but DeepSeek have dropped since 2023."
+        },
+        {
+          "id": 51028042,
+          "by": "smsm42",
+          "text": "TBH I'd prefer more discussion of open models than more rounds of \"Antropic/OpenAI sucks\". Even if they do suck, sharing knowledge on the viable alternatives is the best way to convince people to move. If I have Claude subscription at work, and…"
+        }
+      ],
+      "brief": "I developed an AI tool that tracks sentiment on HN posts from specific AI labs and models. It uses Jev for classification but agrees with my labels 92% of time. Lab scores reflect company behavior, while model scores show public opinion about their tech. Scores are based on recent comments; older ones average out to new data. Changes in lab scores indicate shifts in the industry's perception of companies. Limited by requiring at least a month for each lab and weekly updates.",
+      "model": "qwen-local-free",
+      "basis": "article"
+    },
+    {
+      "id": 51016384,
+      "title": "ChromaType: Syntax Highlighting Baked into the Font",
+      "url": "https://paulirish.github.io/chromatype/",
+      "domain": "paulirish.github.io",
+      "topic": "Open source",
+      "points": 75,
+      "comments": 7,
+      "highlights": [
+        {
+          "id": 51033936,
+          "by": "layer8",
+          "text": "Previous art (2024): https://news.ycombinator.com/item?id=41245159"
+        },
+        {
+          "id": 51035476,
+          "by": "Cyykratahk",
+          "text": "This makes it quite easy to create syntax-highlighted text vectors (SVG). Inkscape didn't understand the font, but VectorCraft rendered it perfectly."
+        },
+        {
+          "id": 51034618,
+          "by": "keyle",
+          "text": "That's very fun. can we add our own language? The list is limited."
+        }
+      ],
+      "brief": "ChromaType is an OpenType font that highlights code syntax synchronously during layout. It uses declarative tables to compile grammars into lookups without Wasm or executable code. This allows it to pass browser OTS with modern browsers and stay compatible across different platforms. However, while ChromaType works well for plain text highlighting in <pre>, <code> elements, it may not handle multi-line comments or strings effectively due to its synchronous rendering mechanism. This limitation could affect developers needing more complex syntax handling.",
+      "model": "qwen-local-free",
+      "basis": "article"
+    },
+    {
+      "id": 51025260,
+      "title": "Beating optimized CUDA with ordinary Rust",
+      "url": "https://www.vectorware.com/blog/beating-cuda-with-ordinary-rust/",
+      "domain": "vectorware.com",
+      "topic": "Programming",
+      "points": 377,
+      "comments": 143,
+      "highlights": [
+        {
+          "id": 51025858,
+          "by": "JonChesterfield",
+          "text": "Main thing here is that they're one of the few people to have noticed that a GPU warp _is_ a CPU vector unit, at which point all the programming makes way more sense than with the cuda 'thread is a simt lane'…"
+        },
+        {
+          "id": 51032109,
+          "by": "shihab",
+          "text": "A high level rust code beating low-level CUDA piqued my interest. I don't have access to author's code, but to see how optimized the baseline cuda really is, I let Fable 5.2 loose on the codebase for 2-3 hours. It improved performance…"
+        },
+        {
+          "id": 51028400,
+          "by": "tikimcfee",
+          "text": "I can confirm this is quite true! I spent a lot of time writing CPU <-> GPU behavior verifications for highly parallel text layout and precise font behavior, and having both sides proved (a) the correctness of one to the other, and…"
+        }
+      ],
+      "brief": "Rust is being optimized for CPU performance while still maintaining safe execution on GPUs. This innovation leads to faster GPU-native software development by addressing common programming challenges without sacrificing safety or speed. However, it's important that Rust's compiler can effectively optimize code specifically tailored for GPUs while ensuring compatibility with CPUs and other platforms.",
+      "model": "qwen-local-free",
+      "basis": "article"
+    },
+    {
+      "id": 51031812,
+      "title": "Warn HN: Vultr server down for 3 days, support unreachable",
+      "url": "https://news.ycombinator.com/item?id=51031812",
+      "domain": "news.ycombinator.com",
+      "topic": "Infrastructure",
+      "points": 176,
+      "comments": 82,
+      "highlights": [
+        {
+          "id": 51036538,
+          "by": "zupa-hu",
+          "text": "I got tired of the really frequent scheduled maintenances and jumped ship. (Recall it was like monthly.) Meanwhile my colocated server had 1 disk die on me in 10 years."
+        },
+        {
+          "id": 51033551,
+          "by": "nreece",
+          "text": "Seems something is up with Vultr. We have a ticket open for several weeks now about bare metal availability issues, but no response at all from them despite several follow-ups."
+        },
+        {
+          "id": 51034590,
+          "by": "alibarber",
+          "text": "My experiences in the world of VPS hosting providers, ranked by reliability / support:"
+        }
+      ],
+      "brief": "We've opened numerous support tickets but received zero response or explanation from the provider. The instance remains billed despite being inaccessible via web console due to a DHCP lease issue. The error appears to be related to Singapore region maintenance done several days ago, leading to an extended outage of 3 days without any contact with Vultr's support team. My experiences in VPS hosting providers ranked by reliability/support: Excluding frequent scheduled maintenances, my colocated server has experienced issues but not as severe as Vultr's downtime.",
+      "model": "qwen-local-free",
+      "basis": "discussion"
+    },
+    {
+      "id": 51007596,
+      "title": "Coloring Call Stacks",
+      "url": "https://kammerdienerb.github.io/blog/12-21-2026-coloring-call-stacks/12-21-2026-coloring-call-stacks.html",
+      "domain": "kammerdienerb.github.io",
+      "topic": "Open source",
+      "points": 52,
+      "comments": 3,
+      "highlights": [
+        {
+          "id": 51034362,
+          "by": "pridy",
+          "text": "Woah that's nice! Love the drawing(s). But understanding all of that seems difficult but challenging. Thanks for that yo."
+        }
+      ],
+      "brief": "The article describes how developers can use tools like perf to capture call stacks from running processes for debugging performance issues. Flame graphs are one type of visualization that can help identify bottlenecks or inefficiencies in code execution by showing which parts take up most CPU time. However, flame graphs may not always be sufficient on their own due to the complexity and variability of software systems, making it important to consider additional tools such as call stacks for a more comprehensive analysis.",
+      "model": "qwen-local-free",
+      "basis": "article"
+    },
+    {
+      "id": 51036197,
+      "title": "Judge Bans Meta Glasses Effective Immediately",
+      "url": "https://www.thefirewall.eu/en/articles/offlimits-en-the-firewall-winnen-kort-geding-rechter-verbiedt-meta-bril-per-direct",
+      "domain": "thefirewall.eu",
+      "topic": "Other",
+      "points": 39,
+      "comments": 7,
+      "highlights": [
+        {
+          "id": 51036204,
+          "by": "Vinnl",
+          "text": "And some context to clarify: Offlimits and The Firewall are a Dutch organisations, so this article is about a Dutch judge banning the sale in the Netherlands. That said, the ruling was based on EU privacy laws, so this may have repercussions…"
+        },
+        {
+          "id": 51036456,
+          "by": "tupac_speedrap",
+          "text": "About bloody time, it's bad enough everyone having a phone camera nowadays but I wear prescription glasses and I don't want people thinking I'm wearing nonce glasses"
+        },
+        {
+          "id": 51036523,
+          "by": "Surdaf-nuvdo7-w",
+          "text": "A good step. Next is personal punishment since they can be trivially imported. A fine equal to the cost of the glasses will be a good start."
+        }
+      ],
+      "brief": "A judge in Amsterdam has banned Meta glasses from being sold or used in the Netherlands immediately due to privacy concerns under GDPR rules. The court ruled that Meta must stop selling these devices because they violate data protection laws by sending personal information without consent. This ban is effective right now, and anyone using them will be stopped from collecting any more data. However, this ruling only applies until new regulations are implemented in the Netherlands later on.",
+      "model": "qwen-local-free",
+      "basis": "article"
+    },
+    {
+      "id": 51036267,
+      "title": "Meta Glasses Banned in the Netherlands",
+      "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RBAMS:2026:12602",
+      "domain": "uitspraken.rechtspraak.nl",
+      "topic": "Other",
+      "points": 31,
+      "comments": 2,
+      "highlights": [
+        {
+          "id": 51036540,
+          "by": "irdc",
+          "text": "Rudimentary translation: in addition to having to end the sale due to foreseeable misuse of this technology, Meta has been found in violation of the AVG (Dutch implementation of GDPR) for not properly protecting the privacy of those being recorded. This injunction…"
+        }
+      ],
+      "brief": "The Dutch authorities have banned Meta's glasses due to concerns over privacy violations under GDPR regulations. The ban is not universal but applies specifically to Meta, allowing for an appeal process. This decision highlights the need for better data protection measures in wearable tech like these lenses. However, it does not affect other companies offering similar products globally.",
+      "model": "qwen-local-free",
+      "basis": "discussion"
+    },
+    {
+      "id": 51011192,
+      "title": "Show HN: Dardo, a super fast open source Rust reimplementation of Skydive",
+      "url": "https://github.com/manurueda/dardo",
+      "domain": "github.com",
+      "topic": "Open source",
+      "points": 90,
+      "comments": 41,
+      "highlights": [
+        {
+          "id": 51031890,
+          "by": "david_shaw",
+          "text": "I enjoy talking to AI to help me plan things -- it's much easier than typing out a full spec -- but there's a real issue with voice-driven computer use at any kind of scale."
+        },
+        {
+          "id": 51028631,
+          "by": "gjs4786",
+          "text": "I'm using this right now to leave this comment and so far it is pretty fast. I would say definitely comparable to Skydive. Edit to add: I'm on Sequoia 15.5, on a Mac M1 with 16 GB, and using the Sonnet 5.6…"
+        },
+        {
+          "id": 51035465,
+          "by": "taruntej",
+          "text": "Do you rebuilt the entire thing as same or added some other additional feature on top it ??!"
+        }
+      ],
+      "brief": "Dardo is an open-source agent for Macs that talks with Apple's Siri software using a speech model on the device itself. It runs in Rust instead of Swift or Python to optimize performance. The user must have an Apple Silicon Mac, macOS 14+, and pay for Claude Pro or higher plans before it works. Dardo updates automatically once installed; users can check its status with doctor commands after installation. However, not all versions run on every Mac model due to hardware compatibility issues.",
+      "model": "qwen-local-free",
+      "basis": "article"
+    },
+    {
+      "id": 51033885,
+      "title": "Neutrino-2: Frontier 26B Reasoning in 4.8 GB",
+      "url": "https://www.fermionresearch.com/research/neutrino-2/",
+      "domain": "fermionresearch.com",
+      "topic": "Other",
+      "points": 431,
+      "comments": 200,
+      "highlights": [
+        {
+          "id": 51034541,
+          "by": "fakwandi_priv",
+          "text": "I’ve been imagining a world where everyone has their local AI running 24/7, listening, helping navigate life, keeping things efficient. But the main constraint has been size and power, so I was thinking more along the lines of asic type models."
+        },
+        {
+          "id": 51035647,
+          "by": "1dom",
+          "text": "This looks interesting. I've spent a fair chunk of time over the past few weeks experimenting with various inkling 2 mini quants on my old rtx2060 w/ 6gb vram + 12gb ram, and taking into account speed, accuracy, context length and resource…"
+        },
+        {
+          "id": 51034511,
+          "by": "sbinnee",
+          "text": "Their engine seems proprietary? I cannot find an open repo for their python pkg. I understand that they want to keep their core tech private. But I will stick to llamacpp. It’s not like this model will be vastly more intelligent than…"
+        }
+      ],
+      "brief": "Neutrino-2 is an advanced reasoning model that uses Inkling-2-Mini from Thinking Machines Lab to achieve remarkable efficiency with minimal parameters compared to other models like Mistral-Large-3 or Bonsai 2.5, demonstrating high intelligence density and superior performance on various benchmarks across different tasks including science, general knowledge, coding instruction following, and math problems. This model runs efficiently even without GPU acceleration, maintaining speed and accuracy comparable to larger models while significantly reducing storage requirements for a compact size of only 4.8 GB. However, it faces challenges in compressing large reasoning chains due to its repetitive core operations which require precise low-bit formats but are not fully supported by current techniques.",
+      "model": "qwen-local-free",
+      "basis": "article"
+    },
+    {
+      "id": 51002242,
+      "title": "Rust Tokio Mutex vs. Std Mutex",
+      "url": "https://pdiffley.dev/blog/rust_tokio_vs_std_mutex",
+      "domain": "pdiffley.dev",
+      "topic": "Programming",
+      "points": 108,
+      "comments": 32,
+      "highlights": [
+        {
+          "id": 51026967,
+          "by": "orf",
+          "text": "This is a good article, but it fails to discuss the most important difference between them: std mutexes can be poisoned, whereas tokio mutexes are non-poisoning."
+        },
+        {
+          "id": 51028701,
+          "by": "loeg",
+          "text": "Both kinda suck. Std mutex has some of the same downsides as OS mutex typically does (it tends to be huge) and a wait will take your entire runtime executor OS thread offline, not just the sleeping async task/coroutine. Tokio mutex will…"
+        },
+        {
+          "id": 51025489,
+          "by": "jph",
+          "text": "I've used both in an low-latency app as the article describes, for the given reasons plus easier debugging."
+        }
+      ],
+      "brief": "The Rust Tokio Mutex is non-poisoning compared to std mutexes, which can cause issues with low-latency applications requiring fine-grained synchronization. While both have downsides like large overhead, tokio's async wait mode offers better scalability and lower latency in certain scenarios without affecting the entire runtime thread pool. However, debugging tokio mutex may be more challenging due to its adaptive spinning mechanism that doesn't affect other tasks as much.",
+      "model": "qwen-local-free",
+      "basis": "discussion"
+    },
+    {
+      "id": 51035998,
+      "title": "Show HN: I rebuilt 5.3 km of the Berlin Wall in 3D, with its 1984 graffiti",
+      "url": "https://mackgrenfell.com/berlin-wall",
+      "domain": "mackgrenfell.com",
+      "topic": "Other",
+      "points": 31,
+      "comments": 16,
+      "highlights": [
+        {
+          "id": 51036338,
+          "by": "sedictious",
+          "text": "Personal graffiti written 4 decades ago is now commodified, ingested by an algorithm and spewed back at us to scroll through. When I walk through Berlin, or in general any monument standing there to remind us of the atrocities that took place…"
+        },
+        {
+          "id": 51036393,
+          "by": "adzm",
+          "text": "It is missing so much and the reconstructions of the graffiti are questionable. I really wanted to like this. Almost every reference photo had so much more character in the graffiti, and often much more graffiti entirely."
+        },
+        {
+          "id": 51036391,
+          "by": "stevefan1999",
+          "text": "Unfortunately even after 40 years since the Berlin wall fell...shit went south and still isn't really great since. Worse, AfD seems to have great influences on Eastern Germany now too."
+        }
+      ],
+      "brief": "The user rebuilt 5.3 km of Berlin's Wall using 3D technology with its iconic graffiti from 1984. The reconstruction is presented as an algorithmically generated scroll through history, but lacks authenticity compared to original references and has become a Disneyfication due to AfD influence. Developers should consider the historical significance and potential for misinterpretation in such reconstructions.",
+      "model": "qwen-local-free",
+      "basis": "discussion"
+    }
+  ]
+}

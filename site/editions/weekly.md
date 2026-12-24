@@ -1,4 +1,4 @@
-# Daily Dev · Week through 2026-12-23
+# Daily Dev · Week through 2026-12-24
 
 ## [Tell HN\: Claude Is Stopping My Everything](<https://news.ycombinator.com/item?id=51019938>)
 
@@ -11,6 +11,12 @@ HN discussion summary · Claude has stopped allowing users to modify their proto
 Infrastructure · 850 points · [Discussion](https://news.ycombinator.com/item?id=51006486)
 
 Article summary · Aurora Silicon has created installers for Linux distributions that work on Apple's M1-M6 chips. They adapt kernel and drivers to enable display, speakers, Wi-Fi, and Windows booting directly on Macs using these processors. Omarchy is their flagship distribution; it sets up multiple Linux variants including KDE Plasma, GNOME or minimal shells with Ubuntu-based editions for a wide range of users. While they've developed the necessary drivers for running Windows on Apple Silicon, there's uncertainty about how well this will work in practice due to hardware differences and compatibility issues.
+
+## [We are entering the software singularity](<https://borischerny.com/ai/2026/12/21/software-singularity.html>)
+
+Programming · 760 points · [Discussion](https://news.ycombinator.com/item?id=50999769)
+
+Article summary · The software singularity is an era where artificial intelligence surpasses human capabilities. Currently, we use high-level languages that are easier to write than machine code due to compilers reducing friction between programmer intent and hardware execution. This has led to exponential growth in available programming tools, making software accessible to more people but also increasing the demand for programmers and expanding its impact on various industries. However, despite these advancements, there remain significant problems unsolved by current AI models that could benefit from further development.
 
 ## [Cloudflare\'s Responsible AI page stops saying they don\'t train LLMs on your data](<https://news.ycombinator.com/item?id=51016411>)
 
@@ -36,26 +42,20 @@ Programming · 478 points · [Discussion](https://news.ycombinator.com/item?id=5
 
 Article summary · The New York governor vetoed an act that would have restricted automated web scraping without disclosing information about tools used to gather data. This decision protects the open internet by ensuring researchers, journalists, cybersecurity professionals, and others can use anonymous crawlers for their work. The bill could stifle independent journalism by limiting access to publicly available information. However, it's unclear how this veto will be enforced or what other measures are needed to balance privacy with free expression on the web.
 
-## [Ask HN\: Will \"AI Safety and Guardrails\" ultimately lead us to a dystopia\?](<https://news.ycombinator.com/item?id=51020354>)
+## [Show HN\: Tracking HN sentiment on AI labs and their models](<https://www.adriankrebs.ch/hn-lab-sentiment/>)
 
-AI · 340 points · [Discussion](https://news.ycombinator.com/item?id=51020354)
+AI · 453 points · [Discussion](https://news.ycombinator.com/item?id=51026332)
 
-HN discussion summary · The discussion on HN explores the potential future of AI as the primary interface with technology, raising concerns about the safety and guardrails of AI. The author suggests that AI safety could lead to a dystopian future, with AI becoming the sole interface for all interactions, including banking and messaging. The author also raises concerns about the control of information and the potential for AI to become a tool for surveillance and punishment. The discussion is characterized by a sense of urgency and a desire to avoid a dystopian future, with some arguing for open-source models and others for strict safety regulations.
+Article summary · I developed an AI tool that tracks sentiment on HN posts from specific AI labs and models. It uses Jev for classification but agrees with my labels 92% of time. Lab scores reflect company behavior, while model scores show public opinion about their tech. Scores are based on recent comments; older ones average out to new data. Changes in lab scores indicate shifts in the industry's perception of companies. Limited by requiring at least a month for each lab and weekly updates.
 
-## [Moonshot Kimi 3\.2 Flash](<https://platform.kimi.ai/docs/guide/kimi-k3-2-flash-quickstart>)
+## [Neutrino\-2\: Frontier 26B Reasoning in 4\.8 GB](<https://www.fermionresearch.com/research/neutrino-2/>)
 
-AI · 294 points · [Discussion](https://news.ycombinator.com/item?id=51019176)
+Other · 431 points · [Discussion](https://news.ycombinator.com/item?id=51033885)
 
-Article summary · Moonshot Kimi 3.2 Flash is an API designed for high-performance work with reasoning effort. It optimizes workflows by enabling parallel agentic coding and fast inference processing tasks like document analysis or financial metrics extraction. In a Blender scene, it reduced execution time while using less tokens when paired with K3.1 Pro. Everyday scientific research benefits from this tool's ability to handle low-level data cleaning, figure generation, manuscript formatting, and extracting key figures from filings for investment decisions. However, users may find its over-explanation feature impractical due to the need to specify output length or format explicitly in their prompts.
+Article summary · Neutrino-2 is an advanced reasoning model that uses Inkling-2-Mini from Thinking Machines Lab to achieve remarkable efficiency with minimal parameters compared to other models like Mistral-Large-3 or Bonsai 2.5, demonstrating high intelligence density and superior performance on various benchmarks across different tasks including science, general knowledge, coding instruction following, and math problems. This model runs efficiently even without GPU acceleration, maintaining speed and accuracy comparable to larger models while significantly reducing storage requirements for a compact size of only 4.8 GB. However, it faces challenges in compressing large reasoning chains due to its repetitive core operations which require precise low-bit formats but are not fully supported by current techniques.
 
-## [UTM 5 brings snapshots and disposable VMs to Apple Virtualization](<https://github.com/utmapp/UTM/releases/tag/v5.0.8>)
+## [Neon vs\. Opus\: we measured what benchmarks can\'t tell you](<https://devin.ai/blog/neon-vs-opus>)
 
-Open source · 283 points · [Discussion](https://news.ycombinator.com/item?id=51018472)
+AI · 388 points · [Discussion](https://news.ycombinator.com/item?id=51030851)
 
-Article summary · The UTM 5 update brings snapshots and disposable VMs to Apple Virtualization, DirectX graphics support for Windows, Vulkan 1.3 graphics support for Linux, and improved touch controls on iOS. The new graphics driver for Windows 11 is still experimental and may cause instability in the system. The update also fixes several bugs and adds new features such as USB device passing, Secure Boot for Linux, and new networking modes.
-
-## [Ruby 4\.1 is the most memory efficient version of Ruby](<https://railsatscale.com/2026-12-19-ruby-4-1-is-the-most-memory-efficient-version-of-ruby/>)
-
-Programming · 219 points · [Discussion](https://news.ycombinator.com/item?id=50975459)
-
-Article summary · Ruby 4.1 is designed for efficient memory use due to improvements like smaller GC slots which reduce overall memory usage by 15MB. This version of Ruby outperforms previous versions on RailsBench with an optimized app, demonstrating its adaptability in resource-constrained environments. However, the exact savings come from multiple optimizations including hash size reductions and reduced instruction sequences, each contributing to a total efficiency boost.
+Article summary · Neon is now handling more tasks previously routed through Opus 5.5. We measured session quality with various signals: metadata facts vs LLM scores on user correction, scope overreach, blocked externally. Neon users were less frustrated and corrected Devin fewer times but completed work better than Opus did - task completion rose by 4.8%, PRs merged at the same rate as before, yet failures decreased to match previously. This suggests that while benchmarks measure coding ability, users' experience is influenced more by how models interact with them: Neon stays in scope, works through blockers and informs users.
