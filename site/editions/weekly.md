@@ -24,6 +24,12 @@ AI · 701 points · [Discussion](https://news.ycombinator.com/item?id=51016411)
 
 HN discussion summary · On December 8, Cloudflare's Responsible AI page stated that they do not train large language models (LLMs) themselves, so customers never need to worry about their data being used to train LLMs. However, by December 15, that sentence had been removed. Cloudflare now trains their own models, such as Clef and Clef-flash, which are fine-tuned versions of Qwen. The "we don't train LLMs" statement was no longer accurate, as they released their own models in October. Cloudflare may be able to gather training data from sites using their antibot protection, but they have not clarified this point.
 
+## [Opus 5\.6 passes Opus 5\.5 as most condescending model](<https://micjm.com/blog/opus-5.6-most-condescending/>)
+
+AI · 622 points · [Discussion](https://news.ycombinator.com/item?id=51030873)
+
+Article summary · Opus 5.6 surpasses Opus 5.5 by being more condescending on an Elo ranking system with limited battles data (71). However, this difference is not statistically significant due to small sample size. Astra's judgment of Jev responses confirms that OpenAI and Gemini have the highest scores for "good" while Anthropic has a higher score for "condescending." The method used to calculate condescension Elo points can be subjective depending on cutoffs or confidence levels, limiting its reliability in objective assessments.
+
 ## [The Blood programming language](<https://github.com/anomalyco/blood>)
 
 Open source · 560 points · [Discussion](https://news.ycombinator.com/item?id=51013015)
@@ -36,6 +42,12 @@ Programming · 491 points · [Discussion](https://news.ycombinator.com/item?id=5
 
 HN discussion summary · Bosch launches official heat pump APIs for local and remote access, which is cool. However, the WiFi module alone is 250 Euros, and the pumps are 7-11k depending on size. The DIY community has developed an API interface for Panasonic heatpumps, and Bosch is considering doing the same. In a pre-ai-assisted-hacking world, APIs would be cool, but they could be vulnerable to attacks. Bosch should do this for all their appliances, including the 500 series dishwasher.
 
+## [Dutch court orders Meta to halt sales of smart glasses in the Netherlands](<https://www.reuters.com/world/dutch-court-orders-meta-halt-sales-smart-glasses-netherlands-2026-12-24/>)
+
+Other · 479 points · [Discussion](https://news.ycombinator.com/item?id=51036098)
+
+HN discussion summary · A Dutch court has ordered Meta (formerly Facebook) to halt sales of its smart glasses due to privacy concerns raised by consumer behavior. The judge noted that if consumers choose to wear these devices in public, bystanders must decide whether they are normal or Meta-glass lenses based on an LED light, potentially compromising their sense of security. This decision highlights the ethical dilemma faced when integrating high-tech products into everyday life without adequate safeguards for privacy and personal autonomy. The mechanism involves understanding consumer behavior as a key factor influencing societal norms around technology use.
+
 ## [New York governor vetoes threat to the open web](<https://www.eff.org/deeplinks/2026/12/victory-ny-gov-hochul-vetoes-threat-open-web>)
 
 Programming · 478 points · [Discussion](https://news.ycombinator.com/item?id=50998293)
@@ -47,15 +59,3 @@ Article summary · The New York governor vetoed an act that would have restricte
 AI · 453 points · [Discussion](https://news.ycombinator.com/item?id=51026332)
 
 Article summary · I developed an AI tool that tracks sentiment on HN posts from specific AI labs and models. It uses Jev for classification but agrees with my labels 92% of time. Lab scores reflect company behavior, while model scores show public opinion about their tech. Scores are based on recent comments; older ones average out to new data. Changes in lab scores indicate shifts in the industry's perception of companies. Limited by requiring at least a month for each lab and weekly updates.
-
-## [Neutrino\-2\: Frontier 26B Reasoning in 4\.8 GB](<https://www.fermionresearch.com/research/neutrino-2/>)
-
-Other · 431 points · [Discussion](https://news.ycombinator.com/item?id=51033885)
-
-Article summary · Neutrino-2 is an advanced reasoning model that uses Inkling-2-Mini from Thinking Machines Lab to achieve remarkable efficiency with minimal parameters compared to other models like Mistral-Large-3 or Bonsai 2.5, demonstrating high intelligence density and superior performance on various benchmarks across different tasks including science, general knowledge, coding instruction following, and math problems. This model runs efficiently even without GPU acceleration, maintaining speed and accuracy comparable to larger models while significantly reducing storage requirements for a compact size of only 4.8 GB. However, it faces challenges in compressing large reasoning chains due to its repetitive core operations which require precise low-bit formats but are not fully supported by current techniques.
-
-## [Neon vs\. Opus\: we measured what benchmarks can\'t tell you](<https://devin.ai/blog/neon-vs-opus>)
-
-AI · 388 points · [Discussion](https://news.ycombinator.com/item?id=51030851)
-
-Article summary · Neon is now handling more tasks previously routed through Opus 5.5. We measured session quality with various signals: metadata facts vs LLM scores on user correction, scope overreach, blocked externally. Neon users were less frustrated and corrected Devin fewer times but completed work better than Opus did - task completion rose by 4.8%, PRs merged at the same rate as before, yet failures decreased to match previously. This suggests that while benchmarks measure coding ability, users' experience is influenced more by how models interact with them: Neon stays in scope, works through blockers and informs users.

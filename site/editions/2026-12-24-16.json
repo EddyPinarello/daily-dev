@@ -1,0 +1,482 @@
+{
+  "edition": "2026-12-24-16",
+  "stories": [
+    {
+      "id": 51027595,
+      "title": "Open-source AI backers are organizing for a Washington fight",
+      "url": "https://www.semafor.com/article/12/23/2026/open-source-ai-backers-are-organizing-for-a-washington-fight",
+      "domain": "semafor.com",
+      "topic": "AI",
+      "points": 413,
+      "comments": 182,
+      "highlights": [
+        {
+          "id": 51041583,
+          "by": "blondie9x",
+          "text": "I’m ready for a fight for the future of freedom and democracy."
+        },
+        {
+          "id": 51042171,
+          "by": "deepsquirrelnet",
+          "text": "Has there been any recognition in these regulation discussions in Washington about the fact that the US is not even the leader in open weight models?"
+        },
+        {
+          "id": 51041114,
+          "by": "aleqs",
+          "text": "Why can't we organize and fund completely open AI collectively? I would totally match any private/for-profit AI spending I currently have to fund such a project. Of course it has to be fully open, including all training data, code, hardware (as much…"
+        }
+      ],
+      "brief": "A coalition of AI advocates aims to influence lawmakers on open-source AI by organizing in Washington ahead of potential legislative fights over AI technology. They plan to educate Congress, counter legislation, propose alternatives, and challenge heavily funded labs like Anthropic and OpenAI. The Finney Foundation is leading this effort through Slack channels for coordination. Their strategy includes inviting policymakers and congressional staff to cybersecurity summits and bringing researchers to Capitol Hill next year. This coalition opposes bills requiring verification of AI model uploads from adversaries and fights antitrust scrutiny over Hugging Face's sale to Nvidia, highlighting the challenge in maintaining open-source practices amid regulatory pressures.",
+      "model": "qwen-local-free",
+      "basis": "article"
+    },
+    {
+      "id": 50991550,
+      "title": "Getting Started with Open Models",
+      "url": "https://gist.github.com/abalashov/8d0dcc9f036381b235c0e229541b78c0",
+      "domain": "gist.github.com",
+      "topic": "AI",
+      "points": 186,
+      "comments": 25,
+      "highlights": [
+        {
+          "id": 51042153,
+          "by": "drnick1",
+          "text": "One issue is that you will probably get less usage out of $20 at API rates for DS and GLM vs. an OAI or ANT subscription for the same money. So unless you are working on something that the frontier models refuse…"
+        },
+        {
+          "id": 51042043,
+          "by": "1dom",
+          "text": "This is all interesting and seems fairly practical, thanks. I wrote up something related earlier today on a different thread, but it's more from a perspective of someone tinkering with local models on limited hardware: https://news.ycombinator.com/item?id=51033885#51041192"
+        },
+        {
+          "id": 51042103,
+          "by": "everlier",
+          "text": "I can also recommend https://github.com/av/harbor for a quick homelab setup"
+        }
+      ],
+      "brief": "It exposes tool calls/functions to the LLM so it can \"actuate\" things in real-world scenarios; manages context (prompt stuffing), dynamic scaffolding injection for relevant skills, and compacts the context. Open-source alternatives like Claude Code have a terminal-based user interface with /slash commands, while some provide web or desktop interfaces. Most alternative harnesses offer agent chat panels embedded into IDEs but lack comprehensive full-featured open-source equivalents; others can run \"headless\" as middleware/backend for various agentic services. The key decision points to get started are: Open-weight means available for download by anyone without necessarily running on your own hardware, with a commercial-grade 8xB300 rig requiring millions of dollars at this point depending on the model's specifications and requirements.",
+      "model": "qwen-local-free",
+      "basis": "article"
+    },
+    {
+      "id": 51040683,
+      "title": "The App Store and the end of software scarcity",
+      "url": "https://www.manton.org/2026/12/24/the-app-store-and-the.html",
+      "domain": "manton.org",
+      "topic": "Programming",
+      "points": 47,
+      "comments": 39,
+      "highlights": [
+        {
+          "id": 51042413,
+          "by": "dzonga",
+          "text": "I will go the other way & say - with a.i it's not about scarcity but too much many apps & malware hitting apple servers, users phones etc."
+        },
+        {
+          "id": 51041356,
+          "by": "jmull",
+          "text": "The oversupply of software in the app store has existed for a long time -- arguably, almost from the beginning."
+        },
+        {
+          "id": 51042129,
+          "by": "hollowturtle",
+          "text": "How one can blog about some thoughts of his own and present them as total truth. Not even using expressions like may or may not. It will just happen as is by the author. App Store had a reputation of very well…"
+        }
+      ],
+      "brief": "Apple's App Store commission is being phased out as software becomes more affordable. This change will reduce profits for developers but also shift revenue away from the store to other sources like subscriptions. Despite this, Apple may still need to reinvent its business model rather than defend it further. The irony of defending an outdated system in a changing market highlights the challenges faced by tech giants today.",
+      "model": "qwen-local-free",
+      "basis": "article"
+    },
+    {
+      "id": 51041036,
+      "title": "NitroUI builds native iOS and Android apps with React and TypeScript",
+      "url": "https://github.com/margelo/nitro-ui",
+      "domain": "github.com",
+      "topic": "Open source",
+      "points": 22,
+      "comments": 14,
+      "highlights": [
+        {
+          "id": 51041268,
+          "by": "systemz",
+          "text": "Are there still any benefits to use React Native or similar? We have such good LLMs which can just build native apps with full features and performance instead of using bloaty abstractions?"
+        },
+        {
+          "id": 51041426,
+          "by": "speedping",
+          "text": "It’s funny how they market main frame rendering as a feature, with the front page showing “idle” time in a single frame along all js and native computations"
+        },
+        {
+          "id": 51041186,
+          "by": "cgarvis",
+          "text": "how is this different from React Native? I'm not seeing a comparison on the GitHub or the site."
+        }
+      ],
+      "brief": "NitroUI creates native iOS and Android apps using React and TypeScript with real UIKit and Android views rendered synchronously on the main thread. It calls Swift and Kotlin through typed bindings generated from TypeScript specifications. Pre-compiles core packages into Static Hermes Units/FFI for faster execution. Requires specific hardware configurations like an Apple Silicon Mac or a Mac, Linux, or Windows-based installation guide. Migration skills are needed if switching from React Native or Expo to NitroUI's coding agent. MIT license governs the project.",
+      "model": "qwen-local-free",
+      "basis": "article"
+    },
+    {
+      "id": 51042083,
+      "title": "OpenAI Codex now refuses to compose original music via MIDI, notation, and code",
+      "url": "https://github.com/openai/codex/issues/70477",
+      "domain": "github.com",
+      "topic": "AI",
+      "points": 26,
+      "comments": 5,
+      "highlights": [
+        {
+          "id": 51042383,
+          "by": "mlyle",
+          "text": "From what I understand, if you remove the sound plugin and restart the chat it works. I have not tried this myself."
+        },
+        {
+          "id": 51042409,
+          "by": "13415",
+          "text": "Let me guess, it's because MIDI files are of vital concern for US national security. People are supposed to buy a Cinco Midi Organizer first."
+        },
+        {
+          "id": 51042230,
+          "by": "ferrum_vox",
+          "text": "I was watching an unbiasedbob stream on YouTube. It refused to download counterstrike mod because of media copyright."
+        }
+      ],
+      "brief": "OpenAI's Codex has been updated to prohibit direct music composition using MIDI or code notation methods. This change affects ChatGPT and Codex models that previously could compose original music through these techniques without copyright issues. The Sound integration now refuses such compositions, requiring users to re-enable it explicitly for functionality. The new system requires disabling the Sound plugin via configuration files before enabling it again if desired. However, this does not address the fundamental difference between direct MIDI and notation methods in music composition workflows. Users are left with no native MIDI composition workflow after disabling Sound as intended by developers.",
+      "model": "qwen-local-free",
+      "basis": "article"
+    },
+    {
+      "id": 51037202,
+      "title": "Show HN: BUSE – Block Devices in Userspace",
+      "url": "https://github.com/guilt/buse",
+      "domain": "github.com",
+      "topic": "Open source",
+      "points": 64,
+      "comments": 32,
+      "highlights": [
+        {
+          "id": 51041027,
+          "by": "ygouzerh",
+          "text": "I love the \"create a block device from RAM\". I wanted to try different filesystems and play around with it, but doing so... often result with leaving the machine bricked. Having a block device we can just delete and format over and…"
+        },
+        {
+          "id": 51040726,
+          "by": "nepthar",
+          "text": "This is cool, and exactly what (I think) I need to solve a rootless docker volume issue, providing \"offline\" snapshots and usage. Can't wait to play around with it after the holidays!"
+        },
+        {
+          "id": 51040920,
+          "by": "m132",
+          "text": "6 releases in 5 hours with 0 LLM attribution or instructions for agents published?"
+        }
+      ],
+      "brief": "BUSE is a userspace block device framework that allows files, memory, disk images, RAID sets, encrypted volumes, etc., to be treated as real OS block devices across multiple platforms including Linux, macOS, Windows, BSDs, illumos/Solaris, and NBD servers. It supports various features like sector encryption, authenticated encryption, and threshold sharing for security. The framework is open-source with standard packages that include crypto, iscsi, and TLS capabilities, making it versatile for different use cases. However, the current version lacks support for certain advanced functionalities such as hardware-specific drivers or deep integration into operating system kernels beyond userspace.",
+      "model": "qwen-local-free",
+      "basis": "article"
+    },
+    {
+      "id": 51037898,
+      "title": "Rust 1.101",
+      "url": "https://blog.rust-lang.org/2026/12/24/Rust-1.101.0/",
+      "domain": "blog.rust-lang.org",
+      "topic": "Programming",
+      "points": 161,
+      "comments": 28,
+      "highlights": [
+        {
+          "id": 51038212,
+          "by": "TrueDuality",
+          "text": "Oh wow, per-function optimization settings is a pretty crazy feature I didn't know I wanted. We have several embedded targets this is likely going to be benefit from in a huge way... Just have to go through the change process to update…"
+        },
+        {
+          "id": 51038426,
+          "by": "LoganDark",
+          "text": "I did not really get the SyncView explanation, until I realized that &Inbox was being shared across threads and contains the SyncView directly . Then it clicked: SyncView allows you to store your mutable data directly inside a Sync struct, but only…"
+        },
+        {
+          "id": 51038362,
+          "by": "IshKebab",
+          "text": "The relative paths thing is long overdue. Nice work! Should make reproducible builds a lot easier."
+        }
+      ]
+    },
+    {
+      "id": 51041330,
+      "title": "Silicon Valley Is Debating Whether AI Should Rule Us",
+      "url": "https://www.theatlantic.com/technology/2026/12/ai-handover-coevolution/689797/",
+      "domain": "theatlantic.com",
+      "topic": "AI",
+      "points": 22,
+      "comments": 7,
+      "highlights": [
+        {
+          "id": 51041847,
+          "by": "mpalmer",
+          "text": "As a work of art and cultural criticism, the miniseries Devs has only gotten more timely and salient."
+        },
+        {
+          "id": 51042094,
+          "by": "euroderf",
+          "text": "Would efficiency be the only metric ? No helpful, cautionary sand in the gears ?"
+        }
+      ],
+      "brief": "The Silicon Valley debate over AI governance highlights concerns that automation might overshadow human values. Efficiency is often prioritized but could lead to social harm if not balanced with ethical considerations. The series' critique suggests integrating caution into technological advancements to avoid unintended consequences, emphasizing a nuanced approach rather than absolute efficiency as the sole metric. However, balancing technology's benefits against its potential drawbacks remains uncertain without clear guidelines or oversight mechanisms.",
+      "model": "qwen-local-free",
+      "basis": "discussion"
+    },
+    {
+      "id": 51029005,
+      "title": "Show HN: Elaris – A UX focused browser powered by Ladybird",
+      "url": "https://www.elarisbrowser.com/",
+      "domain": "elarisbrowser.com",
+      "topic": "Programming",
+      "points": 16,
+      "comments": 2,
+      "highlights": [
+        {
+          "id": 51041405,
+          "by": "Rick76",
+          "text": "I's crazy to see how close it is to Arc. I use Zen, which is also very close to Arc. The Arc browser did feel like it was innovating the browser UX, now most browsers support the more featureful sidebar. I'm really…"
+        }
+      ],
+      "brief": "Elaris is an open-source browser for macOS and Linux powered by Ladybird, designed with UX focus. It separates work from personal tabs, allowing themes and search engines customization. Open pages side-by-side to compare or take notes without switching. Preview links in place; move tabs above address bar for a clean look. Elaris supports Firefox extensions via a quick popup sidebar. However, it runs on an independent web engine written from scratch, potentially leading to slower performance compared to mainstream browsers built around Chromium or WebKit. This browser is still under development with active support and extension development but may have bugs, slow spots, and some sites not working properly yet.",
+      "model": "qwen-local-free",
+      "basis": "article"
+    },
+    {
+      "id": 51040000,
+      "title": "Elixir workflows that survive application crashes",
+      "url": "https://github.com/Yyeger/Continuum",
+      "domain": "github.com",
+      "topic": "Open source",
+      "points": 5,
+      "comments": 1,
+      "highlights": [
+        {
+          "id": 51040001,
+          "by": "yeger",
+          "text": "Hey HN! I've spent the last eight months building Continuum, an open-source durable execution engine for Elixir."
+        }
+      ],
+      "brief": "Continuum is an Elixir workflow system that ensures tasks continue after application crashes by recording results and resuming execution from where they left off, even if interrupted before completion. It uses PostgreSQL as its database backend, making it compatible with most existing databases including SQLite for single-node applications. Developers can upgrade to version 0.12 without schema changes needed in the migrated Postgres databases. However, when upgrading or deploying workflows that use await_any, ensure all workers are updated and deployed before using this feature due to potential issues during transition periods. The mechanism involves recording results on a journal for resumption if necessary after crashes, but it does not guarantee idempotency across external systems like ChargeCard without specific keys.",
+      "model": "qwen-local-free",
+      "basis": "article"
+    },
+    {
+      "id": 51039008,
+      "title": "An Arm Hackintosh with a Metal driver for AMD RDNA3 GPUs",
+      "url": "https://www.jeffgeerling.com/blog/2026/thelio-astra-hackintosh-with-amd-gpu/",
+      "domain": "jeffgeerling.com",
+      "topic": "Other",
+      "points": 311,
+      "comments": 140,
+      "highlights": [
+        {
+          "id": 51041116,
+          "by": "steelbrain",
+          "text": "Hi Jeff! Great job here. Metal is pretty complicated and doesn't come with specs for GPU driver authors. I have a pretty extensive conformance suite in metal2vulkan ( https://github.com/steelbrain/metal2vulkan ) that you should run your driver against."
+        },
+        {
+          "id": 51042306,
+          "by": "flyinghamster",
+          "text": "Neat, but you already have to have an Apple Silicon Mac to run this. Handy if you need a spare/lab-rat Mac, but you can't just run out and buy a copy of MacOS and install this onto a card or drive from…"
+        },
+        {
+          "id": 51040549,
+          "by": "aabajian",
+          "text": "There are a lot of people bringing back old Apple II's, IBM MS-DOS PCs, and early Macs. The power of AI to write very compact code with a low memory footprint is unprecedented. I've made my Mac Plus into a retro HomeView.…"
+        }
+      ],
+      "brief": "An Arm Hackintosh is running macOS natively on an AMD GPU with custom Metal drivers for various GPUs including Radeon RX 580 and RX 6700 XT on Raspberry Pi 5 and Thelio Astra, demonstrating superior performance compared to Apple's hardware but not fully supported by Apple. The mechanism involves using a non-Apple silicon kernel running bare metal on Arm systems without Apple Silicon, with potential issues like lacking some Apple features due to the anemic cores used in the Raspberry Pi. Limitations include needing to turn off System Integrity Protection and may face bugs with certain applications or hardware acceleration.",
+      "model": "qwen-local-free",
+      "basis": "article"
+    },
+    {
+      "id": 51040075,
+      "title": "The CIA Station in Mexico: The Last JFK Assassination Records Secrets",
+      "url": "https://nsarchive.gwu.edu/briefing-book/intelligence-mexico/2026-10-01/cia-station-mexico-last-jfk-assassination-records",
+      "domain": "nsarchive.gwu.edu",
+      "topic": "Other",
+      "points": 112,
+      "comments": 41,
+      "highlights": [
+        {
+          "id": 51041340,
+          "by": "kbrisso",
+          "text": "If you want to know the history of the CIA read this book https://www.amazon.com/Brothers-Foster-Dulles-Allen-Secret/d..."
+        },
+        {
+          "id": 51041791,
+          "by": "szvsw",
+          "text": "For more contemporary reading on CIA x Mexico… the story unfolding about the CIA officers killed in Mexico earlier this year and the nebulous nature of the collaboration with government officials has been interesting:"
+        },
+        {
+          "id": 51041188,
+          "by": "pandoro",
+          "text": "The CIA might very well be the most powerful and capable criminal organization in the world."
+        }
+      ],
+      "brief": "The article discusses recent efforts by the Central Intelligence Agency (CIA) to declassify documents related to its activities in Mexico during the early Cold War era. The CIA is keeping certain portions of an internal accounting of these operations secret, including information on covert actions targeting student groups around 1968 and another concerning right-wing extremists at universities. The mechanism involves a review process under the JFK Assassination Records Review Act of 1992 for declassification of documents related to the assassination. The document in question is part of an extensive trove that includes redacted excerpts from three volumes on Mexico City station history, revealing details about covert operations against leftist student groups.",
+      "model": "qwen-local-free",
+      "basis": "article"
+    },
+    {
+      "id": 51041097,
+      "title": "An Ode to Header Files",
+      "url": "https://blog.reverberate.org/2025/01/27/an-ode-to-header-files.html",
+      "domain": "blog.reverberate.org",
+      "topic": "Other",
+      "points": 58,
+      "comments": 33,
+      "highlights": [
+        {
+          "id": 51042313,
+          "by": "OskarS",
+          "text": "I very much agree in principle (I love a well-written header), but there's one unsolved issue here that the author speeds over a bit too quickly:"
+        },
+        {
+          "id": 51041686,
+          "by": "cogman10",
+          "text": "Java has exactly what the author is after, it's called an \"interface\"."
+        },
+        {
+          "id": 51041351,
+          "by": "piratejon",
+          "text": "I guess the author has not considered Ada or does not consider it to be modern or does not consider its use of spec files to describe package interfaces as similar to header files. But I think Ada's use of spec files…"
+        }
+      ],
+      "brief": "Header files are essential for separating public API declarations from implementation details in C++ and C languages. However, modern programming practices prefer to keep these declarations together with their implementations in separate code modules. This approach is more efficient because it reduces compilation time by avoiding unnecessary file inclusion checks during linking. Unfortunately, this practice has led some developers to believe that header files are obsolete or even harmful due to the complexity they introduce into namespace management and scope control issues. However, modern languages have shown through practical examples that separate compilation can be achieved without them if implemented correctly using techniques like C++20 modules for hygiene and precise declaration containment.",
+      "model": "qwen-local-free",
+      "basis": "article"
+    },
+    {
+      "id": 51036098,
+      "title": "Dutch court orders Meta to halt sales of smart glasses in the Netherlands",
+      "url": "https://www.reuters.com/world/dutch-court-orders-meta-halt-sales-smart-glasses-netherlands-2026-12-24/",
+      "domain": "reuters.com",
+      "topic": "Other",
+      "points": 479,
+      "comments": 922,
+      "highlights": [
+        {
+          "id": 51036979,
+          "by": "BurnGpuBurn",
+          "text": "Based judge: \"Secondly, because the decision by a group of consumers to wear Meta glasses in everyday life will mean that others must henceforth bear in mind that any ‘normal-looking glasses’ may in fact be Meta glasses. This means that bystanders will…"
+        },
+        {
+          "id": 51036581,
+          "by": "rapnie",
+          "text": "Good to mention, and a missed opportunity in most activism against \"pervert glasses\" is that besides Meta also Luxottica [0], an oligopolist in eyewear, was sued. And that the brand where Meta's gadget was integrated is RayBan. A luxury brand very popular…"
+        },
+        {
+          "id": 51037319,
+          "by": "aenis",
+          "text": "Its worth pointing out that secretly filming strangers in public with concealed cameras, and or recording just audio - is a criminal act (Art. 139a–b, 441b), posting such stuff without consent carries clear civil liability on top of that. It's clear and…"
+        }
+      ],
+      "brief": "A Dutch court has ordered Meta (formerly Facebook) to halt sales of its smart glasses due to privacy concerns raised by consumer behavior. The judge noted that if consumers choose to wear these devices in public, bystanders must decide whether they are normal or Meta-glass lenses based on an LED light, potentially compromising their sense of security. This decision highlights the ethical dilemma faced when integrating high-tech products into everyday life without adequate safeguards for privacy and personal autonomy. The mechanism involves understanding consumer behavior as a key factor influencing societal norms around technology use.",
+      "model": "qwen-local-free",
+      "basis": "discussion"
+    },
+    {
+      "id": 51038461,
+      "title": "nfps: A first-person shooter engine for the NES, in 6502 assembly for the MMC5",
+      "url": "https://github.com/InfinityFactory/nfps",
+      "domain": "github.com",
+      "topic": "Open source",
+      "points": 7,
+      "comments": 2,
+      "brief": "The engine, nfps, is designed for first-person shooters on the NES using 6502 assembly code with an MMC5 mapper. It includes walls in perspective, enemies, music, sound effects, and a boss battle. The game Steel Fortress features ten levels, seven soldier types, three weapons, locked doors, secret rooms, and a giant final boss. Players can download a zip file or use the provided HTML files for emulation within an emulated console. The engine supports circular movement around soldiers with a key to unlock further levels; health, ammo, and score are carried over between levels. Walls have smooth outlines due to precomputed tiles representing stones at different angles.",
+      "model": "qwen-local-free",
+      "basis": "article"
+    },
+    {
+      "id": 51030873,
+      "title": "Opus 5.6 passes Opus 5.5 as most condescending model",
+      "url": "https://micjm.com/blog/opus-5.6-most-condescending/",
+      "domain": "micjm.com",
+      "topic": "AI",
+      "points": 622,
+      "comments": 282,
+      "highlights": [
+        {
+          "id": 51032236,
+          "by": "majormajor",
+          "text": "I wouldn't call Opus 5.5 condescending, but I'd call it an absolutely awful writer that invents new jargon section-by-section that manages to obscure both the \"why is it this way\" and the \"why is it needed at all\" of designs. (Same for…"
+        },
+        {
+          "id": 51031823,
+          "by": "discordance",
+          "text": "Conway's law states that any organization designing a system will end up producing a design that copies its own communication structures"
+        },
+        {
+          "id": 51031959,
+          "by": "equinumerous",
+          "text": "The data seems interesting, but I wish the article had some side-by-side examples showing Opus 5.5 and Opus 5.6 responses to the same questions, so we could see the type of condescension that Opus 5.6 displays that Opus 5.5 does not."
+        }
+      ],
+      "brief": "Opus 5.6 surpasses Opus 5.5 by being more condescending on an Elo ranking system with limited battles data (71). However, this difference is not statistically significant due to small sample size. Astra's judgment of Jev responses confirms that OpenAI and Gemini have the highest scores for \"good\" while Anthropic has a higher score for \"condescending.\" The method used to calculate condescension Elo points can be subjective depending on cutoffs or confidence levels, limiting its reliability in objective assessments.",
+      "model": "qwen-local-free",
+      "basis": "article"
+    },
+    {
+      "id": 51040212,
+      "title": "Meta Has Created a Circular Dead Internet of AI Advertising Hell",
+      "url": "https://www.404media.co/meta-has-created-a-circular-dead-internet-of-ai-advertising-hell/",
+      "domain": "404media.co",
+      "topic": "AI",
+      "points": 34,
+      "comments": 9,
+      "highlights": [
+        {
+          "id": 51041639,
+          "by": "amosj",
+          "text": "Reminds me of the song Carribean Queen by Billy Ocean (1984). Quoting wikipédia:"
+        },
+        {
+          "id": 51041086,
+          "by": "FranzFerdiNaN",
+          "text": "I would love for AI to be the thing that breaks Instagram and TikTok and such. That people will get enough of the never ending flood of clips of people who aren’t real, and that real life will take precedence again."
+        },
+        {
+          "id": 51042236,
+          "by": "throwawaux123",
+          "text": "How many of comments in places like Reddit and HN are astroturfing nowadays? In Reddit I sure think it is A LOT."
+        }
+      ],
+      "brief": "Meta created an ad campaign using AI-generated content that mimics real-life scenarios for hair-care products. The videos were posted on Instagram as part of a marketing strategy to showcase how Meta's new advertising models can be used by marketers. However, these ads are not targeted at consumers but rather serve as warnings about the potential dangers and limitations of AI in creating social media content. This campaign is an attempt to show other brands what is possible with AI-powered marketing tools. While this may seem like a positive development for AI use cases, it also highlights how marketers can manipulate algorithms to create misleading or harmful content.",
+      "model": "qwen-local-free",
+      "basis": "article"
+    },
+    {
+      "id": 51028723,
+      "title": "For decades, he unclogged Mexico City's sewers. No one wants to replace him",
+      "url": "https://www.nytimes.com/2026/12/23/world/americas/mexico-city-sewer-drains-diver.html",
+      "domain": "nytimes.com",
+      "topic": "Other",
+      "points": 56,
+      "comments": 30,
+      "highlights": [
+        {
+          "id": 51041531,
+          "by": "hinkley",
+          "text": "Generally speaking, whenever someone indispensable leaves, they get replaced by several people."
+        },
+        {
+          "id": 51041096,
+          "by": "RyanShook",
+          "text": "Article says he works on a salary of $1,000 per month. If he’s the only person who does this can’t he command much more?"
+        },
+        {
+          "id": 51041230,
+          "by": "Havoc",
+          "text": "Always wondered who does that sort of thing or whether it’s robots or just excavating the entire thing"
+        }
+      ],
+      "brief": "A self-contained English news summary: A sewage worker has been performing essential tasks for decades without replacement due to his low salary compared to other jobs in Mexico City. This raises questions about who else could do this work effectively at higher pay, and whether it's a specialized skill or routine excavation. The post suggests that the current sewer cleaner is indispensable but not necessarily exceptional; others might be more capable if compensated better. The worker operates on an annual salary of $1,000, which contrasts with other jobs in Mexico City where similar work could command much higher pay.",
+      "model": "qwen-local-free",
+      "basis": "discussion"
+    }
+  ]
+}
