@@ -1,4 +1,4 @@
-# Daily Dev · Week through 2026-12-25
+# Daily Dev · Week through 2026-12-26
 
 ## [\“I can\'t give you that tokenizer\”](<https://claude.ai/share/0d902ed2-54a7-4197-9558-4317fb8ca8b1>)
 
