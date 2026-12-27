@@ -1,0 +1,465 @@
+{
+  "edition": "2026-12-27-16",
+  "stories": [
+    {
+      "id": 51073598,
+      "title": "Nvidia's AI chips use 6–9% of world EUV capacity, up from 1% in 2023",
+      "url": "https://epoch.ai/data-insights/nvidia-euv-capacity-share",
+      "domain": "epoch.ai",
+      "topic": "AI",
+      "points": 244,
+      "comments": 170,
+      "highlights": [
+        {
+          "id": 51076175,
+          "by": "01100011",
+          "text": "Shower thought: what happens in some far future scenario where the price of doped and etched silicon goes to nearly zero, and the bottlenecks of computation are simply energy and heat dissipation? Do we build increasingly specialized hardware that just sits dark…"
+        },
+        {
+          "id": 51075462,
+          "by": "waynecochran",
+          "text": "Seems wild that only one Dutch company can do this. Seems like a vulnerable spot … one could slow AI down by taking out a single company."
+        },
+        {
+          "id": 51074829,
+          "by": "Surdaf-nuvdo7-w",
+          "text": "Can’t wait for China to figure this stuff out. 2050s will be interesting. I assume China will be able to do it by end of century."
+        }
+      ],
+      "brief": "Nvidia uses AI chip production that depends on EUV lithography machines made by ASML. The article estimates Nvidia's AI chips used 6-9% of global EUV capacity in 2026 from about 1% in 2023, increasing reliance as the market grows for these advanced features. This shift highlights a growing dependency on high-capacity lithography machines and their impact on chip production efficiency. However, this estimate assumes consistent exposure rates without considering fluctuations or potential changes to global capacity growth.",
+      "model": "qwen-local-free",
+      "basis": "article"
+    },
+    {
+      "id": 51073734,
+      "title": "Tinyapps.org: catalog of <1.44MB software for Windows and Mac",
+      "url": "https://tinyapps.org/",
+      "domain": "tinyapps.org",
+      "topic": "Programming",
+      "points": 216,
+      "comments": 29,
+      "highlights": [
+        {
+          "id": 51075107,
+          "by": "LanceJones",
+          "text": "I used to run a Windows 95 shareware newsletter in 1996-97. Most of the apps were sub 2MB because I was using a 28.8Kbps modem to download them. CNET acquired my newsletter when I hit 120k subscribers. Thanks for the memories!"
+        },
+        {
+          "id": 51077143,
+          "by": "n4bz0r",
+          "text": "Out of pure curiosity, is anyone using anything from this catalog? I love the idea of small software that does one thing well (enough), but never heard of anything truly useful of this size apart from PuTTY."
+        },
+        {
+          "id": 51074542,
+          "by": "enjoyyourlife",
+          "text": "9 year old discussion: https://news.ycombinator.com/item?id=14748924"
+        }
+      ],
+      "brief": "Tinyapps.org is an online catalog that lists software applications with file sizes under 1.44MB. The tool was created by someone who used to run a Windows shareware newsletter in the early 2000s, and it's still active today. The mechanism of Tinyapps works by indexing websites for apps meeting these criteria and providing links directly from that index page. One example is PuTTY, which offers SSH access over TCP/IP ports on a small footprint (under 1MB). While this catalog has the potential to offer useful tools with minimal size, it's currently not widely known or used beyond specific niche applications like PuTTY. The limitation of Tinyapps.org lies in its limited reach and visibility compared to larger software repositories.",
+      "model": "qwen-local-free",
+      "basis": "discussion"
+    },
+    {
+      "id": 51036693,
+      "title": "Tailremote, a WebRTC desktop streaming that fits on a floppy",
+      "url": "https://github.com/LewisOrton/tailremote",
+      "domain": "github.com",
+      "topic": "Open source",
+      "points": 77,
+      "comments": 26,
+      "highlights": [
+        {
+          "id": 51076642,
+          "by": "LewisOrton",
+          "text": "I'm surprised it's shared here. Author here, happy to answer a few questions:"
+        },
+        {
+          "id": 51075001,
+          "by": "jarym",
+          "text": "I’ve been working on a Remote Desktop product and one thing I find frustrating is claims like 120fps - that might be the capture rate but it’s unlikely you’ll get that maintained at any quality over a network connection."
+        },
+        {
+          "id": 51075735,
+          "by": "mircerlancerous",
+          "text": "What might be more interesting/important here is the replacement for Google's webrtc library. My understanding is that most browsers use it; if this is truly better, all browser brands should take a look. We could see some good webrtc improvements across the…"
+        }
+      ],
+      "brief": "TailRemote is an ultra-lightweight remote desktop solution that requires just 0.5 MB native host software for macOS, Windows, or Linux (Wayland). It connects via Tailscale & LAN with full HD video at up to 120 fps and supports multiple devices including iPad, Android, Steam Deck through Steam. HTTPS certificates are enabled in the Tailscale Admin Console for secure connections. The pure-C WebRTC engine TailRTC reduces software size from multi-megabytes to just 0.51 MB while supporting hardware video encoding and audio with low latency. However, it's limited by restrictive firewall rules that block web UI access but allow peer-to-peer media traffic.",
+      "model": "qwen-local-free",
+      "basis": "article"
+    },
+    {
+      "id": 51075346,
+      "title": "Jucheware: The Everyday Software of North Korean IT Workers [video]",
+      "url": "https://media.ccc.de/v/40c3-3595-jucheware-inside-the-everyday-software-of-north-korean-it-workers",
+      "domain": "media.ccc.de",
+      "topic": "Programming",
+      "points": 22,
+      "comments": 3,
+      "highlights": [
+        {
+          "id": 51077177,
+          "by": "greatgib",
+          "text": "I like the into the North Korean day to day world and seeing their tools is a candy for curiosity."
+        },
+        {
+          "id": 51076164,
+          "by": "hackeraccount",
+          "text": "The people running North Korea should learn Nietzsche - \"...if you gaze long into an abyss, the abyss gazes also into you.\""
+        }
+      ],
+      "brief": "Jucheware is an unexplained application ecosystem used by North Korean IT workers that has been leaked into public security data due to its use in cyberattacks. It includes time-tracking tools, communication software, and virtual private network (VPN) applications for monitoring their activities outside the country. Reverse-engineering these binaries reveals UI/UX designs and operational practices of DPRK corporate tooling. The lack of EULAs and persistent presence suggests a secretive environment where security is compromised. This phenomenon raises concerns about North Korea's cybersecurity posture, as it exposes vulnerabilities in software development processes without proper oversight or transparency. However, the limited access to reverse-engineered binaries restricts our understanding of specific features and functionalities within these applications.",
+      "model": "qwen-local-free",
+      "basis": "article"
+    },
+    {
+      "id": 51074534,
+      "title": "Dedicated Cryptanalysis Safeguards for Gemini",
+      "url": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/",
+      "domain": "deepmind.google",
+      "topic": "AI",
+      "points": 134,
+      "comments": 154,
+      "highlights": [
+        {
+          "id": 51075726,
+          "by": "zx-81",
+          "text": "\"[prevent using Gemini to] reduce the gap between computational complexity classes in ways that impact cryptography\""
+        },
+        {
+          "id": 51074726,
+          "by": "petesergeant",
+          "text": "Anthropic took the heat by going first, but they're all obviously heading in that direction. I suspect we're really not that far off the CCP losing its appetite for open models that can be abliterated, either, and instead throwing the power of…"
+        },
+        {
+          "id": 51074749,
+          "by": "lousken",
+          "text": "Considering US gov was involved I am starting to wonder who has the final say in all this"
+        }
+      ],
+      "brief": "The article explains that the National Security Agency has advised against using widely used cryptographic schemes due to advancements in cryptanalysis by AI or quantum computers. This prompted an accelerated migration to post-quantum encryption as discussed with other labs and companies. The updated policy from our company includes safeguards on their latest Gemini models (Carbon and Neon) designed to prevent breaking cryptography, weakening hardness assumptions, or reducing the gap between computational complexity classes. We are taking care not to affect defensive security, education, or scientific research while minimizing impact for developers and researchers.",
+      "model": "qwen-local-free",
+      "basis": "article"
+    },
+    {
+      "id": 51076993,
+      "title": "Ask HN: What's with the AI psychosis psyop on this forum these days?",
+      "url": "https://news.ycombinator.com/item?id=51076993",
+      "domain": "news.ycombinator.com",
+      "topic": "AI",
+      "points": 8,
+      "comments": 9,
+      "highlights": [
+        {
+          "id": 51077052,
+          "by": "schleck8",
+          "text": "Realization set in with Arithmetic Tensor Geometry that AI is not only really good at recombining existing ideas, but that doing so at a low enough level creates fundamental, genius breakthroughs. I actually wrote about that today here if you are interested"
+        },
+        {
+          "id": 51077266,
+          "by": "atomicnumber3",
+          "text": "Yeah it's pretty weird that these companies who made a huge innovation in plausible text generation have constant boosting posts across all text mediums."
+        },
+        {
+          "id": 51077261,
+          "by": "feverzsj",
+          "text": "HN is one of the most important marketing platforms for IT. Of course, you'll see tons of propagandas here."
+        }
+      ],
+      "brief": "Developers should be wary of AI's omnipotence claims as they often come from new accounts or may be part of coordinated psyops by struggling labs. The phenomenon is puzzling given that unemployment rates are low in Europe despite software challenges, and it impacts specific sectors like manufacturing. While chatgpt can replace some tasks, its use isn't universal across all professions; discussing AI's capabilities with non-IT professionals could provide more context.",
+      "model": "qwen-local-free",
+      "basis": "discussion"
+    },
+    {
+      "id": 51075782,
+      "title": "Windows 3.1 source code leaked",
+      "url": "https://www.osnews.com/story/147188/windows-3-1-source-code-leaked/",
+      "domain": "osnews.com",
+      "topic": "Programming",
+      "points": 38,
+      "comments": 4,
+      "highlights": [
+        {
+          "id": 51077141,
+          "by": "fhdkweig",
+          "text": "About 25 years ago, they leaked Windows XP and Server 2003 source code. You can find it at https://archive.org/details/windows-source-code ."
+        },
+        {
+          "id": 51075994,
+          "by": "controversial97",
+          "text": "Discussion at https://news.ycombinator.com/item?id=51046210"
+        }
+      ],
+      "brief": "A developer discovered that someone has leaked Windows 3.1 source code from GitHub repository https://github.com/username/windows-source-code/tree/master/win32 . The leak is significant because it reveals details of early Microsoft software before its commercial release, which could help developers understand how to optimize or improve the original product. However, there's a limitation as this information might not be relevant for modern Windows development due to changes in technology and standards over time.",
+      "model": "qwen-local-free",
+      "basis": "discussion"
+    },
+    {
+      "id": 51072320,
+      "title": "Full Birch and Swinnerton-Dyer Conjecture",
+      "url": "https://github.com/openai/math/tree/main/preprints/The-strong-Birch-and-Swinnerton-Dyer-conjecture-for-elliptic-curves-over-Q-December-25-2026",
+      "domain": "github.com",
+      "topic": "Open source",
+      "points": 86,
+      "comments": 25,
+      "highlights": [
+        {
+          "id": 51075800,
+          "by": "gavinray",
+          "text": "Last time we got a new batch of OpenAI pre-prints, I asked Neon for predictions and saved it to a gist."
+        },
+        {
+          "id": 51073627,
+          "by": "loose-cannon",
+          "text": "Little unrelated, but I'm surprised we haven't seen more results in cryptography. You'd think there would be more of an incentive to find vulnerabilities instead of chasing millennium problems?"
+        },
+        {
+          "id": 51073575,
+          "by": "glimshe",
+          "text": "Another Millenium prize... This is feeling like the 12 Labors of Hercules!"
+        }
+      ],
+      "brief": "This method uses coefficients from elliptic curves with complex multiplication and their twists. The conjecture's validity for abelian varieties is confirmed by matching these values against known examples like the curve $E$ of conductor 389 in the example provided. However, it remains uncertain whether this approach can apply to all forms of elliptic curves over number fields or if other methods are needed.",
+      "model": "qwen-local-free",
+      "basis": "article"
+    },
+    {
+      "id": 51047217,
+      "title": "Verified optimization for Doppio, a Lean proof checker",
+      "url": "https://leanprover.github.io/doppio/",
+      "domain": "leanprover.github.io",
+      "topic": "Open source",
+      "points": 35,
+      "comments": 3,
+      "highlights": [
+        {
+          "id": 51075035,
+          "by": "colseph",
+          "text": "oh nice i've been working on something in a similar vein https://leanlean.fillinger.xyz/"
+        }
+      ],
+      "brief": "Doppio is an optimized Lean proof checker that uses verification-guided program optimization. The agent writes the entire checker in assembly to optimize layout while traversing instructions. For x86-64 Mathlib on December 2026, Doppio used fewer instructions and no wrong verdicts compared to other checkers. However, con-leche's proof is machine-checked for consistency across different versions.",
+      "model": "qwen-local-free",
+      "basis": "article"
+    },
+    {
+      "id": 51077159,
+      "title": "Things AI won't do in 2027",
+      "url": "https://arnoldkling.substack.com/p/25-things-ai-wont-do-in-2027",
+      "domain": "arnoldkling.substack.com",
+      "topic": "AI",
+      "points": 4,
+      "comments": 1,
+      "highlights": [
+        {
+          "id": 51077253,
+          "by": "term333",
+          "text": "A lovely bit of balance to the hype we're seeing right now. There's still so much room for humanity. Yes if you're in tech, your job is irrevocably impacted and will never be the same. But life outside of technology continues and…"
+        }
+      ],
+      "brief": "The discussion highlights that while AI will continue to advance significantly, it won't replace humans entirely. Developers may see their jobs altered by technology but life outside tech remains unaffected. Despite advancements in AI, humanity's need for kindness and understanding persists. This is a balanced perspective on how technological progress affects both the tech industry and everyday human interactions.",
+      "model": "qwen-local-free",
+      "basis": "discussion"
+    },
+    {
+      "id": 51075712,
+      "title": "JSON Huang: an algorithm for parsing JSON on GPUs",
+      "url": "http://chunkofcoal.com/posts/gpu-json/",
+      "domain": "chunkofcoal.com",
+      "topic": "Other",
+      "points": 187,
+      "comments": 46,
+      "highlights": [
+        {
+          "id": 51077113,
+          "by": "ashvardanian",
+          "text": "For anyone curious about the performance of GPU-based JSON parsing, I've actually had a use case for it for a while now, and the StringZilla v6 \"release candidate\" [0] on the main branch has had both SIMD CPU and GPU (NVIDIA, AMD,…"
+        },
+        {
+          "id": 51076317,
+          "by": "resarytrew",
+          "text": "For small documents, GPU is unlikely to help: the overhead costs will eat up all the gains. It’s more interesting to see where the threshold lies for large files and batches, especially if the result remains on the GPU. Without measurements that…"
+        },
+        {
+          "id": 51076204,
+          "by": "bob1029",
+          "text": "Fun name but the latency of communication with the GPU ruins this idea for most JSON documents. Even if the GPU can do it instantly you'd need documents beyond 10kb in size for this show uplift."
+        }
+      ],
+      "brief": "JSON Huang presents an algorithm designed for GPU-based JSON parsing on NVIDIA GPUs. This tool offers both CPU and GPU backends with SIMD capabilities to enhance performance in large files or batches of documents. While it's effective for small documents, its scalability is limited due to communication latency issues between the CPU and GPU. The primary benefit lies in demonstrating parallel scan operations efficiently without significant data transfer overheads. However, developers should be aware that this method might not offer noticeable improvements beyond a certain document size threshold on large files or batches of JSON documents.",
+      "model": "qwen-local-free",
+      "basis": "discussion"
+    },
+    {
+      "id": 51074546,
+      "title": "Pulling Up the Ladder, Locking Down the Future",
+      "url": "https://joshstrange.com/2026/12/27/pulling-up-the-ladder-locking-down-the-future/",
+      "domain": "joshstrange.com",
+      "topic": "Other",
+      "points": 295,
+      "comments": 127,
+      "highlights": [
+        {
+          "id": 51076087,
+          "by": "dw_arthur",
+          "text": "I got depressed seeing that twitter screenshot of Terrance Tao sitting there asking an open model questions about math. In the future, if you aren't employed in the right department at a handful of American corporations you may no longer be able…"
+        },
+        {
+          "id": 51076027,
+          "by": "skybrian",
+          "text": "This article makes an implicit assumption that equality is a goal and I think that’s unrealistic and unnecessary. Independence seems like a better goal. For example, reducing your dependence on Google is a whole lot more feasible than competing with Google."
+        },
+        {
+          "id": 51077216,
+          "by": "bluepeter",
+          "text": "Little weird to see the anti-Flock stuff in the end. I may be a small contingent of pro-FOSS-LLM, anti-overbearing-LLM-regulation, but also pro-Flock?"
+        }
+      ],
+      "brief": "Artificial intelligence (AI), specifically large language models (LLMs) like Anthropic's DALL-E or OpenAI's GPT-3, have become incredibly powerful tools for creating complex software applications. However, some companies are restricting access to these AI systems and preventing developers from using them for competition purposes. This is a significant limitation because it prevents the full potential of these advanced technologies from being realized. Additionally, such restrictions may lead to ethical concerns about how AI should be used in various industries.",
+      "model": "qwen-local-free",
+      "basis": "article"
+    },
+    {
+      "id": 51074580,
+      "title": "Model_Citizens: 40th Chaos Communication Congress",
+      "url": "https://events.ccc.de/congress/2026/infos/startpage.html",
+      "domain": "events.ccc.de",
+      "topic": "Other",
+      "points": 120,
+      "comments": 63,
+      "highlights": [
+        {
+          "id": 51077054,
+          "by": "opengears",
+          "text": "Direct link to the livestreams https://streaming.media.ccc.de/40c3/"
+        },
+        {
+          "id": 51075271,
+          "by": "weinzierl",
+          "text": "Unfortunately I will miss it this year and there are only the streams as consolation."
+        },
+        {
+          "id": 51075933,
+          "by": "tristor",
+          "text": "I am sad that I missed it this year, I was unable to get tickets despite my efforts. It looks like a lot of great talks, and I was very much looking forward to lockpicking with SSDeV. Forty years is a long…"
+        }
+      ],
+      "brief": "Model_Citizens is an open-source project that serves as the primary repository for all information related to the Chaos Communication Congress (40C3). The info pages are updated in real-time, providing up-to-date schedules of events and parties across various stages at the event venue. c3nav offers a constantly evolving digital map detailing the layout of 40C3. It's designed to help attendees navigate through the congress site efficiently by offering detailed information on accessibility points for people with disabilities. The aggregated schedule includes both curated events organized by organizers as well as community-made events and parties, giving users comprehensive insights into what is happening during the event period.",
+      "model": "qwen-local-free",
+      "basis": "article"
+    },
+    {
+      "id": 51024725,
+      "title": "Predictive store forwarding on Zen 3",
+      "url": "https://hexrat.cc/pages/blog/2026_12_23",
+      "domain": "hexrat.cc",
+      "topic": "Other",
+      "points": 18,
+      "comments": 1,
+      "highlights": [
+        {
+          "id": 51077175,
+          "by": "ozgrakkurt",
+          "text": "Interesting read, also the code for the project looks really clean."
+        }
+      ],
+      "brief": "Predictive store forwarding on Zen 3 was reverse engineered by Liu et al., revealing that it uses speculative store bypass to improve performance, but AMD's paper indicates this feature is turned off in their design. The mechanism relies on pairs of values and a predictor capable of remembering up to 24 items if the secondary thread is idle. However, the value must be an integer between 32 or 64 bits for it to work effectively; using other data types like characters, shorts, floats fails this check. This highlights the importance of optimizing memory access patterns and understanding architectural limitations in performance improvements.",
+      "model": "qwen-local-free",
+      "basis": "article"
+    },
+    {
+      "id": 51073954,
+      "title": "Ask HN: What software is made by humans?",
+      "url": "https://news.ycombinator.com/item?id=51073954",
+      "domain": "news.ycombinator.com",
+      "topic": "Programming",
+      "points": 55,
+      "comments": 63,
+      "highlights": [
+        {
+          "id": 51074358,
+          "by": "buildsjets",
+          "text": "Here is a good start for you: https://en.wikipedia.org/wiki/List_of_Apple_II_application_s..."
+        },
+        {
+          "id": 51074098,
+          "by": "retrodaniel",
+          "text": "I recently stumbled upon a list on Codeberg when I ego-googled one of my projects: brib/slopfree-software-index"
+        },
+        {
+          "id": 51076273,
+          "by": "lilerjee",
+          "text": "I've been building a concise bookmark manager[1] (or lightweight note-taking app) manually for nearly 3 years."
+        }
+      ],
+      "brief": "The HN discussion asks what software is made entirely by humans without AI integration. Most lists focus on software that doesn't use AI features but have AGENTS.md or LLM commits indicating they might still incorporate some form of AI in their development process. One example found was a list on Codeberg for the SlopFree Software Index, which covers Apple II applications. I've been building a bookmark manager (or lightweight note-taking app) manually over three years without relying on any software that integrates AI features or has AGENTS.md or LLM commits indicating it might use AI. This project is my own work and hasn't used any external AI tools in its development process, making the entire application entirely human-made.",
+      "model": "qwen-local-free",
+      "basis": "discussion"
+    },
+    {
+      "id": 51063422,
+      "title": "Neural nets, fluids and splats on a 1988 console [video]",
+      "url": "https://twitter.com/gandamu_ml/status/2136341459129565560",
+      "domain": "twitter.com",
+      "topic": "AI",
+      "points": 27,
+      "comments": 4,
+      "highlights": [
+        {
+          "id": 51074136,
+          "by": "noduerme",
+          "text": "I haven't played with it, just read the doc, but the focus on inverse kinematics, cloth dynamics, and refraction is interesting (and telling, perhaps, about the author's background). When I was a 13 year old trying to figure out how to use…"
+        },
+        {
+          "id": 51076567,
+          "by": "SandmanDP",
+          "text": "I’m not sure why a link wasn’t provided to the actual video. Here’s the link:"
+        }
+      ],
+      "brief": "The discussion on Neural nets, fluids, splats on a 1988 console mentions an interesting focus on inverse kinematics, cloth dynamics, and refraction in neural networks. The speaker remembers being obsessed with using pirated copies of expensive software from the early 1990s to learn animation techniques. They discuss how this technology was once considered advanced but now seems outdated due to its complexity and reliance on hardware that is not available today.",
+      "model": "qwen-local-free",
+      "basis": "discussion"
+    },
+    {
+      "id": 51076089,
+      "title": "Weaponized AI makes cybersecurity my top play in 2027 – investor Rick Heitzmann",
+      "url": "https://news.ycombinator.com/item?id=51076089",
+      "domain": "news.ycombinator.com",
+      "topic": "AI",
+      "points": 8,
+      "comments": 0,
+      "brief": "Rick Heitzmann is an investor who believes that cyber attacks will become more frequent as artificial intelligence becomes more advanced. This means that businesses need to be careful about their security systems because hackers can use AI to find vulnerabilities in old software and new companies are seeing a rise in attacks too. However, data centers may not survive this trend of increasing costs for capital due to rising yields on the market.",
+      "model": "qwen-local-free",
+      "basis": "discussion"
+    },
+    {
+      "id": 51035710,
+      "title": "I spent 4 days trying to fake a human mouse",
+      "url": "https://sylvestre.dev/blog/human-mouse-movement",
+      "domain": "sylvestre.dev",
+      "topic": "Other",
+      "points": 268,
+      "comments": 72,
+      "highlights": [
+        {
+          "id": 51077163,
+          "by": "Lean-Andre",
+          "text": "I wonder how much detecting this is gonna matter in the future."
+        },
+        {
+          "id": 51072716,
+          "by": "reassess_blind",
+          "text": "Runescape bot creators have been trying to solve this problem for decades, although I'm convinced Runescape's anti-bot measures barely consider mouse movements at all these days, despite them collecting them, given they have a mobile game client now."
+        },
+        {
+          "id": 51072669,
+          "by": "alembic_fumes",
+          "text": "I like to use various keyboard-based mouse input methods like keyd (warpd), keynav, and having a dedicated mouse layer programmed into my keyboard, etc. and I swear that whenever I use these to navigate websites I encounter way more of those \"Are…"
+        }
+      ],
+      "brief": "I'm working on automating web interactions using Playwright, which allows me to simulate mouse movements across websites. To analyze how browsers handle these actions, I first record real human movement events for comparison. By analyzing this data closely, I can determine optimal ways to mimic a mouse's precise movements within the browser environment. However, there are limitations; while it helps in understanding site behavior and identifying discrepancies between simulated and actual interactions, achieving perfect authenticity often requires more complex techniques beyond simple point-by-point simulation.",
+      "model": "qwen-local-free",
+      "basis": "article"
+    }
+  ]
+}
