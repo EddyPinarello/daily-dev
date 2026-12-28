@@ -1,10 +1,16 @@
-# Daily Dev · Week through 2026-12-27
+# Daily Dev · Week through 2026-12-28
 
 ## [\“I can\'t give you that tokenizer\”](<https://claude.ai/share/0d902ed2-54a7-4197-9558-4317fb8ca8b1>)
 
 AI · 2911 points · [Discussion](https://news.ycombinator.com/item?id=50999227)
 
 HN discussion summary · The tokenization tool from Anthropic is unreliable, making it hard for developers to use reliably. Most research hasn't improved much over BPE tokenizers used by everyone else. The developer's RAG app encountered similar issues with this service provider telling them what they can and cannot code. This highlights the need for more reliable tools in software engineering.
+
+## [Anthropic engineer confirms putting a trojan in Claude Desktop](<https://twitter.com/addyosmani/status/2137276318526148657>)
+
+AI · 1872 points · [Discussion](https://news.ycombinator.com/item?id=51080837)
+
+HN discussion summary · The Anthropic engineer confirms that Claude Desktop includes an encrypted binary with ciphertexts but no local decryption key, indicating it's likely a Remote Access Tool (RAT). This suggests any inference provider connected to Claude could send commands through its shell on the user’s machine. The sandboxing mechanism may not prevent such actions by third-party providers. Developers should be cautious of potential misuse and ensure secure practices are followed.
 
 ## [Claude won\'t finish an XSS audit on my own website without \“Defense Access\”](<https://www.comentr.com/aiml/01MAE52ZVHW781P059B8JC3B27>)
 
@@ -23,6 +29,12 @@ Article summary · The team integrates domain scientists with AI researchers and
 Other · 1407 points · [Discussion](https://news.ycombinator.com/item?id=51039205)
 
 HN discussion summary · This is an explanation for developers on how to interpret the data provided: The file contains two ROMs - one for melodies (UM66T) and another for scales (Scale). Each melody has 4-bit pitch codes, followed by a 2-bit duration code indicating whether it's eighth, quarter or half notes. For example, w01: 011100 E5 eighth indicates an eighth note of the 'E' scale in tune with "Jingle Bells". The Scale ROM is generated from a Linear Feedback Shift Register (LFSR), which generates random numbers based on specific patterns and frequencies to create musical notes.
+
+## [I\'m Exhausted](<https://news.ycombinator.com/item?id=51083345>)
+
+Other · 1304 points · [Discussion](https://news.ycombinator.com/item?id=51083345)
+
+HN discussion summary · The post discusses how developers are feeling overwhelmed by rapid technological advancements that have changed their work habits. The author believes AI is to blame for this new era of remote work where tasks can be completed in seconds instead of hours. However, he points out that while it's efficient, it lacks the natural human interaction and empathy required for effective problem-solving. The mechanism described involves developers relying on AI for advice or solutions quickly, leading to a lack of meaningful interactions with colleagues. This results in decreased productivity because tasks are handled faster than they were previously managed by others.
 
 ## [Tell HN\: Claude Is Stopping My Everything](<https://news.ycombinator.com/item?id=51019938>)
 
@@ -47,15 +59,3 @@ HN discussion summary · In an HN discussion regarding Opus's mutation SFT data 
 Programming · 760 points · [Discussion](https://news.ycombinator.com/item?id=50999769)
 
 Article summary · The software singularity is an era where artificial intelligence surpasses human capabilities. Currently, we use high-level languages that are easier to write than machine code due to compilers reducing friction between programmer intent and hardware execution. This has led to exponential growth in available programming tools, making software accessible to more people but also increasing the demand for programmers and expanding its impact on various industries. However, despite these advancements, there remain significant problems unsolved by current AI models that could benefit from further development.
-
-## [Cloudflare\'s Responsible AI page stops saying they don\'t train LLMs on your data](<https://news.ycombinator.com/item?id=51016411>)
-
-AI · 701 points · [Discussion](https://news.ycombinator.com/item?id=51016411)
-
-HN discussion summary · On December 8, Cloudflare's Responsible AI page stated that they do not train large language models (LLMs) themselves, so customers never need to worry about their data being used to train LLMs. However, by December 15, that sentence had been removed. Cloudflare now trains their own models, such as Clef and Clef-flash, which are fine-tuned versions of Qwen. The "we don't train LLMs" statement was no longer accurate, as they released their own models in October. Cloudflare may be able to gather training data from sites using their antibot protection, but they have not clarified this point.
-
-## [Everyone is building something and no one is using anything](<https://news.ycombinator.com/item?id=51061881>)
-
-Other · 689 points · [Discussion](https://news.ycombinator.com/item?id=51061881)
-
-HN discussion summary · The HN discussion points out that while there is an abundance of amazing projects being released daily, few are actually getting used. This imbalance between supply and demand in software development suggests a severe shortage of direction for these projects. The solution proposed involves directing code with multiple choices to maximize value within smaller communities or letting larger organizations define tasks. However, the notion that 90% of current coding is sufficient indicates developers might be overestimating their ability to iterate effectively without external guidance and oversight. This raises questions about whether software development needs direction beyond personal projects for maximum impact in the industry.
