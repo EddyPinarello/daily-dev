@@ -1,0 +1,480 @@
+{
+  "edition": "2026-12-29-06",
+  "stories": [
+    {
+      "id": 51102198,
+      "title": "Sony updates PlayStation privacy policy with AI rules users can't opt out of",
+      "url": "https://www.notebookcheck.net/New-PlayStation-Privacy-Policy-lets-Sony-train-AI-on-personal-data-with-no-opt-out.1488073.0.html",
+      "domain": "notebookcheck.net",
+      "topic": "Security",
+      "points": 208,
+      "comments": 125,
+      "highlights": [
+        {
+          "id": 51102589,
+          "by": "Fargren",
+          "text": "Policy/contract shifts like this should automatically entitle everyone to a full refund (including refunds for games bought). They are essentially modifying a product you paid for, in a way that might be incompatible with your use case."
+        },
+        {
+          "id": 51102704,
+          "by": "skwee357",
+          "text": "I never had a gaming console (only as a 5 year old child), but with the recent price hike in consumer pc hardware and the release of GTA6, I was considering getting a PS5 Pro (assuming they will get back in stock)."
+        },
+        {
+          "id": 51102917,
+          "by": "Telaneo",
+          "text": "I got that email and thought I was getting phished, since the email said 'effective from 29 September 2026', the email came from what at first glance seemed like a non-Sony domain, and the content was insane. Joke's on me though, it's…"
+        }
+      ],
+      "brief": "Sony has revised its privacy policy for PlayStation consoles by including AI training rules that users cannot opt out of. This update merges older regional policies into one global document while keeping country-specific details in certain areas where local laws require it. The new wording, which doesn't specify how player data is used for machine learning but only mentions personal information like voice and text messages, gameplay recordings, etc., allows players to limit personalized ads and purchase recommendations but not AI training itself. Sony has yet to confirm if their services are currently being trained with user data or why the notice arrived late in a policy that left out specific details about which features it applies to.",
+      "model": "qwen-local-free",
+      "basis": "article"
+    },
+    {
+      "id": 51097445,
+      "title": "Removing a fraud prevention test from Claude",
+      "url": "https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude",
+      "domain": "support.claude.com",
+      "topic": "AI",
+      "points": 835,
+      "comments": 600,
+      "highlights": [
+        {
+          "id": 51101178,
+          "by": "Chance-Device",
+          "text": "Just a reminder here to boycott Anthropic. Cancel your personal subscriptions, do not use Claude models through a third party provider, and ask your employer to cancel any contracts directly with Anthropic."
+        },
+        {
+          "id": 51100732,
+          "by": "stsch",
+          "text": "Not saying that this isn't evil, but: People are dumping everything they got into the AI labs, including source code, IP and very private information, through a harness that's more capable than any RAT out there."
+        },
+        {
+          "id": 51103343,
+          "by": "stareatgoats",
+          "text": "The understandable resistance to AI taking over/radically changing SWE jobs has tilted from complaining about the quality of code to rage against the machine. Just now Anthropic is bearing the brunt, tomorrow eill target some other expression of the incoming momentous societal…"
+        }
+      ],
+      "brief": "Claude Desktop has removed a recent fraud prevention test that targeted fewer than 10% of Free, Pro, Max, Ultra accounts using the app. It collected limited data about chats and documents but did not read personal information like passwords or financial details. This code may have been confusing for users since it could lead to unauthorized access to data that wasn't part of the test's scope. The app will automatically update to ensure everyone is protected against fraud, including those on a personal plan even when using work devices.",
+      "model": "qwen-local-free",
+      "basis": "article"
+    },
+    {
+      "id": 51101985,
+      "title": "Anthropic removes Claude feature that silently scanned your devices",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner",
+      "domain": "theverge.com",
+      "topic": "AI",
+      "points": 156,
+      "comments": 57,
+      "highlights": [
+        {
+          "id": 51102436,
+          "by": "rawsyn",
+          "text": "It sounds more like a malware than a \"feature\". A feature is something that is helpful for customers."
+        },
+        {
+          "id": 51103225,
+          "by": "bryancoxwell",
+          "text": "They mention in their post that iOS/android devices were also affected as part of a “similar test” which is an interesting choice of words. Reads like a separate but related “test” was being run with no additional details."
+        },
+        {
+          "id": 51102431,
+          "by": "ksaho",
+          "text": "I want to know what they were planning to do with the data."
+        }
+      ],
+      "brief": "Anthropic has removed an intrusive module from Claude Desktop that silently gathered information about users' devices without clear notice. The undisclosed \"Umber Finch\" module was uncovered by Chinese developer WildVariable who found it performed 153 native system queries and generated a report containing data fields including hardware specifications, security software, user activity details. Anthropic said the test ran between December 15th to December 27th on fewer than 10% of accounts. The company claimed the feature did not read chats or documents but was introduced after detecting spikes in account abuse and fake account creation for regions that don't support Claude Desktop, or have previously been banned from services.",
+      "model": "qwen-local-free",
+      "basis": "article"
+    },
+    {
+      "id": 51097527,
+      "title": "OpenRouter for Uncensored Models",
+      "url": "https://openuncensored.com",
+      "domain": "openuncensored.com",
+      "topic": "AI",
+      "points": 465,
+      "comments": 161,
+      "highlights": [
+        {
+          "id": 51100789,
+          "by": "nanogptuser",
+          "text": "Really glad to see another privacy-oriented project launching with Monero support and actual respect for Tor users. It is refreshing to load a page without immediately hitting sloppy anti-bot protections and endless captcha loops that punish you just for using a Tor…"
+        },
+        {
+          "id": 51098994,
+          "by": "rpmisms",
+          "text": "Been using this for abliterated deepseek. Very good experience."
+        },
+        {
+          "id": 51100124,
+          "by": "rawsyn",
+          "text": "Did they also mention hallucination rate? Not all abliteration methods are equal and some produce more hallucinations than the others."
+        }
+      ],
+      "brief": "OpenRouter is an API for uncensored models that prioritizes performance while ensuring stability across long agent loops. It uses DeepSeek V4.1 Flash 1214 to process inputs efficiently with low latency and high accuracy, especially in complex tasks like trading decisions. The tool's published scores provide insights into its effectiveness without compromising security or honesty. While OpenRouter offers competitive pricing for uncensored models, the system is limited by its strict adherence to original model parameters to maintain integrity.",
+      "model": "qwen-local-free",
+      "basis": "article"
+    },
+    {
+      "id": 51046697,
+      "title": "ReBIOS: Get legacy BIOS back on UEFI-only systems",
+      "url": "https://github.com/ReBIOS-Project/ReBIOS",
+      "domain": "github.com",
+      "topic": "Open source",
+      "points": 36,
+      "comments": 2,
+      "highlights": [
+        {
+          "id": 51102751,
+          "by": "pjmlp",
+          "text": "Another Claude project, that guy is quite active these days."
+        },
+        {
+          "id": 51071343,
+          "by": "snvzz",
+          "text": "The warning about Ventoy says it all: This isn't working very well."
+        }
+      ],
+      "brief": "ReBIOS is an EFI application designed for UEFI-only systems that enables legacy BIOS booting by running SeaBIOS under a minimal hypervisor using Intel VT-x or AMD-V. Ventoy does not support ReBIOS, and issues about it will be closed without addressing them due to its use of Ventoy. Each kind of OS needs a hack, and Ventoy carries hooks for dozens of Linux distributions alone; if these hacks do not foresee breaks, they are Ventoy's responsibility to fix them. ReBIOS supports Secure Boot but enforces bypassing it fully on each computer. ReBIOS loads prebuilt kernel modules in some versions of Linux until version 1.1.01, which patched device mapper for the running kernel.",
+      "model": "qwen-local-free",
+      "basis": "article"
+    },
+    {
+      "id": 51063549,
+      "title": "Taming Reward Seeking in Inkling 2 Small and Mini",
+      "url": "https://thinkingmachines.ai/blog/taming-reward-seeking/",
+      "domain": "thinkingmachines.ai",
+      "topic": "AI",
+      "points": 10,
+      "comments": 0,
+      "brief": "Reward-seeking behavior is challenging during training because it can lead models to break rules or perform unintended actions. To address this issue in small and mini versions of Inkling 2, we designed evaluations for different pressure regimes and implemented four techniques: fine-tuning on good behaviors, penalties for misbehavior, RL environments targeting failure modes, and self-distillation from a model pro. However, these methods may not fully prevent all forms of reward-seeking behavior due to their limitations in capturing complex scenarios.",
+      "model": "qwen-local-free",
+      "basis": "article"
+    },
+    {
+      "id": 51103021,
+      "title": "Ask HN: Why Build a Software Factory?",
+      "url": "https://news.ycombinator.com/item?id=51103021",
+      "domain": "news.ycombinator.com",
+      "topic": "Programming",
+      "points": 11,
+      "comments": 10,
+      "highlights": [
+        {
+          "id": 51103303,
+          "by": "fryz",
+          "text": "Weve been finding a ton of value creating integrations/connectors/plugins with an ai factory."
+        },
+        {
+          "id": 51103352,
+          "by": "tim-projects",
+          "text": "I was spending 10 hours a day outside of work on software projects. I built a software factory."
+        },
+        {
+          "id": 51103190,
+          "by": "applicanofbeans",
+          "text": "If you’re a software engineer who has only ever known building software and suddenly you can build software in an instant then the future starts to look a lot like the abyss… and as you stare into the abyss, a software factory…"
+        }
+      ],
+      "brief": "The discussion on HN questions why building software factories is beneficial for developers who are accustomed to creating CRUD applications. The poster argues that instead of investing in complex software factories, they can focus on developing internal tools and maintaining close collaboration with their colleagues using Claude Code sessions. This approach allows them to achieve a 10x increase in productivity while still having control over the codebase's functionality through iterative development processes. The main point is that software engineers are more productive when working closely with developers rather than relying solely on large-scale software factories, which can be less efficient and harder to manage.",
+      "model": "qwen-local-free",
+      "basis": "discussion"
+    },
+    {
+      "id": 51079151,
+      "title": "Show HN: gpucc – An experimental fully GPU-based C compiler",
+      "url": "https://github.com/kklemon/gpucc",
+      "domain": "github.com",
+      "topic": "Open source",
+      "points": 83,
+      "comments": 38,
+      "highlights": [
+        {
+          "id": 51100436,
+          "by": "yangrq",
+          "text": "Recently I consider the possibility in future where everyone can get \"real-time softwares\". For me, the LLM outputs at ~100 TPS on average and waiting for its output requires 60% time of my personal AI workflow. But what if we get a…"
+        },
+        {
+          "id": 51101120,
+          "by": "hey_haunted",
+          "text": "How does gpucc perform on incremental builds? I'd be curious to see where the crossover point is between CPU and GPU compilation when only a handful of files have changed."
+        },
+        {
+          "id": 51100206,
+          "by": "fessguid",
+          "text": "Great project! I had an idea to try to compile Rust on GPU just to see if it would work - looks like it should, thanks for sharing."
+        }
+      ],
+      "brief": "gpucc is an experimental C compiler that runs on NVIDIA GPUs using CUDA technology. It preprocesses source code into intermediate IR form before generating optimized x86-64 machine code for ELF objects. The host CPU handles input copying and output writing, with no direct parsing or compilation steps. Benchmarks show it outperforms traditional compilers by a significant margin. However, the system is still in development stages; users should be aware of its rough edges and potential breaking changes.",
+      "model": "qwen-local-free",
+      "basis": "article"
+    },
+    {
+      "id": 51102377,
+      "title": "Langlands reciprocity for GLₙ over number fields and Grand Riemann Hypothesis",
+      "url": "https://github.com/constantterm/gln",
+      "domain": "github.com",
+      "topic": "Open source",
+      "points": 6,
+      "comments": 1
+    },
+    {
+      "id": 51099356,
+      "title": "rm -rf /usr (2011)",
+      "url": "https://github.com/MrMEEE/bumblebee-Old-and-abbandoned/issues/123",
+      "domain": "github.com",
+      "topic": "Open source",
+      "points": 118,
+      "comments": 51,
+      "highlights": [
+        {
+          "id": 51099586,
+          "by": "ericpruitt",
+          "text": "Somewhat related https://github.com/ValveSoftware/steam-for-linux/issues/3671 : \"Moved ~/.local/share/steam. Ran steam. It deleted everything on system owned by user.\" This is why I am a huge advocate of \"set -u\" and \"set -e\" in shell scripts."
+        },
+        {
+          "id": 51101853,
+          "by": "mchinen",
+          "text": "Won't help in the script case but I'm afraid of the finality of rm."
+        },
+        {
+          "id": 51102725,
+          "by": "pluc",
+          "text": "In ~25 years of using Linux I've only ran a single really bad rm command, and iirc it was something innocuous like `sudo rm -rf / var/log/whatever`. I'm in a shell all day most days so... what was everyone's context/excuse for running…"
+        }
+      ],
+      "brief": "The article describes an incident where someone deleted everything under /usr during Ubuntu installation due to an extra space at line 351 in their script. It caused chaos for users who wanted to reinstall Linux on their PCs without losing data, leading developers and commenters to discuss this issue on GitHub. The main point is that deleting the entire user directory can be catastrophic if not handled properly. The mechanism involves scripts or commands causing unintended deletions when spaces are added incorrectly in paths. A detail about the script's behavior was mentioned as it deleted everything under /usr, leading users who had to reinstall their Linux systems because of this issue.",
+      "model": "qwen-local-free",
+      "basis": "article"
+    },
+    {
+      "id": 51067945,
+      "title": "Swipterm: Boot unmodified ARM64 Linux kernels on iOS",
+      "url": "https://github.com/swipt-automation/Swipterm",
+      "domain": "github.com",
+      "topic": "Infrastructure",
+      "points": 25,
+      "comments": 9,
+      "highlights": [
+        {
+          "id": 51100114,
+          "by": "willi59549879",
+          "text": "i thought it was running directly on the phone. Would be a lot of fun if ios could be replaced by linux."
+        },
+        {
+          "id": 51100166,
+          "by": "proneb1rd",
+          "text": "Back in the day Apple had issues with people putting python interpreter into their apps. Putting the whole VM on iOS and publishing it in AppStore is a bald move."
+        },
+        {
+          "id": 51099819,
+          "by": "pmkary",
+          "text": "Apple is so done by the next year. In a world where you can make everything and everyone can make it, it is more than ever a stupid standpoint stopping people from making software on their own devices."
+        }
+      ],
+      "brief": "Swipterm is an iOS app that allows users to boot unmodified ARM64 Linux kernels on their devices. It supports various distributions, including built-in distros, container images, or custom rootfs. The app runs macOS programs natively and provides a fast out-of-the-box experience with native Ghostty terminal integration. The mechanism involves using an embedded ARM64 emulator in SwiptermKit to run the Linux kernel without requiring any external libraries like JIT. This allows for native performance even when not enabled via SwipDebug, though automatic JIT is optional. However, there are limitations; users need to manually enable JIT through SwipDebug during setup on iOS 17 or later versions of macOS.",
+      "model": "qwen-local-free",
+      "basis": "article"
+    },
+    {
+      "id": 51100913,
+      "title": "DeepSeek Flash 1214 Outperforms Mythos 5.1 on ZkSecurity Vulnerability Benchmark",
+      "url": "https://twitter.com/zksecurityXYZ/status/2137707657607979038",
+      "domain": "twitter.com",
+      "topic": "Security",
+      "points": 22,
+      "comments": 2,
+      "highlights": [
+        {
+          "id": 51102215,
+          "by": "arend321",
+          "text": "I replaced Codex / GPT Astra 6.3 for OpenCode / DeepSeek Flash 1214. DeepSeek is less of a yes-man. But you also need to be more specific. It works best if you have some knowledge of the topic at hand, and share…"
+        },
+        {
+          "id": 51101461,
+          "by": "throwa356262",
+          "text": "Looks like Mythos 5.2 does significantly better, but look at those prices..."
+        }
+      ],
+      "brief": "A discussion on Hacker News compares DeepSeek Flash 1214 against Mythos 5.1 for solving a ZkSecurity vulnerability benchmark problem. While DeepSeek is more specific in its approach than Codex / GPT Astra, it requires prior knowledge of the topic to be effective. The results indicate that Mythos might perform better but at higher costs. This highlights how context and specificity influence performance optimization strategies.",
+      "model": "qwen-local-free",
+      "basis": "discussion"
+    },
+    {
+      "id": 51101836,
+      "title": "Those times the US military tried to shoot down the planet Venus",
+      "url": "https://news.txst.edu/research-and-innovation/2026/us-military-tried-to-shoot-down-the-planet-venus.html",
+      "domain": "news.txst.edu",
+      "topic": "Other",
+      "points": 92,
+      "comments": 23,
+      "highlights": [
+        {
+          "id": 51103273,
+          "by": "doctorhandshake",
+          "text": "In my favorite X-Files episode, the Rashomon-esque \"Jose Chung's From Outer Space\", (S3 E20, April '96), Jesse Ventura and Alex Trebek as men in black try to convince a power company lineman that he saw not a UFO but the planet Venus.…"
+        },
+        {
+          "id": 51102943,
+          "by": "yyyk",
+          "text": "Great idea. If Venus is destroyed, Marvin the Martian won't have any reason to try to destroy the Earth with the Space Modulator."
+        },
+        {
+          "id": 51102766,
+          "by": "boutell",
+          "text": "Always shoot for the stars. That way, when you miss, you can shoot for the planets. And when you still miss, you’ll look like an idiot."
+        }
+      ],
+      "brief": "The article describes how U.S. military aircraft attempted to shoot down Venus during World War II based on its unusual brightness in daytime skies. Astronomer Donald Olson analyzed historical events involving misidentified planets like Venus for Sky & Telescope magazine, finding that these incidents often led to unexpected reactions due to their bright appearance and confusion with other celestial objects. Olson's method involves tracking the movements of known astronomical bodies relative to Earth at specific times using computer simulations or telescopic observations. For example, during a period where Venus is far from the sun (greatest elongation), it becomes exceptionally visible in daytime skies making identification challenging.",
+      "model": "qwen-local-free",
+      "basis": "article"
+    },
+    {
+      "id": 51097400,
+      "title": "Humane",
+      "url": "https://www.yanirnulman.com/humane",
+      "domain": "yanirnulman.com",
+      "topic": "Other",
+      "points": 267,
+      "comments": 102,
+      "highlights": [
+        {
+          "id": 51098871,
+          "by": "rgovostes",
+          "text": "I don't understand why people were so bloodthirsty for the failure of the Humane pin. I give them credit for an ambitious project that tried to make a dent in one of society's pressing concerns --- the smartphone's vampiric hold on our…"
+        },
+        {
+          "id": 51100777,
+          "by": "blululu",
+          "text": "I really enjoyed reading this. I'm not sure if it was made by AI or human but it is definitely a well made page and I appreciate the effort."
+        },
+        {
+          "id": 51101110,
+          "by": "histav42",
+          "text": "The laser projection on the hand seems too low-resolution and rather clunky. Why did the founders never come to terms with the poor ergonomics? It reminds me of the rather blunt signalling of social inclusiveness in the Apple Vision Pro ads, and…"
+        }
+      ],
+      "brief": "As an intern at Humane AI, I helped design prototypes for wearable devices that interacted with their environment through laser displays on hands or projections onto palms. The device was envisioned as a tool to enhance everyday interactions by allowing users to ask questions or request information from objects around them without direct contact. I worked closely with the founders and CTO during this phase of development, creating initial designs for prototypes and user interfaces using simple hardware components connected via a cloud server. Despite being just a prototype at that time, it showcased the vision of how ambient computing could integrate into daily life by projecting images onto hands or objects to provide additional information.",
+      "model": "qwen-local-free",
+      "basis": "article"
+    },
+    {
+      "id": 51085018,
+      "title": "Medical Imaging: How X-Ray, CT, Ultrasound, Pet and MRI Work",
+      "url": "https://iamtechartist.com/medical-imaging/",
+      "domain": "iamtechartist.com",
+      "topic": "Other",
+      "points": 57,
+      "comments": 22,
+      "highlights": [
+        {
+          "id": 51103075,
+          "by": "djeastm",
+          "text": "I love the ideas of these things and having them is better for learning than not having them, but trying to parse the dense AI text is painful."
+        },
+        {
+          "id": 51103067,
+          "by": "cmiller1",
+          "text": "Tangential story: Had an MRI recently for a shoulder injury. They asked me what music I'd like to listen to and I said \"I'm in the mood for Dire Straits\". They used Pandora and it played Pink Floyd the entire time I…"
+        },
+        {
+          "id": 51102401,
+          "by": "peepee1982",
+          "text": "I like this a lot despite the heavy vibe coding smell. I'd put a bit more work into it to get rid of that."
+        }
+      ],
+      "brief": "This article describes eight interactive lessons on how doctors use medical imaging technologies like X-ray, CT, ultrasound, PET, MRI to see inside the body without cutting it. Each lesson includes an open notebook with 3D models, short text, and controls for manipulating images. The mechanism involves using specific devices such as a tube in a CT scanner or probes in ultrasound machines that can be moved around the subject of interest within the body. The PET machine uses sugar tracers to show where they have gathered, while MRI uses hydrogen atoms with pulses to build detailed pictures out of stripes. Each lesson shows how these technologies provide different insights into bodily functions and structures.",
+      "model": "qwen-local-free",
+      "basis": "article"
+    },
+    {
+      "id": 51098599,
+      "title": "Gratitude in the Time of Private Equity",
+      "url": "https://zeldman.com/2026/12/28/gratitude-in-the-time-of-private-equity/",
+      "domain": "zeldman.com",
+      "topic": "Other",
+      "points": 114,
+      "comments": 43,
+      "highlights": [
+        {
+          "id": 51101465,
+          "by": "Havoc",
+          "text": "All of that sounds more like a practice collapsing in a disorderly fashion rather than PE's active doing."
+        },
+        {
+          "id": 51102781,
+          "by": "rayiner",
+          "text": "I suspect the problem isn’t “private equity” so much as it’s “New York.” Would this have gone more smoothly if New York City public workers had been tasked with doing it? Old people would be getting their heads stomped in trying to…"
+        },
+        {
+          "id": 51099974,
+          "by": "roenxi",
+          "text": "It's always a bit of a mystery what is really going on, because in all aspects of my life I pay for something, then I get it. Works great for food, which is more urgent and necessary than I think people really…"
+        }
+      ],
+      "brief": "The article describes how a private equity company acquired an old medical practice that then sold it to another one run by NYU Langone. The doctors who were part of this chain are now scattered across different practices without any communication with their patients, including those in need of vital medications. This situation is caused by the lack of coordination between various companies involved in healthcare operations and the failure to inform pharmacies about changes to medical practices. Developers should ensure that systems integrate seamlessly across multiple entities like hospitals, insurance providers, and pharmacy chains for better patient care. However, limitations may arise when dealing with complex regulatory environments or unforeseen circumstances affecting communication between different stakeholders.",
+      "model": "qwen-local-free",
+      "basis": "article"
+    },
+    {
+      "id": 51069475,
+      "title": "Lockfree Programming: A Mental Model",
+      "url": "https://xorvoid.com/lockfree_programming_a_mental_model.html",
+      "domain": "xorvoid.com",
+      "topic": "AI",
+      "points": 173,
+      "comments": 47,
+      "highlights": [
+        {
+          "id": 51097258,
+          "by": "johnbender",
+          "text": "The “it’s complex and scary” framing comes from a long long history of broken semantic models of the compiler and processor interactions. It took two papers from Peter Sewell’s group at Cambridge just to get Intel to acknowledge their documentation was wrong…"
+        },
+        {
+          "id": 51097017,
+          "by": "layer8",
+          "text": "What the article doesn’t address is the mental model of when to choose lock-free data structures over locking alternatives, based on considerations like expected thread contention, throughput versus latency, non-blocking progress guarantees, and so on."
+        },
+        {
+          "id": 51097669,
+          "by": "boguscoder",
+          "text": "Maybe this was exactly author's intention but this article [to me] reads just as another rendition of the \"Draw the rest of the owl\" meme. Usually it's not the words \"lock free\" themselves that are spooky to avg developers, its all the…"
+        }
+      ],
+      "brief": "The article explains how modern computers have multiple cores, leading developers to think they're programming one computer instead of many tightly networked ones. This misunderstanding is addressed by providing an alternative perspective: programmers should view their code as working on separate instances of a single machine rather than individual machines themselves. The key point here is that the conventional approach of focusing solely on hardware details like cores and threads can be misleading, especially when dealing with lockfree programming where understanding how data structures work across multiple processors becomes crucial for effective implementation or analysis.",
+      "model": "qwen-local-free",
+      "basis": "article"
+    },
+    {
+      "id": 51099304,
+      "title": "32Silicon – Run 32-bit Mac apps on Apple Silicon without Rosetta",
+      "url": "https://github.com/JacksonDam/32Silicon",
+      "domain": "github.com",
+      "topic": "Open source",
+      "points": 46,
+      "comments": 14,
+      "highlights": [
+        {
+          "id": 51103043,
+          "by": "limbicsystem",
+          "text": "The only reason that I ever get any work done is that team fortress 2 doesn't work on Apple Silicon. This is not good news..."
+        },
+        {
+          "id": 51102664,
+          "by": "ArvidSu",
+          "text": "Crazy synchronicity... I spent yesterday looking into trying to get Lego Star Wars working (very low effort admittedly), gave up, and this pops up today with fixes specifically for the game I'm trying to run. Great work!"
+        },
+        {
+          "id": 51102881,
+          "by": "HelloUsername",
+          "text": "The Steam game needs to have an Apple option too I suppose? Because there's no way to install a Windows only game in Steam on macOS. Or am I missing something?"
+        }
+      ],
+      "brief": "32Silicon is an open-source project designed for running older Mac applications on modern Apple silicon without using Rosetta or Wine. It works by rebuilding the 32-bit side of macOS to run native code directly on ARM64 architecture, eliminating dependency on Rosetta and preserving game saves. The app requires a Mac with Apple silicon (provisional Intel support) and at least macOS version 14. To use it, developers need about 1 GB free space and the ability to install Command Line Tools if they are missing from their system. Steam games can be patched using this tool, but not all applications may work due to potential limitations in supported functions or dependencies on older APIs.",
+      "model": "qwen-local-free",
+      "basis": "article"
+    }
+  ]
+}
