@@ -1,0 +1,463 @@
+{
+  "edition": "2026-12-28-16",
+  "stories": [
+    {
+      "id": 51093837,
+      "title": "Time to DeClaude",
+      "url": "https://de-claude.net/",
+      "domain": "de-claude.net",
+      "topic": "AI",
+      "points": 930,
+      "comments": 201,
+      "highlights": [
+        {
+          "id": 51094367,
+          "by": "MyFirstSass",
+          "text": "Agree with the sentiment but this is a great example of a website oneshotted by LLM's: way to much text, way too many buttons pills and \"content\" in general, hyper generic design, bad UX / information flow and way too little whitespace…"
+        },
+        {
+          "id": 51094703,
+          "by": "demosthanos",
+          "text": "This whole explosive backlash suggests to me that far too many people were previously treating Anthropic as the only game in town."
+        },
+        {
+          "id": 51096464,
+          "by": "pplonski86",
+          "text": "Actions taken by Antrophic are not acceptable. What is more, I see more and more people being aware of what are drawbacks of sharing inputs and prompts with cloud AI providers. I've heard story of person working on trading algorithm and cloud…"
+        }
+      ],
+      "brief": "Anthropic announced new features for Claude's Pro, Max, and Ultra plans allowing users to chat between projects starting on December 22nd. Users can request permission or disable messaging in project settings. Opus produced interactive animations and code videos while both models created SVG illustrations at different effort levels during a hands-on test by Simon Willison. An operator reported encountering difficulties with the tokenizer task when using Opus, switching to Gemini instead. The changelog indicates that thinking summaries now require completion of corresponding thinking blocks before response text streams; earlier models remain unaffected. Anthropic can request zero data retention through its Verification Portal for companies without assigned account teams on December 21st.",
+      "model": "qwen-local-free",
+      "basis": "article"
+    },
+    {
+      "id": 51093501,
+      "title": "Linux man-pages are no longer maintained due to lack of funding",
+      "url": "https://lwn.net/ml/all/ay2sbs7hA4yy04_x@devuan/",
+      "domain": "lwn.net",
+      "topic": "Startups",
+      "points": 511,
+      "comments": 236,
+      "highlights": [
+        {
+          "id": 51094010,
+          "by": "wqtz",
+          "text": "Technical writing, particularly documentation writing (or engineering), as a role was hit the hardest by AI. Like most people I know in the industry were laid off and are having a hard time getting a job. All of them made a hard…"
+        },
+        {
+          "id": 51096240,
+          "by": "NordSteve",
+          "text": "I recently did a big documentation project with Claude. \"Go write documentation for all of these changes\" produced a mixture of useful information, crap, over-explanation, and documenting things that seem like bugs, not features. It was poorly organized and not oriented around…"
+        },
+        {
+          "id": 51095039,
+          "by": "soupbowl",
+          "text": "Unrelated but FreeBSD has great man pages, it takes a lot of work to maintain current and useful MAN pages. My experience with MAN pages on linux has been very poor and I usually find answers online instead of RTFM."
+        }
+      ],
+      "brief": "The Linux man-pages project is no longer maintained due to lack of funding from sponsors who had previously agreed on an annual payment for maintaining them. The agreement has been reduced in quantity over time as inflation increased, making it difficult to sustain the work economically. Google's support also ceased due to changes in their program scope and priorities. Developers are concerned about the future sustainability of these projects without continued financial backing from sponsors or other sources.",
+      "model": "qwen-local-free",
+      "basis": "article"
+    },
+    {
+      "id": 51093851,
+      "title": "Check if Claude's trojan ran on your device",
+      "url": "https://github.com/LayoutXML/Umber-Finch-check",
+      "domain": "github.com",
+      "topic": "AI",
+      "points": 533,
+      "comments": 167,
+      "highlights": [
+        {
+          "id": 51095495,
+          "by": "risphere",
+          "text": "This is most likely illegal since they never mentioned it in their privacy policy."
+        },
+        {
+          "id": 51094195,
+          "by": "puttycat",
+          "text": "Not to defend this in any way but how is this different from any other call-home telemetry?"
+        },
+        {
+          "id": 51094955,
+          "by": "cromka",
+          "text": "I think in about 6-12 months we'll see a first major fine for Anthropic from EU."
+        }
+      ],
+      "brief": "A Python script named \"umber_finch_check.py\" checks if Claude's trojan ran on your device by reading saved records and logs for an encrypted module called Umber Finch inside Claude Desktop. The script identifies versions affected in 20.3155, which was removed from the app after version 20.3155.2. It also lists files that were kept during the check process to gather data on your computer. However, it doesn't affect the final result because Claude overwrites these files afterward and only shows the most recent value of a remote switch. The script reads saved records in the data folder located at %LOCALAPPDATA%\\Claude-Data or %APPDATA%\\Claude depending on the version.",
+      "model": "qwen-local-free",
+      "basis": "article"
+    },
+    {
+      "id": 51093899,
+      "title": "Fraude – Anthropic Wall of Shame",
+      "url": "https://edison-land.github.io/fraude/?lang=en",
+      "domain": "edison-land.github.io",
+      "topic": "AI",
+      "points": 282,
+      "comments": 54,
+      "highlights": [
+        {
+          "id": 51096589,
+          "by": "mentalgear",
+          "text": "Can we do this wall of shame boards also for all the other AI labs like openAI and Grok? I am certain there is way way more than enough. And then we can maybe have some objective or at least open and…"
+        },
+        {
+          "id": 51096359,
+          "by": "jscd",
+          "text": "lol, features the \"MIT + NO CLAUDE\" license, which is an \"MIT-style permissive terms for everyone except Anthropic\" because, as we all know, LLM companies are notoriously respectful of code licenses"
+        },
+        {
+          "id": 51095549,
+          "by": "atleastoptimal",
+          "text": "What's dangerous about Anthropic is it is made up of very smart people who truly believe that the world is unsafe if they aren't in charge, or more specifically, if they don't create a superintelligence that preemptively defangs all other superintelligences and…"
+        }
+      ],
+      "brief": "The \"Anthropic Wall of Shame\" is an online platform where users can share their experiences with AI bias and discrimination in various fields such as healthcare or education. It aims to create awareness about these issues by showcasing real-life examples from different companies like Anthropic, OpenAI, and others. Developers should note that while this tool provides a valuable resource for identifying potential problems within the industry, it may not always be able to pinpoint every single instance of bias due to its limited scope. Additionally, as AI continues to evolve rapidly, future updates might introduce new methods or features that could enhance user experience further.",
+      "model": "qwen-local-free",
+      "basis": "discussion"
+    },
+    {
+      "id": 51090336,
+      "title": "Claymation with Three.js",
+      "url": "https://github.com/fournarin/claymation",
+      "domain": "github.com",
+      "topic": "Open source",
+      "points": 555,
+      "comments": 99,
+      "highlights": [
+        {
+          "id": 51091623,
+          "by": "MisterTea",
+          "text": "Years ago in the 90's I managed to convince my parents to buy a Creative Video Spigot, a simple ISA capture video card which I still have. Ran on a 486 so you were stuck with postage stamp sized video. While playing…"
+        },
+        {
+          "id": 51092947,
+          "by": "berryberryplast",
+          "text": "When I see something like this, my initial reaction is \"neat\". But then I recognize this took almost no time or skill to create, the product is just a small silly toy, and it's somehow missing a soul. It's clean, it works,…"
+        },
+        {
+          "id": 51095551,
+          "by": "amadeusw",
+          "text": "This is truly fun. Kids are enjoying it, this is non violent, and afterwards they played with actual clay. Well done and thank you (kids don't care whether you wrote a single line of code here)"
+        }
+      ],
+      "brief": "Claymation is a tool that uses JavaScript with three.js to create animations by coding shapes directly into code without needing pre-made models or video AI. It allows users to describe scenes in real-time using the browser's canvas, generating videos on the fly and working across devices including phones. The process involves sculpting, lighting, animating, and rendering each frame at 12 poses per second for twelve-second loops. While it offers a wide range of creative possibilities with its clay-like effects, users must have Node.js version 22.20 or higher and ffmpeg to run the tool effectively.",
+      "model": "qwen-local-free",
+      "basis": "article"
+    },
+    {
+      "id": 51090466,
+      "title": "Major breach of Ansible's official registry",
+      "url": "https://lava.security/blog/ansible-galaxy-compromise",
+      "domain": "lava.security",
+      "topic": "Security",
+      "points": 417,
+      "comments": 93,
+      "highlights": [
+        {
+          "id": 51091210,
+          "by": "bognition",
+          "text": "I can't help but think that AI allows us to operated in a new dimension that allows us to easily circumvent protections created before we had access to that dimension."
+        },
+        {
+          "id": 51091732,
+          "by": "devsda",
+          "text": "Before the explosion of gen AI, due to low memory & storage prices combined with availability of cheap nas and mini PCs, everyone was advocating for self hosting with open-source alternatives. I too joined that bandwagon."
+        },
+        {
+          "id": 51092100,
+          "by": "frostbyte64",
+          "text": "Package manager repositories are at highest risk right now."
+        }
+      ],
+      "brief": "A critical zero-day vulnerability was exploited by an attacker on December 26th affecting Ansible Galaxy's official registry. This compromised trust in trusted collections across the registry. Organizations should verify their integrity using recommendations provided. While Galaxies is offline, developers can use Ansible Check to scan GitHub for risky code and misconfigurations during its investigation phase.",
+      "model": "qwen-local-free",
+      "basis": "article"
+    },
+    {
+      "id": 51093131,
+      "title": "The Mind of a DeepSeek Engineer",
+      "url": "https://www.fredgao.com/p/inside-the-mind-of-a-deepseek-engineer",
+      "domain": "fredgao.com",
+      "topic": "AI",
+      "points": 223,
+      "comments": 108,
+      "highlights": [
+        {
+          "id": 51094456,
+          "by": "Xunjin",
+          "text": "We need open models to succeed, it's a matter of human resources, when the open source models get good enough to run on local machines for simple tasks to the layman worker. It's when the big corps in this area will fade…"
+        },
+        {
+          "id": 51096435,
+          "by": "danangReader",
+          "text": "Deepseek has suggested something Panda to me several times when I asked it to give some random examples. I know it is quite bias, but I feel western countries have been lost in the battle :)"
+        },
+        {
+          "id": 51096661,
+          "by": "caminanteblanco",
+          "text": "The attached translation is, to my eyes, fairly opinionated. I had Gemini translate it a bit more literally. I'll include it here for my own future reference and anyone else interested:"
+        }
+      ],
+      "brief": "The article discusses Liu Shengyu's reflections on AI development and society from his perspective as an engineer at DeepSeek in China. He writes about concerns over open-source versus closed-source models, worries about technological monopolies leading to dystopia, and a \"Big Sleep Theory\" that sees the future of humanity changing dramatically with advanced artificial intelligence. Liu reflects on his role in delivering kernel development for DeepSeek V4.1 in September 2025, and published an essay titled \"I Had to Bury My Talent in Yesterday.\" This essay warns against closed-source AI monopolies due to their potential dystopian consequences similar to those of Anthropic's AGI. The Big Sleep Theory is Liu’s prediction that humanity will experience a dramatic shift in society with advanced AI.",
+      "model": "qwen-local-free",
+      "basis": "article"
+    },
+    {
+      "id": 51095312,
+      "title": "The recovery of the Morris Worm's original source code, after 38 years",
+      "url": "https://www.stratosphereips.org/blog/2026/12/26/hunting-for-the-worm",
+      "domain": "stratosphereips.org",
+      "topic": "Programming",
+      "points": 42,
+      "comments": 5,
+      "brief": "The Morris Worm's source code was recovered after being lost for over three decades due to Robert Morris's trial. Researchers found it in his court records but couldn't access its original version. The worm is known as one of the first Internet worms, with features like buffer overflow and peer-to-peer capabilities. However, this decompiled version falls apart when read closely because crypt() functions were removed intentionally for copyright reasons. This recovery reveals that Morris Worm's primary reason for downing the internet was not a mistake in its reinfection ratio but rather to avoid legal consequences from copying itself.",
+      "model": "qwen-local-free",
+      "basis": "article"
+    },
+    {
+      "id": 51093845,
+      "title": "Beyond the Git bottleneck: scaling Git on any server",
+      "url": "https://www.source.dev/journal/beyond-the-git-bottleneck",
+      "domain": "source.dev",
+      "topic": "Infrastructure",
+      "points": 39,
+      "comments": 8,
+      "highlights": [
+        {
+          "id": 51095274,
+          "by": "pkuki",
+          "text": "I think systems with fetch-on-demand backend have one common problem: agentic operations like repo-wide grep will be so slow that it makes them practically unusable."
+        },
+        {
+          "id": 51094534,
+          "by": "riedel",
+          "text": "I wonder how this compares to artifact-fs discussed here [0]"
+        },
+        {
+          "id": 51095220,
+          "by": "JonChesterfield",
+          "text": "It seems obvious to me that the backend of Git should be S3. Cursor's https://cursor.com/blog/git-at-any-scale argues for a mix of S3 and nvme checkouts but I don't really get what the pile of flash gives you relative to running everything direct from…"
+        }
+      ],
+      "brief": "SourceFS claims it has developed Git checkouts 26 times faster than traditional methods without modifying either client or server code. This is achieved by leveraging distributed computing techniques to reduce network latency during data retrieval. The tool reduces local disk usage by up to 99.7%, saving significant storage space, and minimizes the amount of data transferred over networks. However, scaling Git on any server still faces challenges related to compute capacity, network bandwidth, and storage efficiency at large scales.",
+      "model": "qwen-local-free",
+      "basis": "article"
+    },
+    {
+      "id": 51055323,
+      "title": "Show HN: Outfit – Portable Ruby for Computers and Smartphones",
+      "url": "https://kerrick.blog/articles/2026/outfit-portable-ruby-for-computers-smartphones/",
+      "domain": "kerrick.blog",
+      "topic": "Programming",
+      "points": 51,
+      "comments": 11,
+      "highlights": [
+        {
+          "id": 51091766,
+          "by": "rubyfan",
+          "text": "I worry a bit about these low human effort endeavors that AI seems to be unlocking. How durable are they? Will they be supported in the same way that open source has been? I’m somewhat skeptical any of it has staying power."
+        },
+        {
+          "id": 51091856,
+          "by": "singpolyma3",
+          "text": "I like this, but I don't agree that compiling to native requires getting less of ruby."
+        },
+        {
+          "id": 51091947,
+          "by": "potato-peeler",
+          "text": "How does this work? Is it in its own vm? Docs were not that clear"
+        }
+      ],
+      "brief": "Outfit is an open-source Ruby distribution that allows non-Rubyists to run any Ruby app on their devices without installing Ruby themselves. It includes MRI builds for Linux, Windows ARM64/x86_64, macOS Apple Silicon (iOS/iPadOS), and Android/Chrome OS. Outfit 1.0 supports Ruby 4.1.0 with daily master build updates. The mechanism involves creating focused patches from AI-assisted code changes to ensure compatibility across different platforms while maintaining the full power of the language. However, this process can be time-consuming due to manual testing and review steps before a release is made.",
+      "model": "qwen-local-free",
+      "basis": "article"
+    },
+    {
+      "id": 51091536,
+      "title": "Mistral AI discloses breach, asks users to rotate credentials",
+      "url": "https://www.bleepingcomputer.com/news/security/mistral-ai-urges-vibe-sandbox-users-to-rotate-creds-after-breach/",
+      "domain": "bleepingcomputer.com",
+      "topic": "Security",
+      "points": 140,
+      "comments": 23,
+      "highlights": [
+        {
+          "id": 51094328,
+          "by": "luplex",
+          "text": "This is particularly a bad look for them because they heavily push their security promises in their marketing (billboards all over Germany) and focus a lot on compliance-heavy customers."
+        },
+        {
+          "id": 51093369,
+          "by": "HelloUsername",
+          "text": "Posted yesterday: https://news.ycombinator.com/item?id=51079980"
+        },
+        {
+          "id": 51091953,
+          "by": "CachedaCodes",
+          "text": "Sucks that it happened to one of the AI Lab that is not cartoonishly evil."
+        }
+      ],
+      "brief": "Mistral AI disclosed a security breach affecting customers' Vibe sandboxes on December 24 after attackers accessed them in early November. Mistral advised users to revoke or rotate credentials stored in their temporary environments. The attack was contained within hours, with stolen credentials revoked and compromised sandboxes decommissioned. Mistral has yet to disclose how many customers were affected or attribute the incident but confirmed it involved unauthorized access to limited Vibe sandbox environments created on 3 and 4 November 2026.",
+      "model": "qwen-local-free",
+      "basis": "article"
+    },
+    {
+      "id": 51094404,
+      "title": "Caldera – Abstract Strategy Game",
+      "url": "https://github.com/TheImmortalPython/caldera-game",
+      "domain": "github.com",
+      "topic": "Open source",
+      "points": 11,
+      "comments": 2,
+      "highlights": [
+        {
+          "id": 51095362,
+          "by": "samyum",
+          "text": "Highlighting all the possible moves for a piece would be helpful so I don't have to remember exactly how every piece moves."
+        }
+      ],
+      "brief": "CALDERA is an abstract strategy game where two Lions draft their team of animals on an 8x8 board to outthink opponents in jungle settings. Players take turns placing pieces until all are placed; capture or move ends turn, and a draw occurs if same position repeats three times or half-moves pass without captures. Pieces can jump over others but cannot block each other. The game is complex with rules for capturing, moving, and drawing based on piece placement. The mechanism involves drafting animals strategically to outmaneuver opponents while the computer plays randomly; players must adapt strategies as they progress through levels of difficulty.",
+      "model": "qwen-local-free",
+      "basis": "article"
+    },
+    {
+      "id": 51093215,
+      "title": "CVE-2026-126983 – Windows SMB 3.1.1 AES-128-GMAC signing nonce reuse PoC",
+      "url": "https://github.com/dinosn/CVE-2026-126983",
+      "domain": "github.com",
+      "topic": "Security",
+      "points": 10,
+      "comments": 1,
+      "highlights": [
+        {
+          "id": 51095354,
+          "by": "int08h",
+          "text": "An in-the-wild GF(2^128) nonce recovery attack leading to spoofed SMB operations."
+        }
+      ],
+      "brief": "A proof-of-concept exploit for Microsoft Windows SMB vulnerabilities was discovered that allows an attacker to compromise encrypted sessions by reusing AES-128-GMAC signing nonces across multiple connections. The vulnerability affects versions of Windows 11 and Server, including those in development. Samba also has a similar issue with version 4.25.x but is fixed upstream. On-path SMB client-server communications are vulnerable to this attack when using TCP/445 for transparent DNS redirection or name-resolution spoofing techniques. The exploit exploits the default behavior of Windows clients that sign sessions even against servers without RequireSecuritySignature set, allowing attackers to forge modified requests with victim session privileges on writable shares like Share.",
+      "model": "qwen-local-free",
+      "basis": "article"
+    },
+    {
+      "id": 51088098,
+      "title": "Ask HN: What's your optimistic take on software engineering going forward?",
+      "url": "https://news.ycombinator.com/item?id=51088098",
+      "domain": "news.ycombinator.com",
+      "topic": "Programming",
+      "points": 58,
+      "comments": 135,
+      "highlights": [
+        {
+          "id": 51088772,
+          "by": "tomaytotomato",
+          "text": "Ok here goes my take from someone who is quietly optimistic."
+        },
+        {
+          "id": 51094706,
+          "by": "adamredwoods",
+          "text": "Coding was never the problem, IMO, even before AI. It was piecing chunks of code together and creating a system. I use AI to do the menial coding, but I have to guide it on putting the system together and keeping the…"
+        },
+        {
+          "id": 51088608,
+          "by": "Systemerror7A69",
+          "text": "I firmly believe to fully understand code best you still have to write it yourself, so I think that the best software engineers going forward will be able to judge what to let the AI do and what to write themselves."
+        }
+      ],
+      "brief": "Coding wasn't hard before AI; it was just assembling code parts into systems. I use AI for routine coding but guide it on system creation while keeping code clean. The best software engineers will understand what to let AI do versus writing themselves, thus remaining competitive in future tech fields. However, this approach might not be suitable for all roles or developers' comfort zones.",
+      "model": "qwen-local-free",
+      "basis": "discussion"
+    },
+    {
+      "id": 51088569,
+      "title": "End-to-End Encryption Is Not the End of the Story: Signal, WhatsApp [video]",
+      "url": "https://media.ccc.de/v/40c3-2718-end-to-end-encryption-is-not-the-end-of-the-story-security-and-privacy-issues-in-signal-whatsapp-co",
+      "domain": "media.ccc.de",
+      "topic": "Security",
+      "points": 25,
+      "comments": 1,
+      "highlights": [
+        {
+          "id": 51092310,
+          "by": "cyanydeez",
+          "text": "As long as the app publisher can publish anything to your phone, it doesn't matter what e2ee is doing since they own the platform."
+        }
+      ],
+      "brief": "End-to-end encryption for messaging apps like Signal and WhatsApp is great but not comprehensive because attackers can exploit its limitations. Researchers found that pinging by phone number without user consent allows adversaries to track users' locations, device usage patterns, battery drains, and even bypass moderation systems in group chats. This attack works on both Signal and WhatsApp platforms. The mechanism involves sending encrypted messages with hidden intent behind them—like a silent delivery receipt trigger—to identify targets silently through their phones. The researchers demonstrated this capability without notifying the individuals involved, illustrating how end-to-end encryption can be compromised for malicious purposes.",
+      "model": "qwen-local-free",
+      "basis": "article"
+    },
+    {
+      "id": 51087392,
+      "title": "Cacti flaw (CVSS 9.8): unauthenticated visitor creates an admin account",
+      "url": "https://github.com/Cacti/cacti/security/advisories/GHSA-qpc4-4j9q-wc9g",
+      "domain": "github.com",
+      "topic": "Open source",
+      "points": 28,
+      "comments": 0,
+      "brief": "A security flaw exists where an unauthenticated visitor can create a permanent administrator account on Cacti versions 1.2.31 or later running behind nginx with PHP-FPM without checking if the PHP file exists. This vulnerability is present in several environments, including packaged default servers of Rocky Linux and CentOS Stream, as well as guides for setting up such servers. The flaw lies in a line of code that skips login checks by page name (develop: line 67). This is significant because an administrator can delete devices and users, which was not previously possible. The flaw only affects versions 1.2.31 or later of Cacti running behind nginx with PHP-FPM without checking if the PHP file exists.",
+      "model": "qwen-local-free",
+      "basis": "article"
+    },
+    {
+      "id": 51095595,
+      "title": "New Polymarket accounts tripled to 32.5% of YES buyers before the Cuba strike",
+      "url": "https://www.petervijeh.com/projects/cuba-strike",
+      "domain": "petervijeh.com",
+      "topic": "Other",
+      "points": 76,
+      "comments": 17,
+      "highlights": [
+        {
+          "id": 51096112,
+          "by": "dmix",
+          "text": "another post from today https://news.ycombinator.com/item?id=51090817"
+        },
+        {
+          "id": 51096468,
+          "by": "K0IN",
+          "text": "At this point we (none Americans) should probably, monitor all poly market trades for usa attacks x, just as an early warning."
+        },
+        {
+          "id": 51096221,
+          "by": "vessenes",
+          "text": "Just a quick reminder that these markets are working exactly as intended… The CIA designed them as a way to get information out of private settings and into the public. It’s fundamental to the game theory of the systems that we would…"
+        }
+      ],
+      "brief": "The article reports that new Polymarket accounts tripled their buying share before President Trump's announcement of US strikes on Cuba. This happened despite no whale trading activity being detected beforehand. The analysis shows brand-new account buys accounted for 32.5% of total YES buyers, significantly higher than usual levels during war rumors but lower after the strike news. The main point is that new accounts took advantage of uncertainty around a potential US military action to bet on Cuba strikes with significant amounts. However, this behavior could be due to market noise rather than genuine interest in the event itself.",
+      "model": "qwen-local-free",
+      "basis": "article"
+    },
+    {
+      "id": 51092981,
+      "title": "What will enter the public domain in 2027?",
+      "url": "https://publicdomainreview.org/features/entering-the-public-domain/2027/",
+      "domain": "publicdomainreview.org",
+      "topic": "Other",
+      "points": 240,
+      "comments": 63,
+      "highlights": [
+        {
+          "id": 51095012,
+          "by": "bentley",
+          "text": "I’m interested in The 26 Martyrs of Japan , a Japanese silent film released in 1931 based on the crucifixion in Nagasaki of twenty Japanese Christians and six foreign missionaries by Toyotomi Hideyoshi’s government in 1597."
+        },
+        {
+          "id": 51094254,
+          "by": "orbiting",
+          "text": "Wait. Agatha Christie died in 1976, so her works will only enter PD in countries with 50 years of protection? So free in China, but not in Europe?"
+        },
+        {
+          "id": 51095756,
+          "by": "slig",
+          "text": "Looking forward to adding Tarrasch's The Game of Chess, Eugene Znosko-Borovsky's How Not to Play Chess, and other classics to https://www.chessage.com/books ASAP."
+        }
+      ],
+      "brief": "The article discusses what will become available under the public domain on January 1st, 2027. It outlines three categories of works: those published in 1931 for the United States; people who died in 1956 with a copyright term of \"life plus 70 years\"; and people who died in 1976 with a term of \"life plus 50 years\". Each category has its own unique set of works entering the public domain. The mechanism involves counting down to January 1st, revealing more information on each new entrant across social channels. However, only one window can be opened per day due to copyright laws varying globally.",
+      "model": "qwen-local-free",
+      "basis": "article"
+    }
+  ]
+}

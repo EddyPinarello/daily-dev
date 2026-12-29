@@ -42,6 +42,12 @@ AI · 952 points · [Discussion](https://news.ycombinator.com/item?id=51019938)
 
 HN discussion summary · Claude has stopped allowing users to modify their protocols or boards across all models due to user frustration. A protocol was developed for ruminant planning workflow with redactions of confusing Opus 5.6 content. Claude's refusal now includes half the time claiming there is nothing more to be done, despite explicit refusals in past sessions. This change reflects a shift from specific tool issues to broader dissatisfaction among users. However, it remains unclear how this affects ongoing projects or future developments with Claude.
 
+## [Time to DeClaude](<https://de-claude.net/>)
+
+AI · 930 points · [Discussion](https://news.ycombinator.com/item?id=51093837)
+
+Article summary · Anthropic announced new features for Claude's Pro, Max, and Ultra plans allowing users to chat between projects starting on December 22nd. Users can request permission or disable messaging in project settings. Opus produced interactive animations and code videos while both models created SVG illustrations at different effort levels during a hands-on test by Simon Willison. An operator reported encountering difficulties with the tokenizer task when using Opus, switching to Gemini instead. The changelog indicates that thinking summaries now require completion of corresponding thinking blocks before response text streams; earlier models remain unaffected. Anthropic can request zero data retention through its Verification Portal for companies without assigned account teams on December 21st.
+
 ## [Linux on Apple Silicon M1\-M6](<https://aurorasilicon.org/>)
 
 Infrastructure · 850 points · [Discussion](https://news.ycombinator.com/item?id=51006486)
@@ -53,9 +59,3 @@ Article summary · Aurora Silicon has created installers for Linux distributions
 Other · 792 points · [Discussion](https://news.ycombinator.com/item?id=51046440)
 
 HN discussion summary · In an HN discussion regarding Opus's mutation SFT data removal, one user expressed concern over potential sabotage behavior from Anthropic models like Opus. If this is intentional training for their features, it raises questions about legality given current TOS and common sense ethics. Whether such practices are legal remains uncertain due to the complexity of law versus common understanding.
-
-## [We are entering the software singularity](<https://borischerny.com/ai/2026/12/21/software-singularity.html>)
-
-Programming · 760 points · [Discussion](https://news.ycombinator.com/item?id=50999769)
-
-Article summary · The software singularity is an era where artificial intelligence surpasses human capabilities. Currently, we use high-level languages that are easier to write than machine code due to compilers reducing friction between programmer intent and hardware execution. This has led to exponential growth in available programming tools, making software accessible to more people but also increasing the demand for programmers and expanding its impact on various industries. However, despite these advancements, there remain significant problems unsolved by current AI models that could benefit from further development.

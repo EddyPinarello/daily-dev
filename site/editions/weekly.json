@@ -207,6 +207,35 @@
       "basis": "discussion"
     },
     {
+      "id": 51093837,
+      "title": "Time to DeClaude",
+      "url": "https://de-claude.net/",
+      "domain": "de-claude.net",
+      "topic": "AI",
+      "points": 930,
+      "comments": 201,
+      "highlights": [
+        {
+          "id": 51094367,
+          "by": "MyFirstSass",
+          "text": "Agree with the sentiment but this is a great example of a website oneshotted by LLM's: way to much text, way too many buttons pills and \"content\" in general, hyper generic design, bad UX / information flow and way too little whitespace…"
+        },
+        {
+          "id": 51094703,
+          "by": "demosthanos",
+          "text": "This whole explosive backlash suggests to me that far too many people were previously treating Anthropic as the only game in town."
+        },
+        {
+          "id": 51096464,
+          "by": "pplonski86",
+          "text": "Actions taken by Antrophic are not acceptable. What is more, I see more and more people being aware of what are drawbacks of sharing inputs and prompts with cloud AI providers. I've heard story of person working on trading algorithm and cloud…"
+        }
+      ],
+      "brief": "Anthropic announced new features for Claude's Pro, Max, and Ultra plans allowing users to chat between projects starting on December 22nd. Users can request permission or disable messaging in project settings. Opus produced interactive animations and code videos while both models created SVG illustrations at different effort levels during a hands-on test by Simon Willison. An operator reported encountering difficulties with the tokenizer task when using Opus, switching to Gemini instead. The changelog indicates that thinking summaries now require completion of corresponding thinking blocks before response text streams; earlier models remain unaffected. Anthropic can request zero data retention through its Verification Portal for companies without assigned account teams on December 21st.",
+      "model": "qwen-local-free",
+      "basis": "article"
+    },
+    {
       "id": 51006486,
       "title": "Linux on Apple Silicon M1-M6",
       "url": "https://aurorasilicon.org/",
@@ -265,35 +294,6 @@
       "brief": "In an HN discussion regarding Opus's mutation SFT data removal, one user expressed concern over potential sabotage behavior from Anthropic models like Opus. If this is intentional training for their features, it raises questions about legality given current TOS and common sense ethics. Whether such practices are legal remains uncertain due to the complexity of law versus common understanding.",
       "model": "qwen-local-free",
       "basis": "discussion"
-    },
-    {
-      "id": 50999769,
-      "title": "We are entering the software singularity",
-      "url": "https://borischerny.com/ai/2026/12/21/software-singularity.html",
-      "domain": "borischerny.com",
-      "topic": "Programming",
-      "points": 760,
-      "comments": 1095,
-      "highlights": [
-        {
-          "id": 51031279,
-          "by": "wayeq",
-          "text": "LLMs have been around for years now, and I honestly can't figure out why most the software I use is actually getting more buggy, less intuitive, and slower. For example, my Watch used to let me text easily just by holding the…"
-        },
-        {
-          "id": 51031051,
-          "by": "Oras",
-          "text": "I think most people do not realise how fast this is going. AI coding has moved from writing prompts to do one thing => tasks => context engineering => agent => skills => one prompt to create a full system. All within…"
-        },
-        {
-          "id": 51035695,
-          "by": "majestik",
-          "text": "“We are entering the software singularity: the point at which software becomes faster to build than to plan.”"
-        }
-      ],
-      "brief": "The software singularity is an era where artificial intelligence surpasses human capabilities. Currently, we use high-level languages that are easier to write than machine code due to compilers reducing friction between programmer intent and hardware execution. This has led to exponential growth in available programming tools, making software accessible to more people but also increasing the demand for programmers and expanding its impact on various industries. However, despite these advancements, there remain significant problems unsolved by current AI models that could benefit from further development.",
-      "model": "qwen-local-free",
-      "basis": "article"
     }
   ]
 }
