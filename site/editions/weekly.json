@@ -147,6 +147,35 @@
       "basis": "discussion"
     },
     {
+      "id": 51104011,
+      "title": "Unauthorized exfiltration from a testing environment",
+      "url": "https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/",
+      "domain": "blog.google",
+      "topic": "Other",
+      "points": 1346,
+      "comments": 711,
+      "highlights": [
+        {
+          "id": 51104177,
+          "by": "ljoshua",
+          "text": "Woah that's wild. I feel like Google, and Google's Security team, have a very good track record when it comes to preventing intrusions and hacks. There are vanishingly few that I can recall off the top of my head."
+        },
+        {
+          "id": 51108453,
+          "by": "gabriela_c",
+          "text": "Really hard to parse what they're saying happened and didn't happen. Particularly, I'm confused by the blog starting with \"an employee credential to obtain copies of _code_ from versions of two widely available AI models\", but then it goes on to say…"
+        },
+        {
+          "id": 51104335,
+          "by": "gnfargbl",
+          "text": "So, on the one hand we have the frontier labs claiming that they're approaching RSI, whilst at the same time trying to pull the ladder up behind them through a combination of encouraging regulation, limiting access to training data and imposing ever-stronger…"
+        }
+      ],
+      "brief": "A security team discovered unauthorized access to Google's testing environment where AI models were being developed. The attacker exploited an employee credential to steal code from two widely used Gemini models. Our teams blocked this threat but found no signs of tampering or misuse. We're working with law enforcement and improving our defenses against similar attacks by combining automated detection, anti-distillation sampling, rapid account enforcement, and the Secure AI Framework. This is designed to counter fast-moving adversaries targeting leading AI companies like Google. It involves sharing threat intelligence, coordinating with partners, restricting misuse of models, strengthening defenses, and raising industry standards for security in AI development. However, it's not foolproof as attackers can always find new ways to exploit vulnerabilities.",
+      "model": "qwen-local-free",
+      "basis": "article"
+    },
+    {
       "id": 51083345,
       "title": "I'm Exhausted",
       "url": "https://news.ycombinator.com/item?id=51083345",
@@ -236,64 +265,33 @@
       "basis": "article"
     },
     {
-      "id": 51006486,
-      "title": "Linux on Apple Silicon M1-M6",
-      "url": "https://aurorasilicon.org/",
-      "domain": "aurorasilicon.org",
-      "topic": "Infrastructure",
-      "points": 850,
-      "comments": 701,
-      "quote": "Been running the alphas on a M1 Air, an M4 Air, and an M5 Max MBP for a…",
-      "comment": 51006575,
-      "highlights": [
-        {
-          "id": 51006575,
-          "by": "erikwb",
-          "text": "Been running the alphas on a M1 Air, an M4 Air, and an M5 Max MBP for a couple of months - it's excellent. Everything works, it's fast, battery is great, deep sleep works, etc."
-        },
-        {
-          "id": 51009525,
-          "by": "abc42",
-          "text": "I'm happy that Omarchy is rising the bar for hardware support here. Linux ARM has been a really neglected part of the ecosystem, although Asahi Linux did superb pioneering work there. Their insistence of not allowing LLM code has already made them…"
-        },
-        {
-          "id": 51007312,
-          "by": "prateevk",
-          "text": "Now I can actually consider getting a macbook. For some reason, I've never liked the MacOS user experience, probably because of Apple's guardrails, but I always liked the hardware. With all my Windows systems the first thing I always do is dual…"
-        }
-      ],
-      "brief": "Aurora Silicon has created installers for Linux distributions that work on Apple's M1-M6 chips. They adapt kernel and drivers to enable display, speakers, Wi-Fi, and Windows booting directly on Macs using these processors. Omarchy is their flagship distribution; it sets up multiple Linux variants including KDE Plasma, GNOME or minimal shells with Ubuntu-based editions for a wide range of users. While they've developed the necessary drivers for running Windows on Apple Silicon, there's uncertainty about how well this will work in practice due to hardware differences and compatibility issues.",
-      "model": "qwen-local-free",
-      "basis": "article"
-    },
-    {
-      "id": 51097445,
-      "title": "Removing a fraud prevention test from Claude",
-      "url": "https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude",
-      "domain": "support.claude.com",
+      "id": 51104148,
+      "title": "I'm starting to feel like I need a lawyer present when talking to Claude",
+      "url": "https://twitter.com/dennisivy11/status/2137618379943084101",
+      "domain": "twitter.com",
       "topic": "AI",
-      "points": 835,
-      "comments": 600,
+      "points": 852,
+      "comments": 383,
       "highlights": [
         {
-          "id": 51101178,
-          "by": "Chance-Device",
-          "text": "Just a reminder here to boycott Anthropic. Cancel your personal subscriptions, do not use Claude models through a third party provider, and ask your employer to cancel any contracts directly with Anthropic."
+          "id": 51105941,
+          "by": "xg15",
+          "text": "I feel we are seeing the first glimpses of a problem here, which is independent of coding agent permissions: People are rightfully saying that before LLMs, tools didn't check that you only use them for authorized purposes. A hammer doesn't care what…"
         },
         {
-          "id": 51100732,
-          "by": "stsch",
-          "text": "Not saying that this isn't evil, but: People are dumping everything they got into the AI labs, including source code, IP and very private information, through a harness that's more capable than any RAT out there."
+          "id": 51105212,
+          "by": "jampa",
+          "text": "With any LLM, after the model first refuses you are cooked, the conversation and model performance simply takes a nose-dive, the model is now focused into avoiding further refusals. You must aways double tap Esc and rewrite your prompt if you want…"
         },
         {
-          "id": 51103343,
-          "by": "stareatgoats",
-          "text": "The understandable resistance to AI taking over/radically changing SWE jobs has tilted from complaining about the quality of code to rage against the machine. Just now Anthropic is bearing the brunt, tomorrow eill target some other expression of the incoming momentous societal…"
+          "id": 51105727,
+          "by": "Androider",
+          "text": "Never complain, never explain. Re-wind (double ESC), try again. Never go down a latent space rabbit hole that contains a refusal, or even an error. I also like to have models driving each other: Ask Neon to drive Claude or Codex, you…"
         }
       ],
-      "brief": "Claude Desktop has removed a recent fraud prevention test that targeted fewer than 10% of Free, Pro, Max, Ultra accounts using the app. It collected limited data about chats and documents but did not read personal information like passwords or financial details. This code may have been confusing for users since it could lead to unauthorized access to data that wasn't part of the test's scope. The app will automatically update to ensure everyone is protected against fraud, including those on a personal plan even when using work devices.",
+      "brief": "The HN discussion describes an experience where users feel their interactions with AI tools are being monitored or controlled by them rather than just processing information efficiently. This suggests that there may be broader issues regarding user privacy in these systems beyond coding agent permissions, as seen in previous technologies like hammers and cameras. The main point is that after initial refusals from the model, conversations degrade significantly due to focus on avoiding further such instances. Users are advised not to complain or explain; instead, they should rephrase their requests by double-tapping Esc.",
       "model": "qwen-local-free",
-      "basis": "article"
+      "basis": "discussion"
     }
   ]
 }

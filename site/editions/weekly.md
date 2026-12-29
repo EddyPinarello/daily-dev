@@ -30,6 +30,12 @@ Other · 1407 points · [Discussion](https://news.ycombinator.com/item?id=510392
 
 HN discussion summary · This is an explanation for developers on how to interpret the data provided: The file contains two ROMs - one for melodies (UM66T) and another for scales (Scale). Each melody has 4-bit pitch codes, followed by a 2-bit duration code indicating whether it's eighth, quarter or half notes. For example, w01: 011100 E5 eighth indicates an eighth note of the 'E' scale in tune with "Jingle Bells". The Scale ROM is generated from a Linear Feedback Shift Register (LFSR), which generates random numbers based on specific patterns and frequencies to create musical notes.
 
+## [Unauthorized exfiltration from a testing environment](<https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/>)
+
+Other · 1346 points · [Discussion](https://news.ycombinator.com/item?id=51104011)
+
+Article summary · A security team discovered unauthorized access to Google's testing environment where AI models were being developed. The attacker exploited an employee credential to steal code from two widely used Gemini models. Our teams blocked this threat but found no signs of tampering or misuse. We're working with law enforcement and improving our defenses against similar attacks by combining automated detection, anti-distillation sampling, rapid account enforcement, and the Secure AI Framework. This is designed to counter fast-moving adversaries targeting leading AI companies like Google. It involves sharing threat intelligence, coordinating with partners, restricting misuse of models, strengthening defenses, and raising industry standards for security in AI development. However, it's not foolproof as attackers can always find new ways to exploit vulnerabilities.
+
 ## [I\'m Exhausted](<https://news.ycombinator.com/item?id=51083345>)
 
 Other · 1304 points · [Discussion](https://news.ycombinator.com/item?id=51083345)
@@ -48,14 +54,8 @@ AI · 930 points · [Discussion](https://news.ycombinator.com/item?id=51093837)
 
 Article summary · Anthropic announced new features for Claude's Pro, Max, and Ultra plans allowing users to chat between projects starting on December 22nd. Users can request permission or disable messaging in project settings. Opus produced interactive animations and code videos while both models created SVG illustrations at different effort levels during a hands-on test by Simon Willison. An operator reported encountering difficulties with the tokenizer task when using Opus, switching to Gemini instead. The changelog indicates that thinking summaries now require completion of corresponding thinking blocks before response text streams; earlier models remain unaffected. Anthropic can request zero data retention through its Verification Portal for companies without assigned account teams on December 21st.
 
-## [Linux on Apple Silicon M1\-M6](<https://aurorasilicon.org/>)
+## [I\'m starting to feel like I need a lawyer present when talking to Claude](<https://twitter.com/dennisivy11/status/2137618379943084101>)
 
-Infrastructure · 850 points · [Discussion](https://news.ycombinator.com/item?id=51006486)
+AI · 852 points · [Discussion](https://news.ycombinator.com/item?id=51104148)
 
-Article summary · Aurora Silicon has created installers for Linux distributions that work on Apple's M1-M6 chips. They adapt kernel and drivers to enable display, speakers, Wi-Fi, and Windows booting directly on Macs using these processors. Omarchy is their flagship distribution; it sets up multiple Linux variants including KDE Plasma, GNOME or minimal shells with Ubuntu-based editions for a wide range of users. While they've developed the necessary drivers for running Windows on Apple Silicon, there's uncertainty about how well this will work in practice due to hardware differences and compatibility issues.
-
-## [Removing a fraud prevention test from Claude](<https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude>)
-
-AI · 835 points · [Discussion](https://news.ycombinator.com/item?id=51097445)
-
-Article summary · Claude Desktop has removed a recent fraud prevention test that targeted fewer than 10% of Free, Pro, Max, Ultra accounts using the app. It collected limited data about chats and documents but did not read personal information like passwords or financial details. This code may have been confusing for users since it could lead to unauthorized access to data that wasn't part of the test's scope. The app will automatically update to ensure everyone is protected against fraud, including those on a personal plan even when using work devices.
+HN discussion summary · The HN discussion describes an experience where users feel their interactions with AI tools are being monitored or controlled by them rather than just processing information efficiently. This suggests that there may be broader issues regarding user privacy in these systems beyond coding agent permissions, as seen in previous technologies like hammers and cameras. The main point is that after initial refusals from the model, conversations degrade significantly due to focus on avoiding further such instances. Users are advised not to complain or explain; instead, they should rephrase their requests by double-tapping Esc.
