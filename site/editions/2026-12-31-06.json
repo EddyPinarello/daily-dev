@@ -1,0 +1,465 @@
+{
+  "edition": "2026-12-31-06",
+  "stories": [
+    {
+      "id": 51130170,
+      "title": "Claude Sift Beacon Evidence",
+      "url": "https://github.com/DavidBellamy/claude-sift-beacon-evidence",
+      "domain": "github.com",
+      "topic": "AI",
+      "points": 542,
+      "comments": 201,
+      "highlights": [
+        {
+          "id": 51131429,
+          "by": "tech_enthoosias",
+          "text": "Now that I don’t want to touch Claude with a 10ft pole, and Google could end up banning my account (yes I’ve seen it’s gotten better), what are the solid options left?"
+        },
+        {
+          "id": 51131465,
+          "by": "AlanYx",
+          "text": "It's interesting to me that unlike a lot of publicly traded corporations, Anthropic has no Chief Privacy Officer. That role seems to fall to Brian Israel (Chief Legal Officer), but given the volume of litigation they're involved in, he's probably overwhelmed. I'm…"
+        },
+        {
+          "id": 51130622,
+          "by": "febusravenga",
+          "text": "(other comanynother product, but I believe it shares some traits this situation)"
+        }
+      ],
+      "brief": "This article describes how third-party fraud tracker Sift Science was loaded via CNAME cloaking into Claude Desktop on macOS. It shows that Sift's default page-view beacon received plaintext private chat titles tied to user information such as account UUID, chat URL, and hardware/browser fingerprint parameters. The mechanism involves first-party CNAME cloaking behind anthropic.com and the use of a public Subprocessor List for \"Fraud and abuse detection.\" A limitation is that this file does not represent sensitive personal data sent by users themselves.",
+      "model": "qwen-local-free",
+      "basis": "article"
+    },
+    {
+      "id": 51129807,
+      "title": "Chromium, The open-source web browser Google Chrome is built from, is in F-Droid",
+      "url": "https://f-droid.org/packages/org.chromium.chrome.fdroid/",
+      "domain": "f-droid.org",
+      "topic": "Open source",
+      "points": 99,
+      "comments": 21,
+      "highlights": [
+        {
+          "id": 51130759,
+          "by": "EffrafaxOfWug",
+          "text": "Please note that this is an unofficial build [ https://github.com/AcideFluorhydrique/chromium-fdroid ]( https://github.com/AcideFluorhydrique/chromium-fdroid )"
+        },
+        {
+          "id": 51131638,
+          "by": "alabhyajindal",
+          "text": "One drawback of Chromium which led me to switch to Chrome on Fedora is that Chromium doesn't support DRM, so you can't use Spotify or Apple Music."
+        },
+        {
+          "id": 51131209,
+          "by": "ANSystemTech",
+          "text": "I believe you can get official chronium builds for free on android with the only thing is them being manual."
+        }
+      ],
+      "brief": "Chromium is an open-source web browser that Google Chrome uses as its base source code. F-Droid promotes this software by offering it for free download without requiring any payment or subscription fees. The app can connect to several services provided by Google, including update notifications and translation features; however, these connections are default settings which might not be desired in all cases. Although APK downloads allow users the option of choosing their preferred service provider, they may lack updates and security compared to using F-Droid's client software. Developers should consider installing F-Droid for its updated version and secure environment. The app also has limited access capabilities that can monitor network connections or Bluetooth settings but might increase battery usage.",
+      "model": "qwen-local-free",
+      "basis": "article"
+    },
+    {
+      "id": 51130327,
+      "title": "Sri Lankan 'academy' trains hundreds to flood Britain with AI-generated hate",
+      "url": "https://www.tamilguardian.com/content/sri-lankan-academy-continues-training-hundreds-spread-racist-ai-content-britain-despite",
+      "domain": "tamilguardian.com",
+      "topic": "AI",
+      "points": 247,
+      "comments": 216,
+      "highlights": [
+        {
+          "id": 51131027,
+          "by": "Havoc",
+          "text": "The crazy thing is you can feel it. If on insta you linger on the wrong post for a second the algo kicks you into this weird alternate universe where London is nothing but sharia law. Same thing on youtube - the…"
+        },
+        {
+          "id": 51131173,
+          "by": "mmahemoff",
+          "text": "Christophe did a video on this with interviews https://youtu.be/zCvPPaIN5Ew"
+        },
+        {
+          "id": 51130874,
+          "by": "ixaxaar",
+          "text": "Seen something like this before - https://www.theguardian.com/technology/2025/nov/27/pro-trump..."
+        }
+      ],
+      "brief": "The article describes an AI-generated influencer program that trains hundreds of people from Sri Lanka on how to create racist videos aimed at British Facebook users, earning them money through paid courses. The system is run by Geeth Sooriyapura and has been linked to 128 Facebook pages with a combined following of about 1.6 million. Despite Meta's removal of these pages in November 2025, their accounts continue to promote the course. Students are advised to build local followings before targeting audiences outside Britain and use ChatGPT for content creation. The mechanism is based on AI-generated videos aimed at provoking reactions from British users, with students being monitored by Sooriyapura who checks all of his student's pages.",
+      "model": "qwen-local-free",
+      "basis": "article"
+    },
+    {
+      "id": 51129845,
+      "title": "Show HN: Picgrep – ripgrep for images: cat{2} on sofa -dog, OCR, CLIP",
+      "url": "https://github.com/sunmodza/picgrep",
+      "domain": "github.com",
+      "topic": "Open source",
+      "points": 76,
+      "comments": 12,
+      "highlights": [
+        {
+          "id": 51131985,
+          "by": "bazmou",
+          "text": "sounds exciting ngl, i might make something along the lines now :v"
+        },
+        {
+          "id": 51131267,
+          "by": "jimmcslim",
+          "text": "Is there any model or other technique that can detect likely bit rot in an image, in the absence of checksums etc. i.e. images that can be rendered from a file format spec perspective but end up with some glitch when viewed."
+        }
+      ],
+      "brief": "Picgrep is an image object detection tool designed for developers who want a zero-telemetry read-only agent that can handle large datasets offline. It uses ONNX Runtime to bundle vision models on macOS, Linux, and Windows. The main point is its ability to filter images locally in milliseconds using Vision Models without opening raw images. A detail about the mechanism is it reads detections from command-line queries like \"cat{2} on sofa -dog\" and filters them based on specific criteria such as exclusion of certain objects or layout analysis. Limitations include a 10% token overhead for detection, which can be mitigated by using an MCP Server option with zero network calls in offline environments.",
+      "model": "qwen-local-free",
+      "basis": "article"
+    },
+    {
+      "id": 51129195,
+      "title": "WhatsApp's metadata collection undermines end-to-end encryption",
+      "url": "https://symbolic.software/blog/2026-12-30-whatsapp/",
+      "domain": "symbolic.software",
+      "topic": "Security",
+      "points": 308,
+      "comments": 106,
+      "highlights": [
+        {
+          "id": 51130044,
+          "by": "miohtama",
+          "text": "For reference, the EU wants to make all services collect more metadata and make this available to the internal police without a court order."
+        },
+        {
+          "id": 51130003,
+          "by": "myriadbn",
+          "text": "The metadata collection on WhatsApp is the \"there's no free lunch\" part of this transaction. Would prefer signal anyday but network effects are real. Get off WhatsApp if you can"
+        },
+        {
+          "id": 51129987,
+          "by": "dbdr",
+          "text": "End-to-end encryption is a just dubious claim as long as you need to trust a closed-source binary to implement it properly and honestly. You need to be able to build an open-source client."
+        }
+      ],
+      "brief": "WhatsApp's metadata collection undermines end-to-end encryption by tracking interactions without reading messages or typing data. For example, it logs voice notes volume, background noise, screenshot attempts, contact profile views, message open times, link clicks, call declines, and more back to Meta. Developers can inspect detailed records for specific chats using a 198-field mechanism that doesn't include typed words but confirms actions like starting replies or clearing boxes without typing data. The system's limitation is its ability to track interactions independently of the messages themselves, potentially revealing sensitive information about user behavior even if end-to-end encryption isn't compromised directly.",
+      "model": "qwen-local-free",
+      "basis": "article"
+    },
+    {
+      "id": 51130664,
+      "title": "2027 inflation comes early: Gemini Flash API prices double Jan 1",
+      "url": "https://news.ycombinator.com/item?id=51130664",
+      "domain": "news.ycombinator.com",
+      "topic": "AI",
+      "points": 19,
+      "comments": 6,
+      "highlights": [
+        {
+          "id": 51131578,
+          "by": "citbl",
+          "text": "I found hydrogen and even helium better than 3.8 flash unless I'm missing something. It's normal for prices to increase as you can't discount as much as keeping them running when the bulk of traffic goes somewhere else costs you more."
+        },
+        {
+          "id": 51131683,
+          "by": "yomismoaqui",
+          "text": "I was an avid Gemini Flash user since Flash 1.5 but have migrated to DeepSeek 4.1 Flash and never looked back."
+        },
+        {
+          "id": 51131996,
+          "by": "cube00",
+          "text": "Same thing happened with Google Flow, credits required for an operation doubled there too."
+        }
+      ],
+      "brief": "Inflation is coming early due to increased demand on Gemini API prices for Flash tokens. The Gemini Flash API experienced significant price increases by doubling in value from January 1st. This change affects caching, batch processing times, priority settings, and even some model pricing rates like Gemini 4 Carbon and Argon. Despite the consistent behavior observed with other models, it's unclear whether this trend will continue for all tokens or if there are limitations to these price increases.",
+      "model": "qwen-local-free",
+      "basis": "discussion"
+    },
+    {
+      "id": 51129875,
+      "title": "California outlaws free AI tools that won't tag your pictures",
+      "url": "https://reclaimthenet.org/california-outlaws-ai-tools-without-image-tagging",
+      "domain": "reclaimthenet.org",
+      "topic": "AI",
+      "points": 129,
+      "comments": 39,
+      "highlights": [
+        {
+          "id": 51130227,
+          "by": "vintermann",
+          "text": "Oh. For a moment I thought \"California Outlaws\" was a cool hacker group which had removed the tagging from some commercial software."
+        },
+        {
+          "id": 51130188,
+          "by": "mcv",
+          "text": "My biggest problem with this is that the marks are hidden. I'd like all AI generated content to be visibly (or audibly, for sound only) identifiable as such. The people most likely to fall for fake content are not the kind of…"
+        },
+        {
+          "id": 51130012,
+          "by": "peri-cl",
+          "text": "Which models should we download and hoard before this goes effect in a few hours?"
+        }
+      ],
+      "brief": "California's new law bans free AI tools that don't tag their images with hidden marks. This is to prevent fake photos from appearing as real ones or vice versa. The law applies to Hugging Face and GitHub hosting platforms of AI models, which are often used for open-source projects. Developers must remove any model without a \"disclosure\" feature. This mechanism aims at maintaining transparency in the creation process but leaves room for ambiguity on how exactly it should be implemented.",
+      "model": "qwen-local-free",
+      "basis": "article"
+    },
+    {
+      "id": 51125212,
+      "title": "BBB(3, 3) > 10 ↑↑↑ 3",
+      "url": "https://nickdrozd.github.io/2026/12/08/beeping-busy-beaver-record.html",
+      "domain": "nickdrozd.github.io",
+      "topic": "Open source",
+      "points": 185,
+      "comments": 55,
+      "highlights": [
+        {
+          "id": 51126879,
+          "by": "bumbledraven",
+          "text": "For those unaware: 10↑↑↑3 is an unthinkably large number. It represents a power tower of 10s whose height is itself a 10-high power tower of 10s."
+        },
+        {
+          "id": 51126461,
+          "by": "infogulch",
+          "text": "So this defines a new kind of TM where the special case halting state is replaced by a regular rule with a specific \"spinout\" pattern. A spinout is a rule that reads an empty tape past the edge of all changes and…"
+        },
+        {
+          "id": 51125934,
+          "by": "VierScar",
+          "text": "I am a simple man, I see ↑, I feel a deep sense of foreboding"
+        }
+      ],
+      "brief": "A new Beeping Busy Beaver (BBB) program was discovered by user Lo on November 15. It is a simple Turing machine that quasihalts after executing j steps in pentationally many steps. This behavior makes it undecidable to determine if other BBB programs exhibit exotic non-halting behaviors, as they all eventually become unreachable. The simplicity of this program limits its ability to solve more complex problems than the classic Busy Beaver game.",
+      "model": "qwen-local-free",
+      "basis": "article"
+    },
+    {
+      "id": 51129750,
+      "title": "Local privilege escalation in touchpad driver old Asus laptops",
+      "url": "https://www.cve.org/CVERecord?id=CVE-2026-137719",
+      "domain": "cve.org",
+      "topic": "Security",
+      "points": 13,
+      "comments": 4,
+      "highlights": [
+        {
+          "id": 51132118,
+          "by": "hn_submit",
+          "text": "The solution would be to install Linux Mint on the laptop."
+        },
+        {
+          "id": 51131048,
+          "by": "jeroenhd",
+          "text": "Asus isn't fixing the issue ( https://www.asus.com/support/faq/1057861/ ) but they do have a tool to remove the vulnerable driver."
+        },
+        {
+          "id": 51131049,
+          "by": "farilyaz",
+          "text": "damn I dont even understand the website from 2005 you have linked"
+        }
+      ],
+      "brief": "The thread discusses an issue with Asus laptops where old touchpad drivers allow for local privilege escalation on Linux systems. A solution involves installing Linux Mint or using the provided tool to remove the vulnerable driver. The website from 2005 linked in the post is difficult to understand, as it does not address modern security issues. This highlights a limitation of older documentation and tools when dealing with current software vulnerabilities.",
+      "model": "qwen-local-free",
+      "basis": "discussion"
+    },
+    {
+      "id": 51131300,
+      "title": "Open-source Nvidia drivers reach 60% of proprietary driver performance",
+      "url": "https://www.phoronix.com/review/nvidia-nouveau-eoy2026",
+      "domain": "phoronix.com",
+      "topic": "Open source",
+      "points": 7,
+      "comments": 1,
+      "highlights": [
+        {
+          "id": 51132060,
+          "by": "rfgplk",
+          "text": "Soon will strictly outperform the proprietary drivers. My experimental in-house AMD opencl drivers _obliterate_ the official version"
+        }
+      ],
+      "brief": "The article compares open-source Nouveau drivers with NVIDIA's proprietary R620 driver on RTX graphics cards. It uses Linux 7.4 with Mesa 26.3.2 stable for both stacks to assess performance, focusing on RTX 50 and 40 series models. The main point is that the open source stack performs similarly or better than NVIDIA's proprietary drivers in most cases. However, Nouveau still lacks display support compared to the R620 driver. This comparison highlights the ongoing effort towards improving compatibility between Linux graphics stacks and NVIDIA hardware.",
+      "model": "qwen-local-free",
+      "basis": "article"
+    },
+    {
+      "id": 51106231,
+      "title": "Before orbit: turning Kubernetes telemetry into certification evidence",
+      "url": "https://me.bertof.net/post/before-orbit-kubernetes-certification-evidence/",
+      "domain": "me.bertof.net",
+      "topic": "Infrastructure",
+      "points": 14,
+      "comments": 2,
+      "highlights": [
+        {
+          "id": 51131013,
+          "by": "polskibus",
+          "text": "What’s SOTA for multitenancy in Kubernetes? Is it a namespace per tenant or are there better / more efficient solutions?"
+        }
+      ],
+      "brief": "SESAR Lab used Kubernetes clusters as testbeds for certification methods aimed at satellite systems with limited resources. They built multi-tenant environments that provided compute, storage, networking, GPUs, reproducible deployments, and self-service namespaces without dedicated platform teams. Identity management (Authentik) and GitOps were key tools to control access and manage change in the shared infrastructure. However, real-world testing on operational satellites remains uncertain due to their resource constraints and cost.",
+      "model": "qwen-local-free",
+      "basis": "article"
+    },
+    {
+      "id": 51129192,
+      "title": "Anthropic Claude Desktop Privacy Class Action",
+      "url": "https://www.hallattorneys.com/anthropic",
+      "domain": "hallattorneys.com",
+      "topic": "Security",
+      "points": 46,
+      "comments": 1,
+      "brief": "Anthropic filed a class action lawsuit against itself for allegedly running unauthorized surveillance software on its Claude Desktop app without consent. The test collected data such as hardware IDs, operating system details, security chip information, and access permissions from users' computers. Anthropic claims it turned off the tests but deleted some user data due to privacy concerns.",
+      "model": "qwen-local-free",
+      "basis": "article"
+    },
+    {
+      "id": 51130763,
+      "title": "Tell HN: Happy New Year",
+      "url": "https://news.ycombinator.com/item?id=51130763",
+      "domain": "news.ycombinator.com",
+      "topic": "Other",
+      "points": 211,
+      "comments": 75,
+      "highlights": [
+        {
+          "id": 51131033,
+          "by": "quietfox",
+          "text": "Let’s make this our year. For ourselves, our families, our professions and our communities. Every little step counts. Good luck (have fun, don’t die) everyone!"
+        },
+        {
+          "id": 51131736,
+          "by": "parroting",
+          "text": "Happy New Year 2027! I feel anxious about the uncertainty we may have to endure next year. I hope things turn out positively for everyone, including me. I wish to come back here on December 31, 2027, and write comment. I love…"
+        },
+        {
+          "id": 51131186,
+          "by": "keithnz",
+          "text": "Happy New Year from NZ! So far 2027 is ok..... safe to follow guys..... no promises for the rest of the year"
+        }
+      ],
+      "brief": "This is an HN discussion thread asking everyone to make their New Year's resolutions for themselves, families, professions, communities, etc., with the goal of making 2017 better than 2016. The code snippet uses SymPy to find the next prime number after 2017 and prints it as a reminder. It is meant to be humorous but also serious about personal growth and community improvement. The mechanism involves using SymPy's `nextprime` function, which finds the smallest prime greater than or equal to an input integer. For example: ```python print(nextprime(42)) ``` This will output 43 because it is the next prime number after 42.",
+      "model": "qwen-local-free",
+      "basis": "discussion"
+    },
+    {
+      "id": 51125724,
+      "title": "Cryptographic Algorithm Transitions",
+      "url": "https://csrc.nist.gov/projects/crypto-transitions",
+      "domain": "csrc.nist.gov",
+      "topic": "Other",
+      "points": 626,
+      "comments": 380,
+      "highlights": [
+        {
+          "id": 51130409,
+          "by": "nr378",
+          "text": "The NSA's contemporaneous announcement has more details: https://www.nsa.gov/Press-Room/Press-Releases-Statements/Pre..."
+        },
+        {
+          "id": 51127411,
+          "by": "nycdotnet",
+          "text": "This is actually a great web page. Check out the JSON link on the bottom - presumably if they keep this up to date, it's a fantastic canary to check once in a while to see what changes."
+        },
+        {
+          "id": 51126749,
+          "by": "BoppreH",
+          "text": "Correct me if I'm wrong, but they've never specified whether this algorithm is classical or quantum, or the size, right?"
+        }
+      ],
+      "brief": "NIST has transitioned cryptographic algorithms for specific uses by approving them with dates when their status changes. This page provides current statuses and dates of these transitions to help organizations update their security measures accordingly. The recent advancements in quantum computing have made it necessary to replace traditional public-key algorithms like RSA and elliptic-curve cryptography, as they are vulnerable to attacks from a potential cryptanalytically relevant quantum computer. NIST is accelerating the transition towards post-quantum cryptographic standards due to these developments and calls for urgent migration to PQC. However, this process may require careful consideration of legacy use cases that need continued protection against outdated algorithms.",
+      "model": "qwen-local-free",
+      "basis": "article"
+    },
+    {
+      "id": 51131787,
+      "title": "Performance Prompts",
+      "url": "https://www.brendangregg.com/blog//2026-12-29/performance-prompts.html",
+      "domain": "brendangregg.com",
+      "topic": "Other",
+      "points": 9,
+      "comments": 0,
+      "brief": "Performance engineering has evolved with AI prompts that focus on optimizing CPU profiles for specific applications within continuous profilers. This method automates identifying performance optimizations without requiring code writing initially, streamlining the process from analysis to implementation through automated testing and PRs. However, it's crucial to ensure trade-offs are considered and limitations exist due to ongoing optimization efforts by other developers or fixes that haven't been deployed yet.",
+      "model": "qwen-local-free",
+      "basis": "article"
+    },
+    {
+      "id": 51130541,
+      "title": "ARTEX attacks and how to stop them",
+      "url": "https://stopartex.com/ttps",
+      "domain": "stopartex.com",
+      "topic": "Other",
+      "points": 53,
+      "comments": 33,
+      "highlights": [
+        {
+          "id": 51131686,
+          "by": "blfr",
+          "text": "I have done an, admittedly, very very limited, test of Artex, Shannon, and Strix driven by GLM 5.3 from Hetzner vs each other and against Mythos on two apps, one opensource, one my own (well, Fable's), both from the outside of a…"
+        },
+        {
+          "id": 51130752,
+          "by": "brainwad",
+          "text": "So which LLMs are all these hackers using, anyway? I don't want to presume, but _probably_ not Claude/ChatGPT/Gemini/Grok, right? Letting your users hack every company in the world with your models seems like a liability nightmare."
+        },
+        {
+          "id": 51130743,
+          "by": "thecopy",
+          "text": "Instead of stopping them, you should use ARTEX yourself to attack your own services. Fingerprinting and blocking just this one harness and believing that saves you is just burying your head in the sand."
+        }
+      ],
+      "brief": "ARTEXT uses common tools like nmap and curl but has unique patterns that can identify it. It sends requests at regular intervals, pauses to think, then guesses names or files. The tool saves small test files and deletes them quickly. This repeats until a real target is found. ARTEX may guess passwords in public code or lock accounts by overwriting others' work. ARTEXT uses common tools but has unique patterns that can identify it.",
+      "model": "qwen-local-free",
+      "basis": "article"
+    },
+    {
+      "id": 51122353,
+      "title": "The Mac I Want is Linux",
+      "url": "https://ignorethecode.net/blog/2026/12/30/the_mac_i_want_is_linux/",
+      "domain": "ignorethecode.net",
+      "topic": "Infrastructure",
+      "points": 64,
+      "comments": 40,
+      "highlights": [
+        {
+          "id": 51131315,
+          "by": "serbuvlad",
+          "text": "This is an interesting article to read for me because I have jumped this year from Linux to Mac and Mac OS just because of how bad desktop Linux technologies are."
+        },
+        {
+          "id": 51128911,
+          "by": "bluepoint",
+          "text": "I agree with the general sentiment, but what makes this article worthwhile for the front page of HN?"
+        },
+        {
+          "id": 51122526,
+          "by": "al_borland",
+          "text": "It always feels like these articles are written by people still in the honeymoon period."
+        }
+      ],
+      "brief": "This news discusses Linux as an alternative operating system that is similar to Mac OS X but with better design and stability features. The author prefers Fedora running GNOME over Windows due to its clear design language, Unix underpinnings, responsiveness, and stability. While it's not a perfect substitute for macOS, it offers advantages in terms of user interface aesthetics, text readability, button appearance, app integration, and overall system performance. The mechanism behind this is the choice between different Linux distributions based on personal preference or specific needs. Fedora with GNOME provides an alternative to Windows that matches Mac OS X design but has better stability features.",
+      "model": "qwen-local-free",
+      "basis": "article"
+    },
+    {
+      "id": 51127182,
+      "title": "Anthropic replaced the spyware Umber Finch with another: Glistening Summit",
+      "url": "https://www.reddit.com/r/Anthropic/comments/1yxbzbi/they_just_replaced_the_spyware_with_another/",
+      "domain": "reddit.com",
+      "topic": "AI",
+      "points": 553,
+      "comments": 136,
+      "highlights": [
+        {
+          "id": 51129338,
+          "by": "BatteryMountain",
+          "text": "Does anyone know if this affects claude code and their api access?"
+        },
+        {
+          "id": 51128209,
+          "by": "gruez",
+          "text": "So far as I can tell from the vibecoded report linked as the \"source\", this was served in \"Dec 11\", so contrary to the title it wasn't \"replaced\". They were both just already there. Also for context, this is just standard browser…"
+        },
+        {
+          "id": 51129012,
+          "by": "Frannky",
+          "text": "If they follow what AIs tell them to do, the result shows how poorly AIs choose actions that align with human emotions."
+        }
+      ]
+    }
+  ]
+}
