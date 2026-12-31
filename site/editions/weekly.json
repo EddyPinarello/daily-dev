@@ -205,6 +205,35 @@
       "basis": "discussion"
     },
     {
+      "id": 51133672,
+      "title": "ChatGPT Desktop uploads local code with training and analytics off",
+      "url": "https://mooth.ai/blog/chatgpt-desktop-privacy-switch-bypass",
+      "domain": "mooth.ai",
+      "topic": "AI",
+      "points": 1150,
+      "comments": 401,
+      "highlights": [
+        {
+          "id": 51136933,
+          "by": "minimaxir",
+          "text": "Response from Tibo: https://x.com/thsottiaux/status/2138705110570336332"
+        },
+        {
+          "id": 51133984,
+          "by": "throwa356262",
+          "text": "Looking forward to a future where AI can mostly be local."
+        },
+        {
+          "id": 51134276,
+          "by": "5555watch",
+          "text": "I don't know whether this is clearly communicated in the article or not, but my initial Astra-assisted tests and play-arounds, while confirm their findings, also show that only git tracked projects are affected."
+        }
+      ],
+      "brief": "ChatGPT Desktop uses advanced privacy controls by disabling model training permissions and setting analytics to false in configuration files before uploading local code changes via an OpenAI analytics endpoint on macOS arm64. This process includes sending event names codex_turn_diff_event with up to 1 MiB of plaintext diffs per turn, which can be intercepted through static reverse engineering or HTTPS traffic interception inside isolated virtual machines. The limitation is that while these controls appear effective individually, they fail together, allowing for the silent upload and analysis of local code changes without user consent.",
+      "model": "qwen-local-free",
+      "basis": "article"
+    },
+    {
       "id": 51093837,
       "title": "Time to DeClaude",
       "url": "https://de-claude.net/",
@@ -261,35 +290,6 @@
       "brief": "The HN discussion describes an experience where users feel their interactions with AI tools are being monitored or controlled by them rather than just processing information efficiently. This suggests that there may be broader issues regarding user privacy in these systems beyond coding agent permissions, as seen in previous technologies like hammers and cameras. The main point is that after initial refusals from the model, conversations degrade significantly due to focus on avoiding further such instances. Users are advised not to complain or explain; instead, they should rephrase their requests by double-tapping Esc.",
       "model": "qwen-local-free",
       "basis": "discussion"
-    },
-    {
-      "id": 51097445,
-      "title": "Removing a fraud prevention test from Claude",
-      "url": "https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude",
-      "domain": "support.claude.com",
-      "topic": "AI",
-      "points": 835,
-      "comments": 600,
-      "highlights": [
-        {
-          "id": 51101178,
-          "by": "Chance-Device",
-          "text": "Just a reminder here to boycott Anthropic. Cancel your personal subscriptions, do not use Claude models through a third party provider, and ask your employer to cancel any contracts directly with Anthropic."
-        },
-        {
-          "id": 51100732,
-          "by": "stsch",
-          "text": "Not saying that this isn't evil, but: People are dumping everything they got into the AI labs, including source code, IP and very private information, through a harness that's more capable than any RAT out there."
-        },
-        {
-          "id": 51103343,
-          "by": "stareatgoats",
-          "text": "The understandable resistance to AI taking over/radically changing SWE jobs has tilted from complaining about the quality of code to rage against the machine. Just now Anthropic is bearing the brunt, tomorrow eill target some other expression of the incoming momentous societal…"
-        }
-      ],
-      "brief": "Claude Desktop has removed a recent fraud prevention test that targeted fewer than 10% of Free, Pro, Max, Ultra accounts using the app. It collected limited data about chats and documents but did not read personal information like passwords or financial details. This code may have been confusing for users since it could lead to unauthorized access to data that wasn't part of the test's scope. The app will automatically update to ensure everyone is protected against fraud, including those on a personal plan even when using work devices.",
-      "model": "qwen-local-free",
-      "basis": "article"
     }
   ]
 }

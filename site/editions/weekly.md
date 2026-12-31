@@ -42,6 +42,12 @@ Other · 1304 points · [Discussion](https://news.ycombinator.com/item?id=510833
 
 HN discussion summary · The post discusses how developers are feeling overwhelmed by rapid technological advancements that have changed their work habits. The author believes AI is to blame for this new era of remote work where tasks can be completed in seconds instead of hours. However, he points out that while it's efficient, it lacks the natural human interaction and empathy required for effective problem-solving. The mechanism described involves developers relying on AI for advice or solutions quickly, leading to a lack of meaningful interactions with colleagues. This results in decreased productivity because tasks are handled faster than they were previously managed by others.
 
+## [ChatGPT Desktop uploads local code with training and analytics off](<https://mooth.ai/blog/chatgpt-desktop-privacy-switch-bypass>)
+
+AI · 1150 points · [Discussion](https://news.ycombinator.com/item?id=51133672)
+
+Article summary · ChatGPT Desktop uses advanced privacy controls by disabling model training permissions and setting analytics to false in configuration files before uploading local code changes via an OpenAI analytics endpoint on macOS arm64. This process includes sending event names codex\_turn\_diff\_event with up to 1 MiB of plaintext diffs per turn, which can be intercepted through static reverse engineering or HTTPS traffic interception inside isolated virtual machines. The limitation is that while these controls appear effective individually, they fail together, allowing for the silent upload and analysis of local code changes without user consent.
+
 ## [Time to DeClaude](<https://de-claude.net/>)
 
 AI · 930 points · [Discussion](https://news.ycombinator.com/item?id=51093837)
@@ -53,9 +59,3 @@ Article summary · Anthropic announced new features for Claude's Pro, Max, and U
 AI · 852 points · [Discussion](https://news.ycombinator.com/item?id=51104148)
 
 HN discussion summary · The HN discussion describes an experience where users feel their interactions with AI tools are being monitored or controlled by them rather than just processing information efficiently. This suggests that there may be broader issues regarding user privacy in these systems beyond coding agent permissions, as seen in previous technologies like hammers and cameras. The main point is that after initial refusals from the model, conversations degrade significantly due to focus on avoiding further such instances. Users are advised not to complain or explain; instead, they should rephrase their requests by double-tapping Esc.
-
-## [Removing a fraud prevention test from Claude](<https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude>)
-
-AI · 835 points · [Discussion](https://news.ycombinator.com/item?id=51097445)
-
-Article summary · Claude Desktop has removed a recent fraud prevention test that targeted fewer than 10% of Free, Pro, Max, Ultra accounts using the app. It collected limited data about chats and documents but did not read personal information like passwords or financial details. This code may have been confusing for users since it could lead to unauthorized access to data that wasn't part of the test's scope. The app will automatically update to ensure everyone is protected against fraud, including those on a personal plan even when using work devices.
