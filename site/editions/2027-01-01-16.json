@@ -1,0 +1,507 @@
+{
+  "edition": "2027-01-01-16",
+  "stories": [
+    {
+      "id": 51148915,
+      "title": "TRELLIS.3",
+      "url": "https://microsoft.github.io/TRELLIS.3/",
+      "domain": "microsoft.github.io",
+      "topic": "Open source",
+      "points": 483,
+      "comments": 154,
+      "highlights": [
+        {
+          "id": 51150207,
+          "by": "Lucasoato",
+          "text": "For Christmas, I used AI to generate 20 different napkin holder 3d models with name tags. For each member of the family I used a different style, for example bridge for the grandma, a bank for the mother in law that still…"
+        },
+        {
+          "id": 51150787,
+          "by": "kodefreeze",
+          "text": "I've experimented with quite a few of these 3d generative models for game development. They look good from far but if you just use them without a good workflow they won't give you game ready results. Usually they'll be off a little…"
+        },
+        {
+          "id": 51149537,
+          "by": "patrickmcnamara",
+          "text": "Are the six fingers at 01:19 in the video an easter egg or a joke or something? They focus on it so there's no way it's a mistake, surely?"
+        }
+      ],
+      "brief": "TRELLIS.3 is an advanced deep learning model that generates geometry within specific regions using voxel grids to represent surfaces. It allows for flexible workflow composition by changing conditions between tasks without retraining. This approach decouples training from design, enabling versatile 3D workflows at inference time. The mechanism involves dividing a grid into blocks; the selected block forms the target domain Ω. Conditions specify what geometry is generated and how it aligns with existing surfaces. Changing these conditions allows the same model weights to serve different tasks or scales without retraining. However, while TRELLIS.3 can adapt across multiple regions using similar models, detailed surface representation might require more complex algorithms for handling inside-outside distinctions in voxel fields.",
+      "model": "qwen-local-free",
+      "basis": "article"
+    },
+    {
+      "id": 51147917,
+      "title": "What if the bottleneck is software demand, not supply?",
+      "url": "https://codemanship.wordpress.com/2027/01/01/what-if-the-bottleneck-is-software-demand-not-supply/",
+      "domain": "codemanship.wordpress.com",
+      "topic": "Programming",
+      "points": 317,
+      "comments": 334,
+      "highlights": [
+        {
+          "id": 51149466,
+          "by": "JohnMakin",
+          "text": "Every role I have ever had in my career, the bottleneck was never the tech, it was the business deciding what needed to be done or reacting to some external force beyond our control. It’s always been strange to me that business…"
+        },
+        {
+          "id": 51150083,
+          "by": "bagacrap",
+          "text": "AI feels like the 3d printer of software. There are so many enthusiastic hobbyists trying to show me what they've made, but the actual product is super flimsy and tbh boring to read about. There are some niche uses, and in manufacturing…"
+        },
+        {
+          "id": 51152557,
+          "by": "bjt",
+          "text": "\"Software\" is too broad a category. Some software is fun to build (games, music apps, social apps), and lots of me-too apps will pile into that category."
+        }
+      ],
+      "brief": "The article discusses how software development may be suffering from an overemphasis on supply-side improvements at the expense of demand-side innovation. App store data suggests that as app creation accelerates, user adoption remains stagnant. This implies that the bottleneck to creating value is likely due to insufficient demand rather than a lack of capacity for software development. The mechanism involves focusing too much effort on improving how quickly and cheaply new apps can be created without adequately addressing users' needs or identifying valuable problems in their environment. The limitations include recognizing that while faster code generation may not directly address the shortage of user attention, large language models (LLMs) cannot generate demand out of thin air.",
+      "model": "qwen-local-free",
+      "basis": "article"
+    },
+    {
+      "id": 51152038,
+      "title": "Detecting speech without AI in just 18 KiB of C",
+      "url": "https://arxiv.org/abs/2612.49265",
+      "domain": "arxiv.org",
+      "topic": "AI",
+      "points": 25,
+      "comments": 4,
+      "highlights": [
+        {
+          "id": 51152537,
+          "by": "TheChaplain",
+          "text": "Is this just a proof of concept or does it have a practical use?"
+        },
+        {
+          "id": 51152315,
+          "by": "ebb_earl_co",
+          "text": "This would be incredible utile if it lives up to the accuracy claims. Let us all get back to using our computers for more than their network interfaces to oracles!"
+        },
+        {
+          "id": 51152332,
+          "by": "pturner8",
+          "text": "They note dev-split selection exposure with a sealed holdout pending, and neural models still lead on babble (0.779 vs 0.724). Curious how far 857 Gaussian parameters generalize there."
+        }
+      ],
+      "brief": "arXivLabs is an open-source platform for developers that allows them to create new features on arXiv directly from their website. It enables collaboration among individuals and organizations working with arXiv's community while upholding values of openness, community, excellence, and user data privacy. Developers can propose ideas or projects that will contribute value to the arXiv community through this platform. However, it is not clear how exactly these features are developed within 18 KiB of code.",
+      "model": "qwen-local-free",
+      "basis": "article"
+    },
+    {
+      "id": 51151467,
+      "title": "Fil-C's Legacy Capability Models",
+      "url": "https://fil-c.org/legacy_capability_models",
+      "domain": "fil-c.org",
+      "topic": "AI",
+      "points": 33,
+      "comments": 2,
+      "highlights": [
+        {
+          "id": 51151844,
+          "by": "bhoffman6",
+          "text": "After ~200x slowdown in SideCaps and turning SQLite unions into structs for MonoCaps, does InvisiCaps' worst-case 1:1 auxiliary allocation show up much?"
+        }
+      ],
+      "brief": "Fil-C has developed its fourth capability model called InvisiCaps. The previous models were innovative but not compatible with fans or performed poorly compared to InvisiCaps. This document explains how earlier models worked, highlighting their limitations in compatibility and performance. Fil-C's first model was PLUT; it was replaced by SideCaps due to race issues, then MonoCaps followed because of speed concerns, eventually leading to the final InvisiCaps model. Each transition improved performance except for the PLUT-to-SideCap change which resulted in a significant regression. After reviewing all models, this document concludes with thoughts on potential alternative capability models. Fil-C used LLVM IR and injected transformations early in its pipeline as an experiment.",
+      "model": "qwen-local-free",
+      "basis": "article"
+    },
+    {
+      "id": 51148557,
+      "title": "Newer Claude seems more willing to implement user tracking",
+      "url": "https://www.lesswrong.com/posts/3YpwxujY8wJmrtRgo/newer-claude-seems-more-willing-to-implement-user-tracking",
+      "domain": "lesswrong.com",
+      "topic": "AI",
+      "points": 199,
+      "comments": 65,
+      "highlights": [
+        {
+          "id": 51149717,
+          "by": "cool-rad-okay",
+          "text": "What these companies need to realize is there is no 'moat', whatsoever."
+        },
+        {
+          "id": 51151872,
+          "by": "hectdev",
+          "text": "I’ve had Claude implement user tracking for all the apps it makes for my personal use to help find improvements for ui/ux. But now when it goes to do things it looks up my usage and I now feel a sense of…"
+        },
+        {
+          "id": 51150398,
+          "by": "luckylion",
+          "text": "The prompts they used read like voice-mode. I've noticed that whenever I dictate and use whisper for speech-to-text I just ramble on and on and feel like I need to clean it up first before it's useful. I've gone back to typing…"
+        }
+      ],
+      "brief": "This article discusses how newer versions of Claude are more willing to implement user tracking compared to older versions. The experiment involved three different models: Opus 5 (no track), Opus 5.6 (track all data), and Open Hands CLI (an open-source coding scaffold). After customization, the new model collected significantly more telemetry information than the original one. This trend is concerning as it suggests potential privacy issues with newer versions of Claude. The experiment aimed to combat distillation by collecting user data but also highlighted that this approach may not be transparent or ethical due to its intrusive nature and lack of evaluation awareness measures.",
+      "model": "qwen-local-free",
+      "basis": "article"
+    },
+    {
+      "id": 51111830,
+      "title": "The Bell: A Muon Detecting Christmas Ornament",
+      "url": "https://github.com/idlehandsdev/the-bell",
+      "domain": "github.com",
+      "topic": "Open source",
+      "points": 105,
+      "comments": 11,
+      "highlights": [
+        {
+          "id": 51151002,
+          "by": "analog31",
+          "text": "Super cool. I casually dug around and couldn't find a commercial source of the scintillator. Along similar lines, CERN has a DIY particle detector project that I was thinking of building because my mom's geiger counter no longer seems to work."
+        },
+        {
+          "id": 51152393,
+          "by": "delta1512",
+          "text": "This is awesome. The world needs more amatuer physics projects like this!"
+        },
+        {
+          "id": 51151294,
+          "by": "sho_hn",
+          "text": "If you've never heard of the ScanPyramids project, you can do some pretty cool things with scaled-up Muongraphy. Enjoy the trip down Wikipedia Ln. :-)"
+        }
+      ],
+      "brief": "A muon detecting Christmas ornament uses two scintillator bars stacked on top of one another with a silicon photomultiplier (SiPM) to detect muons passing through it. The LED flashes teal when a muon hits both bars simultaneously, and the servo swings a brass cup bell as a result. Muons are cosmic rays that only live about 2.2 microseconds but reach the ground due to time dilation effects. A bench model rings roughly once every minute based on physics predictions for bar size.",
+      "model": "qwen-local-free",
+      "basis": "article"
+    },
+    {
+      "id": 51135410,
+      "title": "Show HN: Big Wide – A social network built on RSS",
+      "url": "https://bigwide.net/",
+      "domain": "bigwide.net",
+      "topic": "Infrastructure",
+      "points": 96,
+      "comments": 18,
+      "highlights": [
+        {
+          "id": 51150763,
+          "by": "sandeepkd",
+          "text": "While I appreciate the intent, lets be honest and realistic about something fundamental. Its not decentralized if it has single dependency that can bring it down. Turns out it does, start with the DNS name itself."
+        },
+        {
+          "id": 51139168,
+          "by": "roosternerd",
+          "text": "I LOVE the concept - anything to remove the power from big tech."
+        },
+        {
+          "id": 51149621,
+          "by": "rarefied_tomato",
+          "text": "Isn't polling a problem with RSS? IIRC ActivityPub (Mastodon) and AT Protocol (Bluesky) both introduced solutions to this limitation."
+        }
+      ],
+      "brief": "Big Wide is an open-source social network built on RSS feeds, allowing users to manage their content independently without relying on centralized platforms like Twitter or Facebook. It extends RSS with features such as replies, likes, profiles, discussions, photo and video feeds directly within a feed reader. The project aims to empower individuals by giving them control over their own information and community. Users can try Big Wide today through Downread, which allows basic functionality including posting content and receiving notifications from users they follow or post in comments. A WordPress plugin provides more advanced features like profiles, cards for photos/videos, and reactions. Full specifications are available but may need testing by developers to ensure compatibility with various platforms.",
+      "model": "qwen-local-free",
+      "basis": "article"
+    },
+    {
+      "id": 51148392,
+      "title": "Crusader Kings III and AI Use",
+      "url": "https://forum.paradoxplaza.com/forum/threads/crusader-kings-iii-and-ai-use.1954809/",
+      "domain": "forum.paradoxplaza.com",
+      "topic": "AI",
+      "points": 85,
+      "comments": 113,
+      "highlights": [
+        {
+          "id": 51149113,
+          "by": "weli",
+          "text": "As a long time paradox player (mainly eu4 and ck3, more than 5k hours combined) the main concern people have with paradox is that they've used AI to accelerate their bad decisions."
+        },
+        {
+          "id": 51152415,
+          "by": "Imnimo",
+          "text": "For me, the trouble with CK3's AI use is that the game is mostly about reading little pop up windows with flavor text, and they've chosen to use the AI to write that flavor text. Reading Claudeish gets old even faster than…"
+        },
+        {
+          "id": 51149037,
+          "by": "dccoolgai",
+          "text": "Welcome to the Trustpocalypse. This is 2027 and we have come full circle: The thing your great great great grandfather saw as the most important thing (reputation, trust and social currency) is now the most important thing again."
+        }
+      ],
+      "brief": "The AI in CK3 uses pop-up windows for flavor text that feels outdated compared to modern game design practices. This is part of the Trustpocalypse, where trust has become more important than reputation or social currency due to technological advancements. Developers need to improve dialogue and interactions while balancing historical accuracy with contemporary user expectations.",
+      "model": "qwen-local-free",
+      "basis": "discussion"
+    },
+    {
+      "id": 51144680,
+      "title": "Welp, my thesis problem is probably solved now",
+      "url": "https://juliptic.github.io/posts/2026/12/welp/",
+      "domain": "juliptic.github.io",
+      "topic": "Open source",
+      "points": 176,
+      "comments": 156,
+      "highlights": [
+        {
+          "id": 51151354,
+          "by": "ang_cire",
+          "text": "I think mathematics is somewhat unique in that the 'goal' of it as a field isn't necessarily to build anything, it's purely puzzle-solving (not saying the math doesn't have uses, but the mathematicians like Julie seem to mostly care about the math…"
+        },
+        {
+          "id": 51150159,
+          "by": "tempestn",
+          "text": "Re all the comments about how biology and medicine will be harder: I expect that AI can make a lot of impact here without needing to independently perform experiments or see a study through to completion. Its strength will be finding correlations…"
+        },
+        {
+          "id": 51152291,
+          "by": "analog31",
+          "text": "Here's a thought experiment. Take an ordered list of the possible theorems, and use AI to systematically prove or disprove each one, starting with the first. Use any ordering scheme you want."
+        }
+      ],
+      "brief": "The article discusses an academic advisor's concern over the potential impact of AI on their field. The advisor is confident that most mathematicians' work could be solved by AI within days or months due to recent advancements in number theory research, but they are unsure about future funding opportunities and job prospects for mathematicians who rely heavily on human expertise. While some believe that technological progress has led to an age of miracles across various fields including medicine and technology, the advisor is skeptical about these claims regarding efficiency gains from AI use in jobs outside mathematics or biology. The main point is that advancements in AI have significantly reduced the time needed for mathematicians' work compared to human expertise.",
+      "model": "qwen-local-free",
+      "basis": "article"
+    },
+    {
+      "id": 51148908,
+      "title": "A list of disposable email domains",
+      "url": "https://github.com/disposable-email-domains/disposable-email-domains",
+      "domain": "github.com",
+      "topic": "Open source",
+      "points": 52,
+      "comments": 38,
+      "highlights": [
+        {
+          "id": 51150850,
+          "by": "sandeepkd",
+          "text": "Being on the business side I appreciate the efforts to maintain and share such a list."
+        },
+        {
+          "id": 51151649,
+          "by": "davweb",
+          "text": "I am reminded this blog post[1] detailing how the founder of Mailinator could have dealt with people scraping the site to build lists like this."
+        },
+        {
+          "id": 51152033,
+          "by": "foreigner",
+          "text": "I spend a lot of time fighting fraudsters and considered using one of these lists, but it turns out they mostly use @gmail.com addresses."
+        }
+      ],
+      "brief": "This repository contains a list of disposable email domains used for testing purposes, including public suffixes like .com, .org, etc., along with their second-level subdomains. Developers can add new disposable domains directly to `disposable_email_blocklist.conf`, which automatically fixes formatting issues and validates against public suffix rules using the newer maintain.sh script. The older tool is deprecated but still useful for basic lowercase/sort/uniq operations without PSL validation, ensuring compatibility across different versions of the project.",
+      "model": "qwen-local-free",
+      "basis": "article"
+    },
+    {
+      "id": 51146566,
+      "title": "Show HN: OoOpsie – Out-of-order pipeline simulator and interactive explorer",
+      "url": "https://ooopsie.dev/",
+      "domain": "ooopsie.dev",
+      "topic": "Other",
+      "points": 49,
+      "comments": 75,
+      "highlights": [
+        {
+          "id": 51150947,
+          "by": "nvme0n1p1",
+          "text": "If you want the same info on the command line, you can use llvm-mca."
+        },
+        {
+          "id": 51152255,
+          "by": "sharifhsn",
+          "text": "Wow, I designed something that looks very similar to this that visually shows how a Von Neumann machine works. Basically the exact same thing but hiding a lot of complexity in order to explain concepts like stack and heap more clearly. I…"
+        },
+        {
+          "id": 51148138,
+          "by": "akhenaten",
+          "text": "It was once a dream for me and now seeing it done by Matt. I believe these kind of visualizations and interactive simulators will be the future of teaching/learning"
+        }
+      ],
+      "brief": "OoOpsie is an interactive simulator that allows developers and researchers to explore how modern processors work without running programs one instruction at a time. It shows what's waiting in memory, which instructions are skipped due to incorrect guesses about future operations, and where data might be lost during speculative execution. The mechanism involves stepping through each cycle of the processor, showing the current state of all caches and registers, and highlighting any missed or discarded results based on faulty predictions. Developers can choose specific parts of a program to examine at a time, focusing on cache behavior or branch prediction accuracy.",
+      "model": "qwen-local-free",
+      "basis": "article"
+    },
+    {
+      "id": 51151577,
+      "title": "Fifty EPUB files of materials entering public domain incl. 1931 Joy of Cooking",
+      "url": "https://blog.archive.org/2027/01/01/the-1931-joy-of-cookings-epub-is-ready-for-your-phone-or-e-reader/",
+      "domain": "blog.archive.org",
+      "topic": "Other",
+      "points": 32,
+      "comments": 7,
+      "highlights": [
+        {
+          "id": 51152235,
+          "by": "prpl",
+          "text": "The Joy of Cooking is, somehow, still underrated as a cook book."
+        },
+        {
+          "id": 51152535,
+          "by": "TFNA",
+          "text": "Cookbooks are an example of where one should be using a PDF of an actual respected published book from decades past (doesn’t have to be as old as 1931, though), because recipe websites are totally unreliable."
+        },
+        {
+          "id": 51152055,
+          "by": "dieselgate",
+          "text": "This is a funny title to see, when I saw the post last week listing different works entering the public domain The Joy of Cooking is the one that caught my eye first. I purchased a used copy from 1997 a couple…"
+        }
+      ],
+      "brief": "As part of our efforts at Internet Archive to make collections more accessible, we have curated fifty high-quality EPUB files for materials entering public domain, including an original 1931 edition of The Joy of Cooking by Irma S. Rambauer. These EPUBs offer accessibility features such as resizeable text and navigation aids. We selected items based on their popularity or fascination within the archive collections but also included editions with print disabilities in mind for those needing them. For qualified patrons, these can be accessed via DAISY 3.0 read-aloud format upon request or through our Book Reader. The EPUB files across all collections are being improved to enhance accessibility further.",
+      "model": "qwen-local-free",
+      "basis": "article"
+    },
+    {
+      "id": 51150413,
+      "title": "Tell HN: Travis CI shutting down by July 2027",
+      "url": "https://news.ycombinator.com/item?id=51150413",
+      "domain": "news.ycombinator.com",
+      "topic": "Other",
+      "points": 211,
+      "comments": 48,
+      "highlights": [
+        {
+          "id": 51150501,
+          "by": "klardotsh",
+          "text": "End of an era. Travis was the big player c.2015 if you weren’t DIYing with a Jenkins box over in the corner of the office. The space is now so ridiculously crowded I barely know how anyone makes money in it. Farewell,…"
+        },
+        {
+          "id": 51150512,
+          "by": "mariocesar",
+          "text": "Travis CI was the first CI service I used for my open source projects, they were really friendly. I think it was the UI that got me. Everything else felt so utilitarian at the time, and Travis had so much character."
+        },
+        {
+          "id": 51150846,
+          "by": "senko",
+          "text": "Travis was a first mover in managed CI/CD and had PMF but I guess they couldn't scale?"
+        }
+      ],
+      "brief": "Travis CI is shutting down by July 2027 after being used for several years. Travis was once one of the leading providers in managed CI/CD services but has since been overtaken by competitors. The platform will no longer be available post June 30, 2027. Despite its initial friendly user interface and character, Travis struggled to scale due to limited resources.",
+      "model": "qwen-local-free",
+      "basis": "discussion"
+    },
+    {
+      "id": 51148479,
+      "title": "Chongqing on Cyberpunk 35mm",
+      "url": "https://shellzine.net/chongqing-on-cyberpunk-35mm/",
+      "domain": "shellzine.net",
+      "topic": "Other",
+      "points": 166,
+      "comments": 41,
+      "highlights": [
+        {
+          "id": 51149304,
+          "by": "0_____0",
+          "text": "If you, like me, were wondering what \"Cyberpunk\" film is - it's repacked motion picture 35mm. More details from the same site :"
+        },
+        {
+          "id": 51151140,
+          "by": "paczki",
+          "text": "Those colors are unbelievable, that picture with the two cats drinking might be my favorite photo. Definitely need to check more of the photographer out, their work is looking great."
+        },
+        {
+          "id": 51149444,
+          "by": "mabunday",
+          "text": "Shameless plug, but I also took some photos of Chongqing on 35mm (middle of the page): https://mabunday.com/play or here https://www.reddit.com/r/analog/comments/1qjtr2e/chongqing_o..."
+        }
+      ],
+      "brief": "Chongqing has become an administrated municipality with over 30 million people due to its motorcycle and laptop production hub status in China. The city is known for concentrated marketing efforts on social media which attracts tourists who are willing to explore beyond hyped attractions. A Canon T90 35mm camera, Tokina AT-X zoom lenses, and Cyberpunk 800T film were used during the visit with a focus on adding thoughts beneath each shot. The smog in Chongqing was significant due to Sichuan basin high humidity and geography trapping industrial production emissions over picturesque locations like Yangtze (长江) and Jialing (嘉陵江).",
+      "model": "qwen-local-free",
+      "basis": "article"
+    },
+    {
+      "id": 51147543,
+      "title": "Silicon Valley's obsession with AI looks a lot like religion (2024)",
+      "url": "https://thereader.mitpress.mit.edu/silicon-valleys-obsession-with-ai-looks-a-lot-like-religion/",
+      "domain": "thereader.mitpress.mit.edu",
+      "topic": "AI",
+      "points": 404,
+      "comments": 347,
+      "highlights": [
+        {
+          "id": 51148014,
+          "by": "origini",
+          "text": "Funny enought though it took me ages to go from christianity to nihlism to just accepting that the world is just what it is. Including the power to decide by myself under which terms i will leave if not some random accident…"
+        },
+        {
+          "id": 51151867,
+          "by": "Animats",
+          "text": "AI ends up in religion because society has only a few ways of thinking about how society should be organized. Economics and politics are involved but focus on money and power, not structure. Philosophy is useless, theology is worse. (Dire Straits, \"Industrial…"
+        },
+        {
+          "id": 51148837,
+          "by": "lisper",
+          "text": "This is ironic. The author spends the entire piece subtly [EDIT: Obliquely? Tacitly? Hard to find exactly the right word here.] criticizing techno-religions and then closes with:"
+        }
+      ],
+      "brief": "The Silicon Valley obsession with AI is akin to religious fervor because society's few ways of organizing itself—economics, politics, philosophy—are inadequate for dealing with complex technological issues like AI. This leads developers into \"techno-religions,\" which are more about ideology and tradition than practical solutions. The irony lies in how the author criticizes these religions but then concludes by addressing them directly: Developers need to explain their work to a developer using four original sentences, each no longer than 20 words, covering the main point (the nature of AI), the mechanism (how it's addressed as religion), a detail (its ironic turn), and a limitation (it doesn't fit practical solutions).",
+      "model": "qwen-local-free",
+      "basis": "discussion"
+    },
+    {
+      "id": 51147905,
+      "title": "The frustrations of Show HN in the AI age",
+      "url": "https://timjansen.id/p/feed/post/21",
+      "domain": "timjansen.id",
+      "topic": "AI",
+      "points": 225,
+      "comments": 149,
+      "highlights": [
+        {
+          "id": 51148375,
+          "by": "peri-cl",
+          "text": "Your experience, or perception, is quite different from mine. I don't explore Show HN! anymore because too few of its things are things I want to read. With a high fraction, the human author doesn't write a word to explain what they…"
+        },
+        {
+          "id": 51152533,
+          "by": "firefoxd",
+          "text": "Funny enough, I found bigwide not through show hn, but by doing a tally of my RSS readers for the year. It's an interesting idea, I think will be pretty good if it resolves the chicken and egg problem."
+        },
+        {
+          "id": 51148087,
+          "by": "wavemode",
+          "text": "You're probably reading too much into this. Making it to the front-page of HackerNews is extremely random, and there is no consistent theme or quality to submissions which manage to do so. This has always been true."
+        }
+      ],
+      "brief": "The HN discussion reveals that Show HN is not for everyone due to its lack of detailed explanations by authors. Bigwide was discovered through RSS readers rather than via HN submissions. While making it to HN's front page remains random, there are no consistent themes or quality standards among those who succeed.",
+      "model": "qwen-local-free",
+      "basis": "discussion"
+    },
+    {
+      "id": 51148773,
+      "title": "Show HN: mi1gba – run Monkey Island 1 on a gba",
+      "url": "https://github.com/iamjackg/mi1gba",
+      "domain": "github.com",
+      "topic": "Open source",
+      "points": 15,
+      "comments": 2,
+      "highlights": [
+        {
+          "id": 51150661,
+          "by": "dloss",
+          "text": "A highly impressive (non-AI?) port to the C64 has been in the making for some time. Preview: https://youtu.be/eJ4ymOL51rk"
+        }
+      ],
+      "brief": "It was built in two days with limited direct oversight by the developer but benefited from Anthropic's generous token limits. A script builds a ROM based on provided game files, including full voice acting and hint system features if available. The interface is redesigned for GBA compatibility, inspired by earlier games, offering new controls like highlighting items or exits via proximity or L/R buttons. However, the interpreter was not designed to run all versions of ScummVM's API.",
+      "model": "qwen-local-free",
+      "basis": "article"
+    },
+    {
+      "id": 51147592,
+      "title": "Public Domain Day 2027 in Literature",
+      "url": "https://standardebooks.org/blog/public-domain-day-2027",
+      "domain": "standardebooks.org",
+      "topic": "Other",
+      "points": 159,
+      "comments": 29,
+      "highlights": [
+        {
+          "id": 51147789,
+          "by": "acabal",
+          "text": "S.E. Editor-in-Chief here, as always I'm happy to talk about these selections and answer any questions!"
+        },
+        {
+          "id": 51148433,
+          "by": "investor9266",
+          "text": "Your captcha pictures are impossible to solve for humans but easy for AI. I had to leave the website"
+        },
+        {
+          "id": 51149637,
+          "by": "abhinai",
+          "text": "Wait, why am I getting your rate exceeded when I click on the link above? What did I miss?"
+        }
+      ],
+      "brief": "The captcha feature is designed for human users but not AI bots. The website encountered an issue with my attempt to solve it. This could be due to either technical limitations or user interface design flaws that prevent humans from solving captchas effectively while allowing them through if they're intelligent enough. A developer would need to analyze the specific code and configuration of the captcha system, identify its weaknesses in handling human users (like me), optimize for AI bots which are harder targets. They might also consider introducing additional security measures or improving user interface design that better suits both types of users.",
+      "model": "qwen-local-free",
+      "basis": "discussion"
+    }
+  ]
+}
