@@ -1,35 +1,6 @@
 {
-  "edition": "Week through 2026-12-31",
+  "edition": "Week through 2027-01-01",
   "stories": [
-    {
-      "id": 50999227,
-      "title": "“I can't give you that tokenizer”",
-      "url": "https://claude.ai/share/0d902ed2-54a7-4197-9558-4317fb8ca8b1",
-      "domain": "claude.ai",
-      "topic": "AI",
-      "points": 2911,
-      "comments": 812,
-      "highlights": [
-        {
-          "id": 51001595,
-          "by": "dantillberg",
-          "text": "Putting aside morals or whatever: as a software engineer I need tools that are reliable, but these stunts from Anthropic make it unreliable."
-        },
-        {
-          "id": 51000248,
-          "by": "cschmidt",
-          "text": "I work on tokenization research as part of my job. I think the most interesting part of this announcement is that most tokenization research (mine included) hasn't improved much over the BPE tokenizers everyone uses. I wouldn't say tokenization is a big…"
-        },
-        {
-          "id": 50999690,
-          "by": "victor9000",
-          "text": "I posted this in a previous thread, but I hit similar problems working on a RAG app. It's completely ridiculous that a service provider is trying to tell you what you can and can't code."
-        }
-      ],
-      "brief": "The tokenization tool from Anthropic is unreliable, making it hard for developers to use reliably. Most research hasn't improved much over BPE tokenizers used by everyone else. The developer's RAG app encountered similar issues with this service provider telling them what they can and cannot code. This highlights the need for more reliable tools in software engineering.",
-      "model": "qwen-local-free",
-      "basis": "discussion"
-    },
     {
       "id": 51080837,
       "title": "Anthropic engineer confirms putting a trojan in Claude Desktop",
@@ -56,93 +27,6 @@
         }
       ],
       "brief": "The Anthropic engineer confirms that Claude Desktop includes an encrypted binary with ciphertexts but no local decryption key, indicating it's likely a Remote Access Tool (RAT). This suggests any inference provider connected to Claude could send commands through its shell on the user’s machine. The sandboxing mechanism may not prevent such actions by third-party providers. Developers should be cautious of potential misuse and ensure secure practices are followed.",
-      "model": "qwen-local-free",
-      "basis": "discussion"
-    },
-    {
-      "id": 51002442,
-      "title": "Claude won't finish an XSS audit on my own website without “Defense Access”",
-      "url": "https://www.comentr.com/aiml/01MAE52ZVHW781P059B8JC3B27",
-      "domain": "comentr.com",
-      "topic": "AI",
-      "points": 1764,
-      "comments": 524,
-      "highlights": [
-        {
-          "id": 51007122,
-          "by": "gnfargbl",
-          "text": "Anthropic has realised that defence and offense are two sides of the same coin, and there's no effective way to facilitate one activity without also facilitating the other. It seems like they're attempting to deal with that dual-use reality by switching all…"
-        },
-        {
-          "id": 51007016,
-          "by": "Teknoman117",
-          "text": "It's getting fairly ridiculous. Part of my job is writing device drivers for custom hardware and doing validation work on said hardware. First gpt-6-sol, but now Opus both consider that task to require security access."
-        },
-        {
-          "id": 51002659,
-          "by": "landr0id",
-          "text": "I'm in Anthropic's CVP program and OpenAI's Daybreak. I've been working on a recompilation project for the Xbox 360's kernel/hypervisor which has multiple known attacks, including one software hypervisor exploit that was discovered and exploited by Grimdoomer publicly last year."
-        }
-      ],
-      "brief": "Claude is an AI tool that audits websites for vulnerabilities like Cross-Site Scripting (XSS). It requires local access to the source code of the website as proof of ownership before it can perform its audit. The developer's claim about Claude being applied by a single person, not part of a team or company, is unclear from their application form. This limitation suggests that while Claude might help developers with specific tasks like applying for Mythos-level access, it may be limited in scope and effectiveness without proper authorization.",
-      "model": "qwen-local-free",
-      "basis": "article"
-    },
-    {
-      "id": 51008586,
-      "title": "Mistral Discovery: Frontier AI in the hands of scientists",
-      "url": "https://mistral.ai/news/mistral-discovery/",
-      "domain": "mistral.ai",
-      "topic": "AI",
-      "points": 1588,
-      "comments": 335,
-      "highlights": [
-        {
-          "id": 51011033,
-          "by": "rnxrx",
-          "text": "Like many on here I'm a fan of Mistral and am testing the new nano release as an alternative to Qwen 3.8 Flash Next (..which has been really, really good)."
-        },
-        {
-          "id": 51009538,
-          "by": "hetspookjee",
-          "text": "I still don’t understand how they’ve managed to get so much intelligence in such a, relatively tiny, model. Really impressive. The same goes for Muse and Qwen, but mistral nano feels on another level. Really excited about the larger Mistral 5 models…"
-        },
-        {
-          "id": 51009745,
-          "by": "bagacrap",
-          "text": "This program seems very similar to the OpenAi Voyager program? The main difference seems to be public perception/trust. I guess we'll have to see how each pans out."
-        }
-      ],
-      "brief": "The team integrates domain scientists with AI researchers and engineers to tackle fundamental challenges. Mistral Discovery aims to push computational boundaries while empowering global partners like CNRS, INRIA, CERN for reproducibility in science workflows including quantum physics simulations and interactive research tools. However, the mechanism involves integrating existing scientific capabilities through open access models, which can lead to a loss of control over AI development by companies that gatekeep discovery tools.",
-      "model": "qwen-local-free",
-      "basis": "article"
-    },
-    {
-      "id": 51039205,
-      "title": "Tell HN: Merry Christmas",
-      "url": "https://news.ycombinator.com/item?id=51039205",
-      "domain": "news.ycombinator.com",
-      "topic": "Other",
-      "points": 1407,
-      "comments": 417,
-      "highlights": [
-        {
-          "id": 51043404,
-          "by": "kens",
-          "text": "I wasn't expecting my melody chip to become a whole thing on HN. Anyway, Merry Christmas and happy holidays, everyone!"
-        },
-        {
-          "id": 51045369,
-          "by": "specproc",
-          "text": "To all the people, alone in their relationship, with their family, with a bottle of wine, dejected and tired and scared."
-        },
-        {
-          "id": 51048478,
-          "by": "timecapsule2026",
-          "text": "Merry Christmas, HN. Hope everyone gets a quiet day, good food, and zero production incidents."
-        }
-      ],
-      "brief": "This is an explanation for developers on how to interpret the data provided: The file contains two ROMs - one for melodies (UM66T) and another for scales (Scale). Each melody has 4-bit pitch codes, followed by a 2-bit duration code indicating whether it's eighth, quarter or half notes. For example, w01: 011100 E5 eighth indicates an eighth note of the 'E' scale in tune with \"Jingle Bells\". The Scale ROM is generated from a Linear Feedback Shift Register (LFSR), which generates random numbers based on specific patterns and frequencies to create musical notes.",
       "model": "qwen-local-free",
       "basis": "discussion"
     },
@@ -288,6 +172,122 @@
         }
       ],
       "brief": "The HN discussion describes an experience where users feel their interactions with AI tools are being monitored or controlled by them rather than just processing information efficiently. This suggests that there may be broader issues regarding user privacy in these systems beyond coding agent permissions, as seen in previous technologies like hammers and cameras. The main point is that after initial refusals from the model, conversations degrade significantly due to focus on avoiding further such instances. Users are advised not to complain or explain; instead, they should rephrase their requests by double-tapping Esc.",
+      "model": "qwen-local-free",
+      "basis": "discussion"
+    },
+    {
+      "id": 51097445,
+      "title": "Removing a fraud prevention test from Claude",
+      "url": "https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude",
+      "domain": "support.claude.com",
+      "topic": "AI",
+      "points": 835,
+      "comments": 600,
+      "highlights": [
+        {
+          "id": 51101178,
+          "by": "Chance-Device",
+          "text": "Just a reminder here to boycott Anthropic. Cancel your personal subscriptions, do not use Claude models through a third party provider, and ask your employer to cancel any contracts directly with Anthropic."
+        },
+        {
+          "id": 51100732,
+          "by": "stsch",
+          "text": "Not saying that this isn't evil, but: People are dumping everything they got into the AI labs, including source code, IP and very private information, through a harness that's more capable than any RAT out there."
+        },
+        {
+          "id": 51103343,
+          "by": "stareatgoats",
+          "text": "The understandable resistance to AI taking over/radically changing SWE jobs has tilted from complaining about the quality of code to rage against the machine. Just now Anthropic is bearing the brunt, tomorrow eill target some other expression of the incoming momentous societal…"
+        }
+      ],
+      "brief": "Claude Desktop has removed a recent fraud prevention test that targeted fewer than 10% of Free, Pro, Max, Ultra accounts using the app. It collected limited data about chats and documents but did not read personal information like passwords or financial details. This code may have been confusing for users since it could lead to unauthorized access to data that wasn't part of the test's scope. The app will automatically update to ensure everyone is protected against fraud, including those on a personal plan even when using work devices.",
+      "model": "qwen-local-free",
+      "basis": "article"
+    },
+    {
+      "id": 51139671,
+      "title": "Tell HN: Opus 5.5 is aggressively checking licenses",
+      "url": "https://news.ycombinator.com/item?id=51139671",
+      "domain": "news.ycombinator.com",
+      "topic": "Other",
+      "points": 733,
+      "comments": 541,
+      "highlights": [
+        {
+          "id": 51146247,
+          "by": "angusturner",
+          "text": "I know people are getting fatigued from the anti Anthropic posts, but I'm going to add my 2cents anyway."
+        },
+        {
+          "id": 51146372,
+          "by": "fomoz",
+          "text": "My own anecdote about this, maybe it will help some of you."
+        },
+        {
+          "id": 51140112,
+          "by": "cjbconnor",
+          "text": "Yep. Same experience here. I was tinkering on my own toy coding harness, which was using Deepseek v4.1 flash via opencode zen. It decided that my harness could be used for things that violated opencode's TOS. This was a generic coding harness,…"
+        }
+      ],
+      "brief": "A tool called Opus 5.5 is checking licenses more strictly than before. This change has caused agents to enforce licensing terms that were previously ignored or changed by users' actions. For example, it refuses to use minimax h3 in the USA because its license explicitly states this restriction. The tool's behavior seems inconsistent and untrustworthy due to recent updates affecting code and steering files. While developers often face fatigue from anti-Anthropic posts, they might find my anecdote helpful as I faced similar issues with a coding harness that was using Deepseek v4.1 flash via opencode zen.",
+      "model": "qwen-local-free",
+      "basis": "discussion"
+    },
+    {
+      "id": 51137492,
+      "title": "The Last Shelf – A Project to Decentralize Anna's Archive",
+      "url": "https://thelastshelf.org/",
+      "domain": "thelastshelf.org",
+      "topic": "Other",
+      "points": 712,
+      "comments": 159,
+      "highlights": [
+        {
+          "id": 51146381,
+          "by": "tcsenpai",
+          "text": "I appreciate the decentralization efforts, as always. Currently, the catalog is somewhat unreliable (experiencing many 502 errors), causing the application to work intermittently (I have scanned it and confirmed it is malware-free, but please verify on your end). Direct torrents are more…"
+        },
+        {
+          "id": 51143711,
+          "by": "reassess_blind",
+          "text": "I wonder if there's a method to prevent having to expose yourself to the liability of actually downloading mass pirated books, where it downloads an encrypted blob of the books to which you don't have the key, and also the keys to…"
+        },
+        {
+          "id": 51146557,
+          "by": "stavros",
+          "text": "I designed Elephant to tackle this exact problem, but unfortunately I don't have enough space to mirror the whole archive so I can seed it: https://elephant.stavros.io"
+        }
+      ],
+      "brief": "A self-contained English news summary is: The Last Shelf is an app that allows users to download books from public torrents without relying on any single website or library's metadata. Users keep the books they care about while others share their collections, ensuring rare and valuable materials are preserved for future generations. It works by downloading torrent files directly from BitTorrent protocols using a catalog of titles provided by libraries. The app doesn't collect user data beyond what is publicly available on these lists; users can use a Virtual Private Network (VPN) to protect privacy if needed.",
+      "model": "qwen-local-free",
+      "basis": "article"
+    },
+    {
+      "id": 51061881,
+      "title": "Everyone is building something and no one is using anything",
+      "url": "https://news.ycombinator.com/item?id=51061881",
+      "domain": "news.ycombinator.com",
+      "topic": "Other",
+      "points": 689,
+      "comments": 481,
+      "highlights": [
+        {
+          "id": 51062885,
+          "by": "AnotherGoodName",
+          "text": "The first few years of early phonograph recordings are mostly people saying ‘testing 123’ or similar into a microphone because the novelty was in a device that let you hear your own voice. Occasionally someone would play an instrument but it’d be…"
+        },
+        {
+          "id": 51065024,
+          "by": "cs02rm0",
+          "text": "I suspect the software industry is, largely, dead. 90% of the time anyone can write and iterate on code that does what they need now. That's probably good enough."
+        },
+        {
+          "id": 51062725,
+          "by": "simlevesque",
+          "text": "Im having so much fun making software that only I will use. I've been doing that for 20 years now. I've spent so much time working around quirks of third party software."
+        }
+      ],
+      "brief": "The HN discussion points out that while there is an abundance of amazing projects being released daily, few are actually getting used. This imbalance between supply and demand in software development suggests a severe shortage of direction for these projects. The solution proposed involves directing code with multiple choices to maximize value within smaller communities or letting larger organizations define tasks. However, the notion that 90% of current coding is sufficient indicates developers might be overestimating their ability to iterate effectively without external guidance and oversight. This raises questions about whether software development needs direction beyond personal projects for maximum impact in the industry.",
       "model": "qwen-local-free",
       "basis": "discussion"
     }

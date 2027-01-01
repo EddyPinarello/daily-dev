@@ -1,0 +1,465 @@
+{
+  "edition": "2027-01-01-06",
+  "stories": [
+    {
+      "id": 51143884,
+      "title": "Codex Desktop sends raw Git diffs to analytics with analytics disabled",
+      "url": "https://github.com/openai/codex/issues/71902",
+      "domain": "github.com",
+      "topic": "Open source",
+      "points": 601,
+      "comments": 140,
+      "highlights": [
+        {
+          "id": 51145880,
+          "by": "clayAPI",
+          "text": "I have a feeling Cursor, Claude, and ChatGPT have their own internal GitHub clones where they host all their customers' projects just like GitHub and are training on them more and more."
+        },
+        {
+          "id": 51144102,
+          "by": "tristanj",
+          "text": "OpenAI response: https://x.com/thsottiaux/status/2138705110570336332"
+        },
+        {
+          "id": 51144747,
+          "by": "auscompgeek",
+          "text": "Previous discussion: https://news.ycombinator.com/item?id=51133672"
+        }
+      ],
+      "brief": "Codex Desktop sends raw Git diffs when analytics is disabled or not present locally. This behavior was tested on isolated installations with an independent Debian Docker container without host file mounts. The native analytics client for Codex is disabled in local settings, but diff analytics requests still receive HTTP 200 responses from the server. The same functions across production versions are identical byte-wise; however, some differences exist between macOS and Linux releases of specific packages like Git status parser or review-mode resolver due to platform-specific configurations.",
+      "model": "qwen-local-free",
+      "basis": "article"
+    },
+    {
+      "id": 51144190,
+      "title": "A toy phone sold on Amazon had a hidden program in it to check in and send texts",
+      "url": "https://aaddrick.com/blog/a-toy-phone-that-knows-how-to-phone-home",
+      "domain": "aaddrick.com",
+      "topic": "Programming",
+      "points": 142,
+      "comments": 36,
+      "highlights": [
+        {
+          "id": 51144906,
+          "by": "mk_stjames",
+          "text": "As an aside, I had never seen such a kids 'Toy Smart Phone' before.... a toy designed to emulate having a smart phone with toy versions all the 'apps' and such..."
+        },
+        {
+          "id": 51144905,
+          "by": "c-fe",
+          "text": "Besides all the article writes, the idea of gifting a small child a phone in a day and age where so many people battle phone addiction just seems insane to me. Like gifting a child a small cigarette to get it hooked……"
+        },
+        {
+          "id": 51144811,
+          "by": "noyesnowhy",
+          "text": "\"The report includes the IMSI (the SIM card's ID number), the network and the software version. It also has a spot for the IMEI (the phone's own ID number), but this version leaves it blank. We don't know if that was deliberate.…"
+        }
+      ],
+      "brief": "A hidden program was found in toy phones labeled Kids Toys Smartphone on Amazon. It checks for an IMSI number to report it to a server and sends text messages based on requests from that server. The phone has no way of reaching networks, so the software likely cannot do anything without a SIM card or mobile data. This is not unique; similar programs are found in other phones as well.",
+      "model": "qwen-local-free",
+      "basis": "article"
+    },
+    {
+      "id": 51146010,
+      "title": "How not to release historic source code",
+      "url": "https://www.os2museum.com/wp/how-not-to-release-historic-source-code/",
+      "domain": "os2museum.com",
+      "topic": "Programming",
+      "points": 20,
+      "comments": 3,
+      "highlights": [
+        {
+          "id": 51146483,
+          "by": "runningmike",
+          "text": "“ Historic source code should be released simply as an archive of files, ZIP or tar or 7z or whatever”"
+        }
+      ],
+      "brief": "Don't convert historic binary code into text format when releasing it because git doesn’t preserve timestamps or line length limits can cause corruption. This mistake happened with MS-DOS source files due to using UTF-8 encoding in comments which caused byte arrays to become junk. Developers should keep original file formats and use tools that support them instead of converting to incompatible ones like UTF-8.",
+      "model": "qwen-local-free",
+      "basis": "article"
+    },
+    {
+      "id": 51145835,
+      "title": "Tell HN: You can't ever change your Anthropic email",
+      "url": "https://news.ycombinator.com/item?id=51145835",
+      "domain": "news.ycombinator.com",
+      "topic": "AI",
+      "points": 62,
+      "comments": 41,
+      "highlights": [
+        {
+          "id": 51146173,
+          "by": "skeledrew",
+          "text": "Yeah it's probably due to their magic link implementation, so the email is the key to querying user data as well as removing the need for a password. I actually never thought about what would happen if I lost access to that…"
+        },
+        {
+          "id": 51146418,
+          "by": "gpugreg",
+          "text": "Not a lawyer, but if you live in the EU, you might be able to apply Article 16 of the GDPR to force Anthropic to change your email address:"
+        },
+        {
+          "id": 51146384,
+          "by": "lepaulo",
+          "text": "While this depends on jurisdiction and the details vary, in countries that have strong privacy laws (such as Australia, UK, EU etc), they generally must update/correct your personal information such as your email on request. It's not optional and TOS does not…"
+        }
+      ],
+      "brief": "The Anthropic email is tied to user data for Claude subscriptions due to magic link implementation; changing it requires canceling subscription and deleting account before creating new one. EU GDPR allows individuals to request updates of their personal information on privacy laws, but this depends on jurisdiction specifics. Developers should consider these points when designing systems with similar issues.",
+      "model": "qwen-local-free",
+      "basis": "discussion"
+    },
+    {
+      "id": 51146328,
+      "title": "Ask HN: What career will you switch to when AI replaces developers?",
+      "url": "https://news.ycombinator.com/item?id=51146328",
+      "domain": "news.ycombinator.com",
+      "topic": "AI",
+      "points": 18,
+      "comments": 18,
+      "highlights": [
+        {
+          "id": 51146469,
+          "by": "ben_w",
+          "text": "I like what you said in May 7, 2025: \"I'm thinking pastry chef or line cook.\""
+        },
+        {
+          "id": 51146487,
+          "by": "DGAP",
+          "text": "Retiree, hobby farmer, medical device sales, RN, massage therapist are all top of my list now."
+        },
+        {
+          "id": 51146451,
+          "by": "soon_to_be_sb",
+          "text": "I will tell you if you tell me under which rock you will hide when the sky falls down?"
+        }
+      ],
+      "brief": "Developers are at risk as AI replaces them. The poster asks what career they should switch to if this happens. They suggest careers like pastry chef or line cook due to their low demand compared to high pay potential. However, there is uncertainty about which specific job will be replaced by AI and how it might affect the developer's life.",
+      "model": "qwen-local-free",
+      "basis": "discussion"
+    },
+    {
+      "id": 51114742,
+      "title": "Lisp Interpreter in SQL (2025)",
+      "url": "https://explainextended.com/2025/12/31/happy-new-year-17/",
+      "domain": "explainextended.com",
+      "topic": "Infrastructure",
+      "points": 13,
+      "comments": 0,
+      "brief": "A Lisp interpreter written in SQL is a unique project that combines two languages: SQL for its database capabilities and Lisp for its logic processing functions. The implementation involves translating SQL queries into Lisp code to evaluate them dynamically within an application environment, demonstrating how different programming paradigms can be integrated seamlessly. This approach leverages the power of both systems; while SQL excels in managing data efficiently, Lisp's ability to handle complex logical operations makes it ideal for scenarios where traditional SQL might struggle. However, this method requires significant expertise and is not straightforward due to the intricate nature of translating between these two languages dynamically without losing accuracy or performance.",
+      "model": "qwen-local-free",
+      "basis": "article"
+    },
+    {
+      "id": 51128948,
+      "title": "Espix: A small Unix-like operating system for the ESP32",
+      "url": "https://github.com/RoanBrand/espix",
+      "domain": "github.com",
+      "topic": "Open source",
+      "points": 101,
+      "comments": 23,
+      "highlights": [
+        {
+          "id": 51144378,
+          "by": "OleksandrC",
+          "text": "Note that Apache NuttX exists (a mature project), that also provides a Unix-like environment for a wide range of microcontrollers, including ESP32."
+        },
+        {
+          "id": 51144876,
+          "by": "cenamus",
+          "text": "I'd love id someone ported or created a Plan 9 sort of OS to an ESP. Wifi connectivity and remote file systems / CPU servers seem like a great fit"
+        },
+        {
+          "id": 51146001,
+          "by": "khahlsvr",
+          "text": "I have been following the development of Sylphide OS which is kind of similar, however I like the linux terminal so I will be following the P4 development of espix now aswell!"
+        }
+      ],
+      "brief": "Espix is a Unix-like operating system designed for microcontrollers like the ESP32. It runs Linux software with system calls underneath, allowing developers to compile programs in C or other languages. The tool detects available flash memory on the board and installs an espix that fits it perfectly, erasing the original firmware if necessary. Flashing is done via USB, connecting a board first. Espix's console allows users to set passwords for access through commands like \"passwd esp\". While this system offers flexibility in programming environments, limitations include not having native desktop or file sharing capabilities on some models due to lack of PSRAM and flash memory size.",
+      "model": "qwen-local-free",
+      "basis": "article"
+    },
+    {
+      "id": 51145721,
+      "title": "Show HN: I built a local-first typesetting studio, Manicule",
+      "url": "https://vnymay.github.io/Manicule/",
+      "domain": "vnymay.github.io",
+      "topic": "Open source",
+      "points": 19,
+      "comments": 6,
+      "highlights": [
+        {
+          "id": 51146438,
+          "by": "ssgodderidge",
+          "text": "Congrats on the launch!! I might suggest stating what it is on your website a right at the top. On mobile, I wasn’t quite sure what it was until I got to the bottom of the page and saw “How is it…"
+        },
+        {
+          "id": 51146428,
+          "by": "ankshilp",
+          "text": "Why does it need numpy and onnxruntime if there's no AI"
+        },
+        {
+          "id": 51146404,
+          "by": "dgellow",
+          "text": "That does look surprisingly well polished, good job. How have you been using it yourself so far? That would be a really nice editor for a personal technical blog if you make it easy to publish articles"
+        }
+      ],
+      "brief": "I built Mani, an offline typesetting software for Windows users who write documents on their computers or browsers without signing up with accounts. It uses Caffeine to block sleep signals so you can type in the dark. When you save a document, it saves your typed text along with page numbers and other metadata like citations and contents. Unlike traditional word processors that require internet access for updates, Mani works offline on any device connected to the same network as the computer where you saved the file. Caffeine blocks sleep signals so typing continues uninterrupted at night or when using public computers without a local Wi-Fi connection.",
+      "model": "qwen-local-free",
+      "basis": "article"
+    },
+    {
+      "id": 51145206,
+      "title": "Show HN: Plan all 12 months on one screen like a wall calendar, no scrolling",
+      "url": "https://github.com/ianchitdas/Cadence",
+      "domain": "github.com",
+      "topic": "Open source",
+      "points": 24,
+      "comments": 10,
+      "highlights": [
+        {
+          "id": 51146517,
+          "by": "auslegung",
+          "text": "Possibly inspired by this https://pecanprinthouse.com/products/continuous-wall-calenda... which I stumbled on this week. It’s a beauty year-view calendar printed on quality paper."
+        },
+        {
+          "id": 51146522,
+          "by": "sagrd",
+          "text": "Its a bit too much for me. Have been using weekly calender on https://appx.work"
+        },
+        {
+          "id": 51146263,
+          "by": "Brajeshwar",
+          "text": "This or similar pops up almost every year. Last year, I shared an editable, copy-able, Google Sheet that has a Big Picture, and the year’s calendar with the weekends aligned (just a personal choice)."
+        }
+      ],
+      "brief": "Cadence is an innovative Windows year planner that allows users to view all events for multiple months on one screen without scrolling. Created using WebView2 runtime bundled Inter SQLite; it does not require external services or accounts. Users can create, edit, and move events across different days by dragging bands horizontally. Categories are managed through a settings interface within the app itself or directly in event dialogs. Appearance options include changing themes between system light/dark modes via top bar controls or focus mode using clock buttons. The installation process involves setting up dependencies including Node.js 22+, npm, stable Rust with MSVC target for Windows development tools and Microsoft Edge WebView2 Runtime.",
+      "model": "qwen-local-free",
+      "basis": "article"
+    },
+    {
+      "id": 51139409,
+      "title": "Ask HN: Good alternatives to Claude?",
+      "url": "https://news.ycombinator.com/item?id=51139409",
+      "domain": "news.ycombinator.com",
+      "topic": "AI",
+      "points": 424,
+      "comments": 258,
+      "highlights": [
+        {
+          "id": 51141209,
+          "by": "FistfulOfHaws",
+          "text": "I have an openrouter account which I put like 20 bucks of credits into a month. I have it integrated with opencode so I have access to the paid models as well as free ones from openrouter and open code (which makes…"
+        },
+        {
+          "id": 51140667,
+          "by": "Celeo",
+          "text": "I've been working with Gemini Hydrogen and Neon in the Antigravity CLI for a few days. Too early to call concretely, but it's been a pretty painless drop-in for Claude Code, it's output has been good (and friendly), and so far it's…"
+        },
+        {
+          "id": 51141593,
+          "by": "musha68k",
+          "text": "Just try Gemini Neon I'd be willing to bet you'll like it as it's closer to Opus in \"behaviour\"."
+        }
+      ],
+      "brief": "The HN discussion asks for alternatives to Claude, which is now unusable due to privacy breaches. Neon seems to be the best alternative according to some users. Gemini Hydrogen and Neon have been used in Antigravity CLI with good results so far but are still not as good as Opus 5.5 or Astra. OpenRouter integration allows access to paid models from both openrouter and opencode, making experimentation easy. The developer is considering migrating toward FOSS harnesses like Pi (Open Router) for better understanding of the system's operation.",
+      "model": "qwen-local-free",
+      "basis": "discussion"
+    },
+    {
+      "id": 51096951,
+      "title": "Show HN: Uncraq – Put Humpty Dumpty back together with AI in the browser",
+      "url": "https://omalled.com/projects/apps/uncraq/",
+      "domain": "omalled.com",
+      "topic": "AI",
+      "points": 28,
+      "comments": 3,
+      "highlights": [
+        {
+          "id": 51097612,
+          "by": "Caracas288",
+          "text": "So cool! seems like its always going to be difficult handling extreme cracking, like on your Petrus Christus example, but your model seems to stay quite faithful and not 'invent' anything. The website also presents everything very clearly which is appreciated."
+        },
+        {
+          "id": 51146011,
+          "by": "lphisher",
+          "text": "really nice project. Small models for image editing are definitely an improvement if you don't want to accidently create AI deepfakes. like OpenAI's models tend to do."
+        }
+      ],
+      "brief": "Uncraq is an AI tool that removes craquelure from paintings while preserving fine details. It uses machine learning to remove blur in images of old paintings without losing important elements like embroidery or brush strokes. The process works by finetuning a small model called NAFNet, which can identify and remove noise and blurriness. While Uncraq is effective at removing craquelure, it may not be able to restore older high-quality photographs due to the limitations of early photography technology.",
+      "model": "qwen-local-free",
+      "basis": "article"
+    },
+    {
+      "id": 51145436,
+      "title": "HasardOS Minimal embedded Linux base with a static Rust PID 1 and A/B updates",
+      "url": "https://github.com/jorgeandrecastro/HasardOS",
+      "domain": "github.com",
+      "topic": "Infrastructure",
+      "points": 3,
+      "comments": 1,
+      "highlights": [
+        {
+          "id": 51146212,
+          "by": "dctoedt",
+          "text": "Am I the only one who initially read this as \"HardassOS\" or is my advancing age starting to show? (The two aren't mutually exclusive, of course.)"
+        }
+      ],
+      "brief": "HasardOS is a minimalist Linux distribution designed for embedded systems that combines a static Rust PID 1 process model with signed updates to ensure security. It includes cgroups, namespaces, and seccomp at service level, using Ed25519 signatures for update verification. The project is built on the Hasard ecosystem's philosophy of simplicity through explicit interfaces and hardware-oriented use cases. While it aims to provide a secure Linux environment without desktop or systemd features, its current focus is limited to QEMU testing before physical hardware validation.",
+      "model": "qwen-local-free",
+      "basis": "article"
+    },
+    {
+      "id": 51143183,
+      "title": "Many Copies: Distributed Anna's Archive",
+      "url": "https://manycopies.org/",
+      "domain": "manycopies.org",
+      "topic": "Infrastructure",
+      "points": 18,
+      "comments": 1,
+      "highlights": [
+        {
+          "id": 51145044,
+          "by": "HelloUsername",
+          "text": "Posted some days ago: https://news.ycombinator.com/item?id=51107072"
+        }
+      ],
+      "brief": "Many Copies: Distributed Anna's Archive is an open-source software project that allows users to create multiple copies of their files simultaneously across different devices or servers using the concept of distributed storage. The system uses peer-to-peer technology where each user can act as a node, storing and retrieving data from other nodes in the network. This approach significantly increases redundancy and availability compared to traditional centralized file systems. However, it also requires users to have multiple copies of their files on different devices for maximum benefit.",
+      "model": "qwen-local-free",
+      "basis": "discussion"
+    },
+    {
+      "id": 51146184,
+      "title": "localhost has automatic subdomains",
+      "url": "https://charemza.name/blog/posts/development/tips/subdomains-of-localhost/",
+      "domain": "charemza.name",
+      "topic": "Other",
+      "points": 28,
+      "comments": 3,
+      "highlights": [
+        {
+          "id": 51146432,
+          "by": "sph",
+          "text": "Similarly, the loopback address is 127.0.0.0/8 so you can use 127.x.x.x for local development if you need multiple IP addresses. Not many people know that."
+        }
+      ],
+      "brief": "Localhost automatically creates subdomains that resolve to localhost for development purposes. This allows web apps/sites/services with multiple domains to use localhost without needing to modify /etc/hosts files or worry about browser security when accessed over HTTP. However, it treats all such subdomains as secure and requires HTTPS for full protection against potential vulnerabilities on local networks.",
+      "model": "qwen-local-free",
+      "basis": "article"
+    },
+    {
+      "id": 51137492,
+      "title": "The Last Shelf – A Project to Decentralize Anna's Archive",
+      "url": "https://thelastshelf.org/",
+      "domain": "thelastshelf.org",
+      "topic": "Other",
+      "points": 712,
+      "comments": 159,
+      "highlights": [
+        {
+          "id": 51146381,
+          "by": "tcsenpai",
+          "text": "I appreciate the decentralization efforts, as always. Currently, the catalog is somewhat unreliable (experiencing many 502 errors), causing the application to work intermittently (I have scanned it and confirmed it is malware-free, but please verify on your end). Direct torrents are more…"
+        },
+        {
+          "id": 51143711,
+          "by": "reassess_blind",
+          "text": "I wonder if there's a method to prevent having to expose yourself to the liability of actually downloading mass pirated books, where it downloads an encrypted blob of the books to which you don't have the key, and also the keys to…"
+        },
+        {
+          "id": 51146557,
+          "by": "stavros",
+          "text": "I designed Elephant to tackle this exact problem, but unfortunately I don't have enough space to mirror the whole archive so I can seed it: https://elephant.stavros.io"
+        }
+      ],
+      "brief": "A self-contained English news summary is: The Last Shelf is an app that allows users to download books from public torrents without relying on any single website or library's metadata. Users keep the books they care about while others share their collections, ensuring rare and valuable materials are preserved for future generations. It works by downloading torrent files directly from BitTorrent protocols using a catalog of titles provided by libraries. The app doesn't collect user data beyond what is publicly available on these lists; users can use a Virtual Private Network (VPN) to protect privacy if needed.",
+      "model": "qwen-local-free",
+      "basis": "article"
+    },
+    {
+      "id": 51143406,
+      "title": "Dow dumped record amount of likely cancer-causing toxin into Mississippi River",
+      "url": "https://floodlightnews.org/dow-dioxane-mississippi-river-louisiana/",
+      "domain": "floodlightnews.org",
+      "topic": "Other",
+      "points": 277,
+      "comments": 88,
+      "highlights": [
+        {
+          "id": 51146556,
+          "by": "WarmWash",
+          "text": "This is the worst kind of journalism, tons of energy put into framing it as bad with zero energy put into showing how it's bad. Hammering emotions without a drop of math or analysis."
+        },
+        {
+          "id": 51144020,
+          "by": "marcyb5st",
+          "text": "Isn't this \"normal\" in Cancer alley? If I remember correctly cancer incidence is like some multiple of US averages (which are already higher than places like Europe)."
+        },
+        {
+          "id": 51145553,
+          "by": "qtqtqt",
+          "text": "Had to look up who Dow were: https://en.wikipedia.org/wiki/Dow_Chemical_Company"
+        }
+      ],
+      "brief": "A news article reports that Dow Chemical released over 40 tons of toxic chemical 1,4-dioxane into the Mississippi River in Louisiana in 2024. The incident was not reported by regulators until now due to a lack of testing for it downstream from the plant. No government air monitor tests for it and ordinary water treatment cannot remove it. This is significant as Dow isn't required to test wastewater for this toxin, raising concerns about public exposure.",
+      "model": "qwen-local-free",
+      "basis": "article"
+    },
+    {
+      "id": 51140232,
+      "title": "Plaud – Cybersecurity Incident",
+      "url": "https://security.plaud.ai/notice",
+      "domain": "security.plaud.ai",
+      "topic": "Security",
+      "points": 52,
+      "comments": 18,
+      "highlights": [
+        {
+          "id": 51140242,
+          "by": "woodylondon",
+          "text": "I also got an email saying my notes have been included in the hack. They said there is no evidence they have been used in a bad way, but how on earth do they know? They have given 90 days of free…"
+        },
+        {
+          "id": 51141432,
+          "by": "saaaaaam",
+          "text": "I’ve been tempted by this and the other “stick to your phone” device company whose name I can’t remember, because I often have client calls on my mobile (I have old school clients…) where the client and I agree it will be…"
+        },
+        {
+          "id": 51140540,
+          "by": "Maximilian_Bet",
+          "text": "As a consultant, I have a legal obligation to tell my customers their business information might have leaked. All I know is ”certain files associated with your workspace were affected by this incident” so without further information I have to tell all…"
+        }
+      ],
+      "brief": "A cybersecurity incident occurred on December 15, 2026. AWS cloud storage was accessed without authorization by an unknown user. Plaud launched investigations to shut down unauthorized access, notify law enforcement, hire experts, and implement additional security measures. Independent experts confirmed remediation of the issue. The company is communicating with affected customers who may have been impacted but has not yet determined what specific files were compromised or how they should be handled.",
+      "model": "qwen-local-free",
+      "basis": "article"
+    },
+    {
+      "id": 51139671,
+      "title": "Tell HN: Opus 5.5 is aggressively checking licenses",
+      "url": "https://news.ycombinator.com/item?id=51139671",
+      "domain": "news.ycombinator.com",
+      "topic": "Other",
+      "points": 733,
+      "comments": 541,
+      "highlights": [
+        {
+          "id": 51146247,
+          "by": "angusturner",
+          "text": "I know people are getting fatigued from the anti Anthropic posts, but I'm going to add my 2cents anyway."
+        },
+        {
+          "id": 51146372,
+          "by": "fomoz",
+          "text": "My own anecdote about this, maybe it will help some of you."
+        },
+        {
+          "id": 51140112,
+          "by": "cjbconnor",
+          "text": "Yep. Same experience here. I was tinkering on my own toy coding harness, which was using Deepseek v4.1 flash via opencode zen. It decided that my harness could be used for things that violated opencode's TOS. This was a generic coding harness,…"
+        }
+      ],
+      "brief": "A tool called Opus 5.5 is checking licenses more strictly than before. This change has caused agents to enforce licensing terms that were previously ignored or changed by users' actions. For example, it refuses to use minimax h3 in the USA because its license explicitly states this restriction. The tool's behavior seems inconsistent and untrustworthy due to recent updates affecting code and steering files. While developers often face fatigue from anti-Anthropic posts, they might find my anecdote helpful as I faced similar issues with a coding harness that was using Deepseek v4.1 flash via opencode zen.",
+      "model": "qwen-local-free",
+      "basis": "discussion"
+    }
+  ]
+}
