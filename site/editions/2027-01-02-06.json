@@ -1,0 +1,483 @@
+{
+  "edition": "2027-01-02-06",
+  "stories": [
+    {
+      "id": 51156787,
+      "title": "Blood language: More sweat and tears than proper benchmarking",
+      "url": "https://gist.github.com/fschutt/f5004ca49686f72116dcb2ee999c2fb1",
+      "domain": "gist.github.com",
+      "topic": "Open source",
+      "points": 336,
+      "comments": 130,
+      "highlights": [
+        {
+          "id": 51158744,
+          "by": "flexagoon",
+          "text": "The post of someone claiming they made a ffmpeg replacement in Blood and it's 6x faster at converting \"MP4 to VP9\" is the prime example of how the people touting those benchmark numbers usually have no clue what they're talking about"
+        },
+        {
+          "id": 51159056,
+          "by": "koblas",
+          "text": "I've also been burning tokens to build a language for agents (AGL). My findings tend to say that existing languages (Rust, Go) have a cost advantage for agents, probably due to the corpus of code. But with a short language guide, we…"
+        },
+        {
+          "id": 51157824,
+          "by": "fessguid",
+          "text": "Language war! There are still living humans who cares, take my upvote author!"
+        }
+      ],
+      "brief": "Developers should be skeptical of AI-engineered languages that promise faster performance without proper benchmarking or code review. The Blood language has been claimed to have 100x faster iteration speed, but its reliability is questionable due to lack of verification and documentation. While developers can choose objectively better technology, they must also consider the potential for human error in marketing materials.",
+      "model": "qwen-local-free",
+      "basis": "article"
+    },
+    {
+      "id": 51157653,
+      "title": "Maple Mono 8: open-source rounded monospace font with variable weight",
+      "url": "https://font.subf.dev/?v=8",
+      "domain": "font.subf.dev",
+      "topic": "Open source",
+      "points": 95,
+      "comments": 31,
+      "highlights": [
+        {
+          "id": 51158432,
+          "by": "brainwad",
+          "text": "The italic l sticks out like a sore thumb. I think if youre going to do cursive italics, you have to commit to all the letters, not just one."
+        },
+        {
+          "id": 51158429,
+          "by": "jmpeax",
+          "text": "I like the softer monospaced font, but that cursive l just ruins it."
+        },
+        {
+          "id": 51158666,
+          "by": "lemontheme",
+          "text": "Such a fun, playful font for life in the terminal. It just sparks joy."
+        }
+      ],
+      "brief": "The article introduces Maple Mono 8 as an open-source rounded monospace font designed for code, terminals, AI conversations, with expressive italics, smart ligatures, and strict CJK alignment. It focuses on how focus management works when closing a trigger in dialogs using Escape; captured the active trigger before opening to restore focus via queueMicrotask upon connection. The mechanism involves capturing the active trigger's state (focus) before an open action occurs, restoring it back through queued tasks after connecting again. This ensures consistent interaction with elements like triggers and prompts without losing user context when interacting between sessions or closing a dialog prematurely.",
+      "model": "qwen-local-free",
+      "basis": "article"
+    },
+    {
+      "id": 51147014,
+      "title": "Ask HN: What tools are you using to avoid AI lock in?",
+      "url": "https://news.ycombinator.com/item?id=51147014",
+      "domain": "news.ycombinator.com",
+      "topic": "AI",
+      "points": 590,
+      "comments": 523,
+      "highlights": [
+        {
+          "id": 51155483,
+          "by": "dvt",
+          "text": "I would recommend everyone build their own harness. It will elucidate a few things:"
+        },
+        {
+          "id": 51159106,
+          "by": "lz400",
+          "text": "I use T3 code and a hand rolled \"factory\" system that integrates remote machines + the tools that we use at work."
+        },
+        {
+          "id": 51153343,
+          "by": "Aurornis",
+          "text": "Switching models, providers, and harnesses is fast and easy for most circumstances. You can even have multiple harnesses open the same project at the same time if you practice basic hygiene like using worktrees."
+        }
+      ],
+      "brief": "Developers should build their own AI code harnesses from scratch rather than relying on third-party tools or models to avoid vendor lock-in. This approach allows for flexibility in switching between different model providers and harness systems quickly. However, it requires developers to have a solid understanding of coding principles and may be more complex compared to using pre-built solutions.",
+      "model": "qwen-local-free",
+      "basis": "discussion"
+    },
+    {
+      "id": 51122560,
+      "title": "3D printing: How we print our own server parts",
+      "url": "https://www.hetzner.com/blog/3-d-printing-how-we-print-our-own-server-parts/",
+      "domain": "hetzner.com",
+      "topic": "Infrastructure",
+      "points": 159,
+      "comments": 77,
+      "highlights": [
+        {
+          "id": 51156970,
+          "by": "petterroea",
+          "text": "With Prusa warning of the death of oss 3d printing due to Chinese insisting on dominating the market with proprietary printers[1], every Prusa purchase is both a vote for it to stay alive and an ideological action."
+        },
+        {
+          "id": 51156857,
+          "by": "deckar01",
+          "text": "PETG is easy to print with, but the fact that it creeps under stress, especially in warm environments, can be a problem. I wonder if they have tested PETG creep long term or are mitigating with something like threaded inserts."
+        },
+        {
+          "id": 51158575,
+          "by": "qwertox",
+          "text": "There's a Linus Tech Tips video where he gets the chance to build a dedicated server at Hetzner, it shows some 3D-printed parts."
+        }
+      ],
+      "brief": "3D printing is used for custom server parts that require precise fit and are environmentally friendly due to their lightweight nature. The process involves designing components in CAD software before 3D printing them locally at production facilities where servers are built, reducing transportation costs and emissions. While efficient, this method limits the availability of certain materials or designs not suitable for direct manufacturing on-site.",
+      "model": "qwen-local-free",
+      "basis": "article"
+    },
+    {
+      "id": 51154827,
+      "title": "2026 in LLMs: The year of tools in a loop",
+      "url": "https://simonwillison.net/2027/Jan/1/2026-in-llms/",
+      "domain": "simonwillison.net",
+      "topic": "AI",
+      "points": 296,
+      "comments": 143,
+      "highlights": [
+        {
+          "id": 51156504,
+          "by": "mkozlows",
+          "text": "I really like the framing of the \"imagination-class models,\" because I think it captures how different Opus 5.6 feels from 5.5. But I dislike his initial framing of it as being able to make anything you can imagine, because I'm not sure…"
+        },
+        {
+          "id": 51155644,
+          "by": "latentsea",
+          "text": "The motto for traditional software engineers in 2027 definitely needs to \"scale your ambitions\"."
+        },
+        {
+          "id": 51155169,
+          "by": "nichochar",
+          "text": "I wrote about this earlier in the year, the idea being \"The Great Convergence\"[1]"
+        }
+      ],
+      "brief": "In 2026, AI labs found an effective business model for LLMs by using code as their primary tool. This led to Anthropic's Claude Opus 4.5 becoming the first agent-class models in November 2025, capable of driving software engineering effectively and reliably. The next upgrade came with Claude Fable (and Mythos) 5 introduced in June 2026, improving on previous capabilities but still limited by their loop-based approach to goal-driven tool operation.",
+      "model": "qwen-local-free",
+      "basis": "article"
+    },
+    {
+      "id": 51092557,
+      "title": "Vim flaw allows Linux, macOS command execution when opening files",
+      "url": "https://github.com/vim/vim/security/advisories/GHSA-f7c2-f595-5frh",
+      "domain": "github.com",
+      "topic": "Infrastructure",
+      "points": 279,
+      "comments": 77,
+      "highlights": [
+        {
+          "id": 51153328,
+          "by": "adrianstoll",
+          "text": "Modelines strike again! Ever since https://github.com/numirias/security/blob/master/doc/2019-06... I have disabled modelines in vim because they seem inherently risky. e.g."
+        },
+        {
+          "id": 51153289,
+          "by": "bilalq",
+          "text": "I just knew it'd be modeline related before I even opened the link, but it is a bit surprising that it's an issue even with modelinestrict."
+        },
+        {
+          "id": 51153949,
+          "by": "Scubabear68",
+          "text": "Back in the 90s we all loved and used all sorts of features that would terrify the kids today. Modelines is one. Stuff like Telnet, setuid on NFS mounts. All good times."
+        }
+      ],
+      "brief": "A security flaw in Vim allows command execution when opening files on Linux or macOS due to improper handling of terminal responses. The issue is that modelines and sandbox settings do not block key codes sent by terminals, leading to unauthorized commands being executed without user input. This can be exploited even for text files with names like README.md or Makefile. The flaw arises because the validation function in Vim's option.c file does not properly restrict key codes based on their index, allowing them through when they should be blocked. A modeline and sandbox checks are bypassed by setting a negative option index, which is then accepted regardless of its flags or whitelist restrictions.",
+      "model": "qwen-local-free",
+      "basis": "article"
+    },
+    {
+      "id": 51130128,
+      "title": "Turn your Mermaid architecture into claymotion",
+      "url": "https://suvirbhargav.github.io/claymaid/",
+      "domain": "suvirbhargav.github.io",
+      "topic": "Open source",
+      "points": 152,
+      "comments": 15,
+      "highlights": [
+        {
+          "id": 51156186,
+          "by": "Brajeshwar",
+          "text": "Fun is Good but, for some reason, personally, I don’t like the fun fun in professional work. Of course, I do like the idea of having fun in working with things, the excitement, the uncertainties, and the idea that something worked at…"
+        },
+        {
+          "id": 51130236,
+          "by": "suvirb",
+          "text": "Paste a mermaid architecture diagram, and it becomes a small clay world where messages travel along the links, one step at a time. Using claymotion. Here is the repo https://github.com/suvirbhargav/claymaid"
+        },
+        {
+          "id": 51158293,
+          "by": "gmmachine",
+          "text": "This looks quite useful, looking forward to trying this out later for my projects -- thanks."
+        }
+      ],
+      "brief": "A tool called Claymotion transforms Mermaid diagrams into interactive clay models where messages travel through links one step at a time. This visualizes complex systems in an intuitive way, enhancing understanding and exploration of their dynamics. However, it might not be suitable for all types of data visualization due to its focus on simplicity rather than flexibility or detailed analysis.",
+      "model": "qwen-local-free",
+      "basis": "discussion"
+    },
+    {
+      "id": 51153896,
+      "title": "Outperforming Rust's HashMap with 300 Lines of C",
+      "url": "https://fredric-cover.me/outperforming-rusts-hashmap-with-300-lines-of-c/",
+      "domain": "fredric-cover.me",
+      "topic": "Programming",
+      "points": 81,
+      "comments": 46,
+      "highlights": [
+        {
+          "id": 51154408,
+          "by": "virtualritz",
+          "text": "This is SSO (Short/Small String Optimization) of the C compiler doing the work."
+        },
+        {
+          "id": 51159065,
+          "by": "edukite",
+          "text": "You compared w different hashing algorithms not 2 languages"
+        },
+        {
+          "id": 51154292,
+          "by": "wging",
+          "text": "You might have fun testing your implementation against rustc_hash (aka fxhash): https://docs.rs/rustc-hash/latest/rustc_hash/ It's the rust HashMap impl, but with a faster hash function (literally: `pub type FxHashMap<K, V> = HashMap<K, V, FxBuildHasher>;`)."
+        }
+      ],
+      "brief": "This article discusses how to implement a hashmap using C instead of Rust due to its efficiency. A hash function is used where input data creates an index for quick access in memory arrays. However, array sizes are limited; dividing 13/4 yields remainders within [0, D-1], enabling efficient lookups despite the size constraints. The article highlights this method's potential benefits and limitations.",
+      "model": "qwen-local-free",
+      "basis": "article"
+    },
+    {
+      "id": 51130214,
+      "title": "Unified PyTorch+Triton lib for 1-layer shared KV cache inference and training",
+      "url": "https://github.com/Zefan-Cai/LastKV",
+      "domain": "github.com",
+      "topic": "AI",
+      "points": 12,
+      "comments": 0,
+      "brief": "Unified PyTorch+Triton library simplifies training and inference for generative models like LastKV-NVS (3D) and LastKV-H3 (video). It optimizes memory usage with shared KV caches and supports zero-copy CUDA-Graph and Triton-based inference. The library also enables fast pretraining splits, post-training optimizations, and serves as a base for causal language modeling retrofitting across various architectures like Hopper SFT and Apple Silicon MLX. However, the high global KV compression rate comes at the cost of increased computational complexity during model loading and execution on specific hardware configurations.",
+      "model": "qwen-local-free",
+      "basis": "article"
+    },
+    {
+      "id": 51158697,
+      "title": "Diffusion models embedded in SVG file",
+      "url": "https://twitter.com/daveytea/status/2139314403984244843",
+      "domain": "twitter.com",
+      "topic": "AI",
+      "points": 5,
+      "comments": 1,
+      "highlights": [
+        {
+          "id": 51158854,
+          "by": "krasin",
+          "text": "I am at a loss words - this is the best crossover of modern ML and demoscene that I have seen in a decade, if ever. Very, very fine work, @davetea!"
+        }
+      ],
+      "brief": "This is an SVG file with diffusion models embedded inside that creates beautiful visuals reminiscent of modern ML techniques but also drawing on traditional demoscene art styles. The process involves generating images using deep learning models trained to produce realistic textures based on input parameters, which are then rendered in a vector graphics format for scalability and efficiency. However, the technique may not be suitable for all use cases due to its reliance on specific hardware or software environments required by diffusion model libraries.",
+      "model": "qwen-local-free",
+      "basis": "discussion"
+    },
+    {
+      "id": 51125096,
+      "title": "How to squeeze a ballet into 64KiB",
+      "url": "https://arnaud-carre.github.io/2026-12-30-64K-Silhouette/",
+      "domain": "arnaud-carre.github.io",
+      "topic": "Open source",
+      "points": 59,
+      "comments": 7,
+      "highlights": [
+        {
+          "id": 51158363,
+          "by": "NKosmatos",
+          "text": "That’s a very good and detailed blog, communicating the passion and love of a digital artist. Demos are what got me into computers (Atari guy) and they have a special place in my heart. Nice to see that The Scene is still…"
+        },
+        {
+          "id": 51154097,
+          "by": "wildzzz",
+          "text": "I read that headline as \"ballot\", was pretty confused why it was so difficult to fit some plain text into 64Kb"
+        },
+        {
+          "id": 51154765,
+          "by": "timpark",
+          "text": "If you like this demo and the \"State of the Art\" one that the blog linked to, I recommend Spaceballs/SOTA's follow-up, \"9 Fingers\". Even though they didn't cram it into 64KiB, this type of rotoscoping on home computers wasn't common in 1992/93,…"
+        }
+      ],
+      "brief": "The article describes how to squeeze an entire demo with rotoscoped animation and music into just 64 KiB on an Amiga system running at 7 MHz. The key is using Oxygene technology for efficient memory management, which allows the inclusion of many sprites or dots without taking up too much space. This approach challenges developers by requiring them to think about how to display so many elements within a small amount of memory effectively. However, this method might not be suitable for all demos and may require significant technical expertise to implement successfully.",
+      "model": "qwen-local-free",
+      "basis": "article"
+    },
+    {
+      "id": 51153254,
+      "title": "Gandi.net outage, looks to be a security incident",
+      "url": "https://status.gandi.net",
+      "domain": "status.gandi.net",
+      "topic": "Security",
+      "points": 40,
+      "comments": 17,
+      "highlights": [
+        {
+          "id": 51153255,
+          "by": "zapu",
+          "text": "Gandi.net, a domain registrar that also offers web and email hosting, seems to be going through an outage related to security."
+        },
+        {
+          "id": 51154928,
+          "by": "late2part",
+          "text": "I'm probably behind the times. I had lunch with some friends, and met a friend-of-a-friend who works in IT at a big bank."
+        },
+        {
+          "id": 51154935,
+          "by": "mrlonglong",
+          "text": "Are these the same ones that fucked up certs with faulty primes?"
+        }
+      ],
+      "brief": "A domain registrar Gandi.net is experiencing an outage related to security issues. The incident appears linked to problems with certificates issued by faulty primes in recent years. This could potentially affect users' ability to access websites registered through Gandi.net, indicating a broader issue within the digital infrastructure that has been exploited for potential misuse or fraud purposes. However, while this may indicate a systemic vulnerability affecting multiple domains and services, it does not provide specific information about whether these are the same entities responsible for issuing faulty certificates in previous incidents.",
+      "model": "qwen-local-free",
+      "basis": "discussion"
+    },
+    {
+      "id": 51148106,
+      "title": "Show HN: Big Dill – Pickleball in the browser",
+      "url": "https://playbigdill.com/",
+      "domain": "playbigdill.com",
+      "topic": "Programming",
+      "points": 50,
+      "comments": 18,
+      "highlights": [
+        {
+          "id": 51153606,
+          "by": "abednego_gomes",
+          "text": "I played real pickleball for the first time a couple of days ago with my family, it was so much fun. It's like tennis and table tennis combined but more fun as you run around. Good exercise too."
+        },
+        {
+          "id": 51152707,
+          "by": "boldi",
+          "text": "This is really fun! Does an app exist for it? It'd also be fun to play with friends eg with Game Pigeon"
+        },
+        {
+          "id": 51156263,
+          "by": "dat-ha",
+          "text": "Very nice! It would be great to have an option for an immediate rematch."
+        }
+      ],
+      "brief": "Big Dill is a browser-based multiplayer pickleball game built with Cloudflare Workers/Durable Objects for simplicity. Playing it was enjoyable, combining elements of tennis and table tennis while being fun to run around. While an app exists, its immediate rematch feature would be useful. There's no existing app option, but the mechanism could be improved by adding this functionality immediately after a match.",
+      "model": "qwen-local-free",
+      "basis": "discussion"
+    },
+    {
+      "id": 51158784,
+      "title": "Nvidia Nemotron 3.5 Decision",
+      "url": "https://developer.nvidia.com/blog/nvidia-nemotron-3-5-decision-brings-fast-accurate-decisions-to-ai-agents/",
+      "domain": "developer.nvidia.com",
+      "topic": "Programming",
+      "points": 4,
+      "comments": 0,
+      "brief": "NVIDIA's Nemotron 3.5 Decision is an open-source customizable model that addresses decision calls by making quick choices from predefined options efficiently. It improves agent speed and security through routine decisions like safety checks before actions. The model excels on two leaderboard benchmarks: Hugging Face’s Decision Index, where it ranks fastest with large parameters, and EXO Labs' local.ai benchmark, indicating its accuracy in handling uncertain inputs. While most models answer by writing, Nemotron 3.5 Decision uses predefined options for quick decisions, reducing parsing time from a single sentence to just three items: state (evidence), options (choices or yes/no), and probabilities of each option's correctness.",
+      "model": "qwen-local-free",
+      "basis": "article"
+    },
+    {
+      "id": 51155532,
+      "title": "Stewart Brand has died",
+      "url": "https://www.nytimes.com/2027/01/01/us/stewart-brand-dead.html",
+      "domain": "nytimes.com",
+      "topic": "Other",
+      "points": 588,
+      "comments": 103,
+      "highlights": [
+        {
+          "id": 51157178,
+          "by": "sivers",
+          "text": "I've emailed with Stewart a few times, (and built my house according to his guidelines), but the best Stewart story I know is via Kevin Kelly:"
+        },
+        {
+          "id": 51156122,
+          "by": "bcherny",
+          "text": "It’s a sad day. When I moved to San Francisco ~15 years ago, the Long Now — organized by Stewart and others — was one of the things that made SF feel like home. It was the first place where I found…"
+        },
+        {
+          "id": 51156716,
+          "by": "Eric_Gullichsen",
+          "text": "I was 11 years old growing up in the desolate tundra of Winnipeg Manitoba, and received a copy of the last Whole Earth catalog for Christmas. It guided and changed my life. I poured over it until the pages were tattered. It…"
+        }
+      ],
+      "brief": "The post discusses how Stewart Brand influenced technology and culture through his work on The Long Now project and other initiatives. It mentions that he was influential in shaping the Bay Area's cultural renaissance with optimistic and critical perspectives on future developments, particularly at the San Francisco Gate 5 location where he pasted together something new. A developer might find this interesting because it shows how an individual can have a significant impact through their work, especially when combined with other resources like The Whole Earth Catalog. However, there's no mention of specific programming or coding practices influenced by Brand, so the connection between his influence and technology development isn't explicitly addressed in this context.",
+      "model": "qwen-local-free",
+      "basis": "discussion"
+    },
+    {
+      "id": 51156201,
+      "title": "StarCraft Ghost Full Game Restored (Mostly)",
+      "url": "https://ghost.hack.build",
+      "domain": "ghost.hack.build",
+      "topic": "Other",
+      "points": 203,
+      "comments": 68,
+      "highlights": [
+        {
+          "id": 51156900,
+          "by": "Ogre",
+          "text": "Build is from 2004, wasn't canceled until 2006. It's a shame there isn't a later build out there. I bet this was a build shown at E3? Apparently it's been floating around for a while, just newly playable. Cool."
+        },
+        {
+          "id": 51158109,
+          "by": "Purplestein",
+          "text": "It's the problem of choosing any other programming language than Java. If you decompile a C/C++ application, you get a lot of junk with \"goto\" everywhere. If you decompile an Java application, you get the whole application logic and resources back, and…"
+        },
+        {
+          "id": 51156903,
+          "by": "vunderba",
+          "text": "I'm still holding out for Warcraft Adventures: Lord of the Clans."
+        }
+      ],
+      "brief": "The Ghost mod is from 2004 but was not cancelled until 2006 due to licensing issues. It's available now for full playability. This build could have been shown at E3. Developers face challenges in choosing programming languages, with Java being easier than C/C++. Decompiling a Java application yields the entire program logic and resources back, unlike decompilation of other languages which often includes \"goto\" statements and junk code. However, this mod is still available for full playability but not all developers may be able to use it due to licensing issues.",
+      "model": "qwen-local-free",
+      "basis": "discussion"
+    },
+    {
+      "id": 51126426,
+      "title": "My 250-kilowatt home radar system",
+      "url": "https://beala.substack.com/p/my-250-kilowatt-home-radar-system",
+      "domain": "beala.substack.com",
+      "topic": "Other",
+      "points": 88,
+      "comments": 9,
+      "highlights": [
+        {
+          "id": 51158640,
+          "by": "RonInDune",
+          "text": "This is wildly interesting and something I might try to replicate with university hardware. I wonder if one can do something similar with SAR satellites, if we knew the exact pass time overhead and the sweep angles."
+        },
+        {
+          "id": 51159107,
+          "by": "hypfer",
+          "text": "This content piece goes on way too long to convey an interesting, but, fundamentally, small-scoped technical achievement. There are lots of tiny problems that would be interesting, but the back-of-the-napkin thing is arguably trivial (especially considering that the difficult stuff was most…"
+        },
+        {
+          "id": 51159030,
+          "by": "Brajeshwar",
+          "text": "How legal is this in which countries? This can attract a whole lot of attention that can be a `disturber of peace!`"
+        }
+      ],
+      "brief": "This DIY home radar system uses satellite data for weather tracking. It's based on SAR satellites' pass times and sweep angles to create detailed maps of areas under observation. The technology is legal but may attract attention that could be disruptive, raising privacy concerns. This simple approach can help in various applications like monitoring large areas or studying natural phenomena without the need for expensive hardware. However, its effectiveness depends on accurate timing calculations which might not always match real satellite passes due to orbital variations and other factors affecting accuracy.",
+      "model": "qwen-local-free",
+      "basis": "discussion"
+    },
+    {
+      "id": 51130398,
+      "title": "How many hours does it take to make a friend?",
+      "url": "https://journals.sagepub.com/doi/epub/10.1177/0265407518761225",
+      "domain": "journals.sagepub.com",
+      "topic": "Other",
+      "points": 75,
+      "comments": 37,
+      "highlights": [
+        {
+          "id": 51157832,
+          "by": "zdc1",
+          "text": "I don't think counting hours is a good way to approach this. Easy to measure, but not realistic. Intensity and variety of experience helps. If I go to a 3-day music festival with some +1s in the group, there's a good chance…"
+        },
+        {
+          "id": 51158764,
+          "by": "dofm",
+          "text": "I have friends who I felt I knew forever within about ten minutes -- really that short. Because we'd had very parallel life experiences and had mutual friends who were very good judges of character: several people just dropped into my life…"
+        },
+        {
+          "id": 51158381,
+          "by": "socalgal2",
+          "text": "My experience is I click with some people and not with others. For those I click with friendship happens fast. For those I do t click with it takes much longer or never"
+        }
+      ],
+      "brief": "The friend-making process varies widely depending on context and personal interactions. Developers should consider individual differences when creating algorithms for friendship formation in online communities or social networking platforms. This complexity means that precise timing of hours spent together is misleading since it doesn't account for diverse experiences, intensity levels, and the need for active engagement from both parties. However, developers must also acknowledge variability among individuals which can significantly impact how quickly friendships form based on shared context and initial interactions.",
+      "model": "qwen-local-free",
+      "basis": "discussion"
+    }
+  ]
+}
