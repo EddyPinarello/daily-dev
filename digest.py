@@ -179,7 +179,13 @@ def summarize(stories, evidence):
 def fill_briefs(stories, evidence, stack):
     instruction = (
         "Write a self-contained English news summary of 75 to 110 words in 4 or 5 sentences. "
-        "Lead with what happened or what the tool does. Explain how it works, include a specific "
+        "The reader may have missed other stories or earlier editions, so explain the topic from scratch. "
+        "Lead with what happened or what the tool does. In each summary, spell out acronyms and "
+        "abbreviations that are not common everyday tech (such as API, CPU, GPU, AI), putting the short "
+        "form in parentheses, e.g. 'key-value (KV) cache'. Do not assume the reader saw another story "
+        "or earlier edition that explained the term. Briefly explain niche jargon or project-specific "
+        "terms in plain words. Never guess an expansion: if the source does not provide one and it is "
+        "not standard, describe what the thing does instead. Explain how it works, include a specific "
         "example or result, and explain why it matters or what remains uncertain. "
         "Use only facts in the supplied text. For a discussion, distinguish the poster's claims "
         "from commenters' opinions. Paraphrase. No headings, stock introductions, or guesses. "
@@ -204,7 +210,7 @@ def fill_briefs(stories, evidence, stack):
                 source = source[:2100]
                 payload.update(temperature=0.45, repeat_penalty=1.15, max_tokens=200, messages=[
                     {"role":"system","content":instruction},
-                    {"role":"user","content":f'{kind}: {e["title"]}\n{source}\n\nExplain this to a developer in four original sentences of about 20 words each. Cover the main point, the mechanism, a detail, and a limitation. Use your own vocabulary. Output only the paragraph.'}])
+                    {"role":"user","content":f'{kind}: {e["title"]}\n{source}\n\nWrite one natural paragraph of four original sentences (about 20 words each) for a developer who may not know this niche topic. Explain what it is, how it works, one concrete detail, and a limitation. In this summary, spell out any acronym that is not common everyday tech (like API, CPU, AI), putting the short form in parentheses, e.g. "key-value (KV) cache"; briefly explain niche jargon; never guess an expansion. Do not assume the reader saw another story or earlier edition. Write flowing prose without labels such as "The main point", "The mechanism", or "Limitations include". Use your own vocabulary. Output only the paragraph.'}])
             request = http.Request(endpoint,
                                    data=json.dumps(payload).encode(), headers={"Content-Type":"application/json", "User-Agent":"DailyDev/1.0"})
             try:

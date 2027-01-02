@@ -1,6 +1,5 @@
 const el = id => document.getElementById(id)
 const cache = new Map()
-const saved = new Set(JSON.parse(localStorage.getItem('stars') || '[]'))
 let editions=[], topic='All', revision=0
 const pretty = id => new Date(id.slice(0,10)+'T12:00Z').toLocaleDateString('en-GB',{day:'numeric', month:'short',year:'numeric',timeZone:'UTC'})
 const clock = id => id.slice(-2)+':00'
@@ -45,16 +44,6 @@ function card(s){
       node('p',c.text,quote)
     }
   }
-  const star=node('button',saved.has(s.id)?'★':'☆',a)
-  star.setAttribute('aria-label','Save '+s.title)
-  star.setAttribute('aria-pressed',saved.has(s.id))
-  star.onclick=()=>{
-    if(saved.has(s.id)) saved.delete(s.id)
-    else saved.add(s.id)
-    localStorage.setItem('stars',JSON.stringify([...saved]))
-    if(topic==='Saved') render()
-    else {star.textContent=saved.has(s.id)?'★':'☆';star.setAttribute('aria-pressed',saved.has(s.id))}
-  }
 }
 async function load(id){
   if(!cache.has(id)){
@@ -66,8 +55,8 @@ async function load(id){
 }
 async function render(){
   const rev=++revision, id=el('archive').value, q=el('search').value.toLowerCase().trim()
-  const across=q || topic==='Saved', weekly=id==='weekly'
-  el('edition').textContent=across?(topic==='Saved'?'Saved':'Search results'):weekly?'Weekly recap':(clock(id)==='06:00'?'Morning edition':'Afternoon edition')
+  const across=!!q, weekly=id==='weekly'
+  el('edition').textContent=across?'Search results':weekly?'Weekly recap':(clock(id)==='06:00'?'Morning edition':'Afternoon edition')
   el('md').href='editions/'+id+'.md'
   el('md').hidden=!!across
   el('status').textContent='Loading…'
@@ -83,11 +72,11 @@ async function render(){
     const result=rows.filter(s=>{
       if(seen.has(s.id))return false
       seen.add(s.id)
-      return (topic==='All'||topic===s.topic||(topic==='Saved'&&saved.has(s.id))) &&
+      return (topic==='All'||topic===s.topic) &&
         [s.title,s.domain,s.brief,s.quote,s.topic].join(' ').toLowerCase().includes(q)
     })
     const words=result.reduce((n,s)=>n+(s.title+' '+(s.brief||(!s.highlights?.length && s.quote)||'')).trim().split(/\s+/).length,0)
-    el('status').textContent=result.length?result.length+(result.length===1?' story':' stories')+' · '+Math.ceil(words/220)+' min digest':topic==='Saved'?'Star a story to save it on this device.':'No matches. Try another category or search.'
+    el('status').textContent=result.length?result.length+(result.length===1?' story':' stories')+' · '+Math.ceil(words/220)+' min digest':'No matches. Try another category or search.'
     result.forEach(card)
   }catch{el('status').textContent='Unable to load this edition. Refresh to retry.'}
 }
@@ -105,12 +94,10 @@ async function start(){
     node('option',t==='All'?'All topics':t,el('topics')).value=t
   function select(t){
     topic=t
-    el('topics').value=t==='Saved'?'All':t
-    el('saved').setAttribute('aria-pressed',t==='Saved')
+    el('topics').value=t
     render()
   }
   el('topics').onchange=()=>select(el('topics').value)
-  el('saved').onclick=()=>select(topic==='Saved'?'All':'Saved')
   el('archive').onchange=()=>{el('search').value='';select('All')}
   let timer
   el('search').oninput=()=>{clearTimeout(timer);timer=setTimeout(render,200)}
